@@ -1,0 +1,71 @@
+1
+00:00:00,400 --> 00:00:09,088
+Robot: Two days. Both at twenty degrees. But one had three thousand five hundred more bike rides!
+
+2
+00:00:09,338 --> 00:00:12,290
+Teacher: One clue is missing. Let's find it.
+
+3
+00:00:12,540 --> 00:00:21,347
+Teacher: These are two real September days, in the same city. One had four thousand four hundred rides. The other had seven thousand nine hundred.
+
+4
+00:00:21,597 --> 00:00:25,053
+Teacher: The temperature is the same. But look at the years.
+
+5
+00:00:25,333 --> 00:00:29,414
+Robot: Twenty eleven. And twenty twelve!
+
+6
+00:00:29,693 --> 00:00:40,805
+Teacher: In the second year, many more people knew about the bikes. So we give the machine two clues. The temperature, and the year. Zero for twenty eleven, and one for twenty twelve.
+
+7
+00:00:41,085 --> 00:00:47,469
+Teacher: And every clue gets its own price tag. The tag says how many rides that clue adds, or takes away.
+
+8
+00:00:47,750 --> 00:01:01,957
+The machine found these tags. We rounded them. Every day starts at one thousand four hundred. Every degree adds one hundred and forty. And the second year adds two thousand.
+
+9
+00:01:02,557 --> 00:01:07,406
+Teacher: Now write the bill for the first day. Twenty degrees, and the year is zero.
+
+10
+00:01:07,686 --> 00:01:17,670
+Robot: One thousand four hundred to start. Twenty degrees make two thousand eight hundred. And two thousand times zero is nothing.
+
+11
+00:01:17,950 --> 00:01:26,278
+Robot: Together, four thousand two hundred. The real number was four thousand four hundred. So close!
+
+12
+00:01:26,558 --> 00:01:30,902
+Teacher: And the second day? Everything stays the same, but the year is one.
+
+13
+00:01:31,182 --> 00:01:36,822
+Robot: Now I add two thousand. Six thousand two hundred rides!
+
+14
+00:01:37,102 --> 00:01:41,829
+Teacher: The real number was seven thousand nine hundred. So we're still too low.
+
+15
+00:01:42,109 --> 00:01:49,117
+Robot: But with only the temperature, I said five thousand two hundred. So this is much closer!
+
+16
+00:01:49,718 --> 00:02:00,397
+This is multiple linear regression. Multiple only means more than one clue. And every clue has its own price tag, like a bill in a restaurant.
+
+17
+00:02:00,677 --> 00:02:05,262
+Robot: So a guess is just a bill. I can read a bill!
+
+18
+00:02:05,512 --> 00:02:10,120
+Teacher: To build the whole project with us, watch the full video on The Code Artist!

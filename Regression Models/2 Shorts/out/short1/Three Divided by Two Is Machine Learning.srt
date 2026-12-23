@@ -1,0 +1,63 @@
+1
+00:00:00,400 --> 00:00:06,784
+Robot: Three divided by two. That's machine learning. I'm serious!
+
+2
+00:00:06,984 --> 00:00:11,688
+Teacher: He's right. Watch a machine learn rent prices, with sums you did in school.
+
+3
+00:00:11,888 --> 00:00:21,416
+Three flats. One room costs two hundred, two rooms four hundred, three rooms five hundred. We want the best line through the dots.
+
+4
+00:00:21,615 --> 00:00:28,768
+Teacher: First, the averages. Two rooms, and three point six seven in rent. Now, how far is each flat from the average?
+
+5
+00:00:28,968 --> 00:00:39,816
+Robot: Rooms: minus one, zero, plus one. Rent: minus one point six seven, plus zero point three three, plus one point three three.
+
+6
+00:00:40,015 --> 00:00:42,631
+Teacher: Multiply each pair, and add them up.
+
+7
+00:00:42,832 --> 00:00:44,704
+Robot: Three!
+
+8
+00:00:44,904 --> 00:00:47,976
+Teacher: Now square the room distances, and add those.
+
+9
+00:00:48,176 --> 00:00:52,256
+Robot: One, zero, one. Two!
+
+10
+00:00:52,456 --> 00:00:54,328
+Teacher: Divide them.
+
+11
+00:00:54,528 --> 00:00:58,800
+Robot: Three over two. One point five!
+
+12
+00:00:59,000 --> 00:01:09,656
+That's the weight. Every extra room adds one hundred and fifty to the rent. And the line has to pass through the average, so it starts at zero point six seven.
+
+13
+00:01:09,856 --> 00:01:15,808
+This is the same answer Python gives. Fit, print, one point five.
+
+14
+00:01:16,008 --> 00:01:19,584
+Teacher: So the famous machine learning was two sums and a division.
+
+15
+00:01:19,784 --> 00:01:22,592
+Robot: I feel less mysterious now.
+
+16
+00:01:22,792 --> 00:01:26,272
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

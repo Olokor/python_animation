@@ -1,0 +1,63 @@
+1
+00:00:00,400 --> 00:00:08,583
+Robot: I'm on a mountain. In a blackout. I can't see a thing. How do I get down?!
+
+2
+00:00:08,734 --> 00:00:15,118
+Teacher: Feel the ground with your foot, and step downhill. That's exactly how every A I learns. Watch.
+
+3
+00:00:15,417 --> 00:00:26,170
+Here the mountain is the loss: how wrong our rent model is. Right now, with w equal to one, the loss is zero point six seven. We want the bottom.
+
+4
+00:00:26,369 --> 00:00:33,953
+Teacher: Step one: feel the slope. Nudge w a tiny bit, from one to one point zero one, and check the loss again.
+
+5
+00:00:34,153 --> 00:00:38,833
+Robot: Zero point six three. It went down!
+
+6
+00:00:39,033 --> 00:00:46,905
+Teacher: So making w bigger goes downhill. The exact slope is called the gradient. Here, it's minus three point three three.
+
+7
+00:00:47,105 --> 00:00:53,345
+Robot: Minus means the loss falls when w rises. So w should go up.
+
+8
+00:00:53,545 --> 00:01:01,969
+Teacher: Step two: take a step. New w is w, minus learning rate times gradient. Use a learning rate of zero point one.
+
+9
+00:01:02,169 --> 00:01:09,825
+Robot: One, minus zero point one times minus three point three three. One point three three!
+
+10
+00:01:10,025 --> 00:01:16,553
+Do the same for b, and it moves from one to one point one three. Now check the loss.
+
+11
+00:01:16,753 --> 00:01:23,569
+Robot: From zero point six seven... to zero point zero nine! In one step!
+
+12
+00:01:23,869 --> 00:01:37,357
+Repeat: feel the slope, step downhill. After two hundred steps, w settles at one point five, b at zero point six seven, and the loss at zero point zero five six. The bottom of the valley.
+
+13
+00:01:37,557 --> 00:01:43,893
+That loop is called gradient descent. In code, it's a few lines inside a for loop.
+
+14
+00:01:44,193 --> 00:01:50,313
+Teacher: Every A I you've used was trained by some version of this loop. Feel the slope, step downhill, repeat.
+
+15
+00:01:50,513 --> 00:01:57,809
+Robot: Feel, step, repeat. I could do this in the dark. Literally.
+
+16
+00:01:58,009 --> 00:02:01,561
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

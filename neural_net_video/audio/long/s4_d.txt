@@ -1,0 +1,1 @@
+A big loss means very wrong. A loss of zero means perfect. So learning has exactly one job. Make this number smaller.

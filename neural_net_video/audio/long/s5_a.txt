@@ -1,0 +1,1 @@
+Rung three. How do we make the loss smaller? Picture the loss as a valley. Every possible weight is a spot on the ground, and the height is how wrong the network is.

@@ -1,0 +1,1 @@
+But a fluent answer can be a confidently wrong one. So researchers tried something new. Show people two answers, ask which is better, and train the machine to prefer what people prefer.

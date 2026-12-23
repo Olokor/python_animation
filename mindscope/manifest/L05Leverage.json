@@ -1,0 +1,112 @@
+{
+  "scene": "L05Leverage",
+  "fps": 30.0,
+  "duration": 162.2333,
+  "beats": [
+    {
+      "id": "f01",
+      "text": "Lesson five. Debt, taxes and leverage.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "f02",
+      "text": "Jordan finds a small rental house for one hundred thousand dollars. She doesn't have a hundred thousand. She has twenty. The bank lends the other eighty.",
+      "start": 3.3667,
+      "end": 14.0,
+      "planned": 10.646
+    },
+    {
+      "id": "f03",
+      "text": "That ratio, eighty percent borrowed against the value, is called loan to value. Remember it, because the bank watches it closely. The more you borrow against something, the less room you have when things go wrong.",
+      "start": 14.0,
+      "end": 28.5667,
+      "planned": 14.568
+    },
+    {
+      "id": "f04",
+      "text": "Now the part that decides everything. A tenant pays eleven hundred a month.",
+      "start": 28.5667,
+      "end": 34.1,
+      "planned": 5.548
+    },
+    {
+      "id": "f05",
+      "text": "Out goes the mortgage, about five hundred and thirty at seven percent over thirty years. Property tax. Insurance. Maintenance, because things break. And a vacancy allowance, because sometimes nobody's living there.",
+      "start": 34.1,
+      "end": 46.7,
+      "planned": 12.607
+    },
+    {
+      "id": "f06",
+      "text": "What's left? About a hundred and fifty a month. Eighteen hundred a year on twenty thousand put in. Roughly nine percent.",
+      "start": 46.7,
+      "end": 55.3667,
+      "planned": 8.685
+    },
+    {
+      "id": "f07",
+      "text": "Here's why investors love debt. If the house rises ten percent, Jordan's twenty thousand of equity becomes thirty. A fifty percent gain on her cash.",
+      "start": 55.3667,
+      "end": 65.6,
+      "planned": 10.254
+    },
+    {
+      "id": "f08",
+      "text": "But run it backwards. A ten percent fall halves her equity. A twenty five percent fall and she owes more than the house is worth. That's negative equity.",
+      "start": 65.6,
+      "end": 77.0,
+      "planned": 11.43
+    },
+    {
+      "id": "f09",
+      "text": "Look at these two lines. Without a loan, the house moves and your money moves the same amount. With an eighty percent loan, every move is five times bigger. Leverage doesn't just multiply gains. It multiplies everything.",
+      "start": 77.0,
+      "end": 91.9333,
+      "planned": 14.96
+    },
+    {
+      "id": "f10",
+      "text": "Now let's stress it. Rents in the area drop to nine hundred. Then interest rates reset and the mortgage jumps to about six hundred and forty. Cash flow goes negative.",
+      "start": 91.9333,
+      "end": 104.2,
+      "planned": 12.215
+    },
+    {
+      "id": "f11",
+      "text": "And here's the thing. The bank doesn't care that rent fell. The payment is still due. Miss enough of them and you're looking at default.",
+      "start": 104.2,
+      "end": 114.4333,
+      "planned": 10.254
+    },
+    {
+      "id": "f12",
+      "text": "Assume things go well instead. Six years later the house is worth a hundred and thirty thousand and she owes about seventy four.",
+      "start": 114.4333,
+      "end": 123.9,
+      "planned": 9.47
+    },
+    {
+      "id": "f13",
+      "text": "A lender lets her refinance to seventy five percent, which frees up around twenty three thousand before fees. That becomes the down payment on house number two.",
+      "start": 123.9,
+      "end": 134.9333,
+      "planned": 11.038
+    },
+    {
+      "id": "f14",
+      "text": "But notice what happened. It isn't free money. It's a bigger loan, a bigger payment, and now two houses share the same risks.",
+      "start": 134.9333,
+      "end": 144.4,
+      "planned": 9.47
+    },
+    {
+      "id": "f15",
+      "text": "And taxes? In many places rental income is taxed, while some costs can be deducted. But the rules change completely from country to country. That's a conversation for a qualified local adviser.",
+      "start": 144.4,
+      "end": 157.3667,
+      "planned": 12.999
+    }
+  ]
+}

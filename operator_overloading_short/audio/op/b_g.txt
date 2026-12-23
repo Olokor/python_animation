@@ -1,0 +1,1 @@
+A classic trap is equals. Without dunder E Q, two vectors with the same numbers are not equal, because Python compares identity.

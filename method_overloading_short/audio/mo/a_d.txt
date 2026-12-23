@@ -1,0 +1,1 @@
+Call add with two ints, and Java runs the first. Two doubles, the second. Three ints, the third. The compiler decides, before the program even runs.

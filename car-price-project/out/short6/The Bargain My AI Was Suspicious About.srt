@@ -1,0 +1,43 @@
+1
+00:00:00,400 --> 00:00:09,544
+Robot: My A I says this car is worth thirteen thousand pounds. And he wants only ten thousand! I'll take it!
+
+2
+00:00:09,764 --> 00:00:12,308
+Teacher: Stop! Why is it so cheap?
+
+3
+00:00:12,528 --> 00:00:14,592
+Seller: Because I like him!
+
+4
+00:00:14,812 --> 00:00:21,916
+Teacher: Let's look at what the A I knows. The age. The miles. The engine. And the name of the car.
+
+5
+00:00:22,166 --> 00:00:24,038
+Robot: That's a lot!
+
+6
+00:00:24,288 --> 00:00:26,184
+Teacher: And now, what doesn't it know?
+
+7
+00:00:26,434 --> 00:00:33,586
+Robot: It never saw the car. It doesn't know about scratches. Or about an accident.
+
+8
+00:00:33,836 --> 00:00:40,676
+Teacher: So there are two reasons for a low price. It's a real bargain. Or it has a problem that isn't in the data.
+
+9
+00:00:40,926 --> 00:00:47,694
+Robot: Was it in an accident? Can my mechanic look at it? And what is that smell?
+
+10
+00:00:47,944 --> 00:00:51,688
+Seller: That's not a smell. That's history.
+
+11
+00:00:51,938 --> 00:01:01,754
+Teacher: An A I doesn't tell you what to buy. It tells you where to look. Would you buy it? We build the whole machine, with real data, in the full video on The Code Artist!

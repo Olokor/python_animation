@@ -1,0 +1,71 @@
+1
+00:00:00,400 --> 00:00:09,471
+Robot: Two models. Both missed by two in total. But one scores twice as bad. How?!
+
+2
+00:00:09,621 --> 00:00:16,582
+Teacher: Because of how we measure wrong. It's called the loss, and it's how every A I knows it's improving. Let's work it out.
+
+3
+00:00:16,881 --> 00:00:24,561
+Model A guessed rents of two, three and four. The real rents were two, four and five, in hundreds.
+
+4
+00:00:24,761 --> 00:00:28,793
+Teacher: First, the error for each house. Guess, minus real.
+
+5
+00:00:28,993 --> 00:00:38,137
+Robot: Two minus two, zero. Three minus four, minus one. Four minus five, minus one.
+
+6
+00:00:38,337 --> 00:00:40,209
+Teacher: Why not just add them up?
+
+7
+00:00:40,409 --> 00:00:50,657
+Robot: Because if one error was plus one, and one was minus one, they'd cancel out. Zero. A perfect score for a wrong model!
+
+8
+00:00:50,857 --> 00:00:56,281
+Teacher: Exactly the problem. So we square every error. Squares are never negative.
+
+9
+00:00:56,481 --> 00:01:03,777
+Robot: Zero squared is zero. Minus one squared is one. And one again.
+
+10
+00:01:03,978 --> 00:01:05,850
+Teacher: Now take the average.
+
+11
+00:01:06,049 --> 00:01:13,370
+Robot: Zero plus one plus one is two. Divided by three... zero point six seven.
+
+12
+00:01:13,670 --> 00:01:24,013
+That's the mean squared error. Lower is better. Now model B. It nails two houses, but misses the last one by two.
+
+13
+00:01:24,213 --> 00:01:37,293
+Robot: Errors zero, zero, minus two. Squares zero, zero, four. Divided by three... one point three three. Twice as bad!
+
+14
+00:01:37,593 --> 00:01:44,457
+Teacher: Squaring punishes big misses much more than small ones. One huge mistake hurts more than two small ones.
+
+15
+00:01:44,657 --> 00:01:50,753
+In code, it's one line of numpy. Subtract, square, and take the mean.
+
+16
+00:01:51,053 --> 00:01:54,701
+Teacher: Every model you train is trying to push this one number down.
+
+17
+00:01:54,901 --> 00:02:02,653
+Robot: Lower the loss. Got it. Lowering my expectations too, just in case.
+
+18
+00:02:02,853 --> 00:02:06,405
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

@@ -1,0 +1,1 @@
+Same neuron. Same code. Same learning rate. And look at this.

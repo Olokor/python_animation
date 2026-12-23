@@ -1,0 +1,84 @@
+{
+  "scene": "Shorts",
+  "fps": 30.0,
+  "duration": 108.7667,
+  "beats": [
+    {
+      "id": "s01",
+      "text": "You got paid. Two and a half thousand dollars. Then rent, food, transport, electricity and the loan. Thirty days of work, and forty one dollars left. So where did it go?",
+      "start": 0.0,
+      "end": 12.6,
+      "planned": 12.607
+    },
+    {
+      "id": "s02",
+      "text": "Meanwhile, someone else is still asleep. Rent from a tenant. Sales from a small shop. Money arriving while nobody clocks in. Why?",
+      "start": 12.6,
+      "end": 21.6667,
+      "planned": 9.077
+    },
+    {
+      "id": "s03",
+      "text": "One idea from Rich Dad Poor Dad explains a lot. An asset puts money in your pocket. A liability takes it out. That's the pocket test.",
+      "start": 21.6667,
+      "end": 32.3,
+      "planned": 10.646
+    },
+    {
+      "id": "s04",
+      "text": "This car? Over a thousand dollars out every month. But put that same car to work on a ride hailing app, and it flips. Context decides.",
+      "start": 32.3,
+      "end": 42.9333,
+      "planned": 10.646
+    },
+    {
+      "id": "s04b",
+      "text": "Now the other side. Eight thousand dollars on a small laundry kiosk. Customers pay, costs come out, and about two hundred and twenty dollars a month flows back. Every month.",
+      "start": 42.9333,
+      "end": 56.3333,
+      "planned": 12.215
+    },
+    {
+      "id": "s05",
+      "text": "Borrow eighty thousand to buy a hundred thousand dollar house. If it rises ten percent, your money grows fifty. If it falls twenty five, you owe more than it's worth.",
+      "start": 56.3333,
+      "end": 68.5333,
+      "planned": 12.215
+    },
+    {
+      "id": "s05b",
+      "text": "And if rents fall while rates rise, the cash flow goes negative. The bank still wants its payment. Leverage multiplies everything.",
+      "start": 68.5333,
+      "end": 77.2,
+      "planned": 8.685
+    },
+    {
+      "id": "s06",
+      "text": "Ten thousand a month or four thousand. Who's safer? The higher earner has four months of runway. The lower earner has fifteen.",
+      "start": 77.2,
+      "end": 86.2667,
+      "planned": 9.077
+    },
+    {
+      "id": "s06b",
+      "text": "And how much of the monthly bills do your assets already pay? For the first person, zero. For the second, seventy percent.",
+      "start": 86.2667,
+      "end": 95.3333,
+      "planned": 9.077
+    },
+    {
+      "id": "s07",
+      "text": "Five ideas. Understand money. Build assets. Control expenses. Learn skills. Build systems.",
+      "start": 95.3333,
+      "end": 100.4667,
+      "planned": 5.156
+    },
+    {
+      "id": "s08",
+      "text": "Financial freedom starts when you think differently about money. The full breakdown is on MindScope.",
+      "start": 100.4667,
+      "end": 107.9667,
+      "planned": 7.5
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Training needs one more idea. The error has to flow backward. The output works out how much each hidden neuron was to blame, and they adjust. That is back propagation. Blame flows backward, and learning flows downhill.

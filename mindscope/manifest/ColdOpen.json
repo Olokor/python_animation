@@ -1,0 +1,70 @@
+{
+  "scene": "ColdOpen",
+  "fps": 30.0,
+  "duration": 84.7667,
+  "beats": [
+    {
+      "id": "c01",
+      "text": "",
+      "start": 0.0,
+      "end": 7.5,
+      "planned": 7.5
+    },
+    {
+      "id": "c02",
+      "text": "This is Alex. Alex does everything right. Wakes up early. Gets to work on time. Works hard, gets a decent salary, and does it again the next day. And the day after that. Every single day.",
+      "start": 7.5,
+      "end": 22.1,
+      "planned": 14.568
+    },
+    {
+      "id": "c03",
+      "text": "Then comes the moment he waits for all month. Payday.",
+      "start": 22.1,
+      "end": 26.4667,
+      "planned": 4.372
+    },
+    {
+      "id": "c04",
+      "text": "And then, just as fast, the bills arrive. Rent. Food. Transport. Electricity. The loan.",
+      "start": 26.4667,
+      "end": 32.4,
+      "planned": 5.94
+    },
+    {
+      "id": "c05",
+      "text": "And at the end of the month? This. Forty one dollars. After thirty days of work. Sound familiar? Because for millions of people, this is every month.",
+      "start": 32.4,
+      "end": 43.4333,
+      "planned": 11.038
+    },
+    {
+      "id": "c06",
+      "text": "Now meet Jordan. Same city. Same six a.m. But Jordan is still asleep. And money is still arriving. Sales from a small shop. Rent from a tenant. A dividend from a few shares. None of it needed Jordan to be awake.",
+      "start": 43.4333,
+      "end": 59.9333,
+      "planned": 16.528
+    },
+    {
+      "id": "c07",
+      "text": "So here's the question this whole video is about. Why does one person work for money, while another person has money working for them?",
+      "start": 59.9333,
+      "end": 69.7667,
+      "planned": 9.862
+    },
+    {
+      "id": "c08",
+      "text": "The answer comes from a book that has sold tens of millions of copies. Some of its ideas are brilliant. A few need a warning label.",
+      "start": 69.7667,
+      "end": 80.4,
+      "planned": 10.646
+    },
+    {
+      "id": "c09",
+      "text": "Let's walk through all ten lessons, and test each one.",
+      "start": 80.4,
+      "end": 84.7667,
+      "planned": 4.372
+    }
+  ]
+}

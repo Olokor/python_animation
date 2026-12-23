@@ -1,0 +1,51 @@
+1
+00:00:00,400 --> 00:00:06,616
+Robot: My A I passed the test! Then it met the future, and it got much worse!
+
+2
+00:00:06,866 --> 00:00:10,970
+Teacher: The test was too easy. And many people never notice.
+
+3
+00:00:11,220 --> 00:00:23,508
+Teacher: We want to guess how many bike rides a city makes in one day. The machine learned from old days. To test it, we hid some days, picked by luck. And it missed by only four hundred and fifty five rides.
+
+4
+00:00:23,758 --> 00:00:33,118
+Teacher: One more honest test. Luck picked our hidden days. So a hidden Tuesday often sat between a Monday and a Wednesday that the machine had already seen.
+
+5
+00:00:33,398 --> 00:00:39,902
+Robot: That's easy. It's like guessing a missing word, when I can read the rest of the sentence.
+
+6
+00:00:40,182 --> 00:00:50,526
+Teacher: Right. But tomorrow is different. Nobody has seen the day after tomorrow. So let's copy real life. Learn from the past, and guess the last three months.
+
+7
+00:00:51,126 --> 00:01:02,598
+So the machine learns from everything before October. Then it guesses October, November and December. And now it misses by seven hundred and sixty seven.
+
+8
+00:01:02,878 --> 00:01:05,902
+Robot: Not four hundred and fifty five?
+
+9
+00:01:06,182 --> 00:01:12,662
+Teacher: No. The future is harder than the middle. And this is the number that you should promise to your boss.
+
+10
+00:01:12,942 --> 00:01:25,542
+It's still much better than the lazy guesser. He misses those same three months by one thousand seven hundred and fifty five. But now we know the honest number, before our customers find out.
+
+11
+00:01:25,822 --> 00:01:31,078
+Teacher: So remember this. If your job is to guess the future, then test on the future.
+
+12
+00:01:31,677 --> 00:01:37,485
+Robot: So my first test asked about yesterday. And my job is tomorrow.
+
+13
+00:01:37,735 --> 00:01:43,615
+Teacher: Exactly. To build the whole project with us, watch the full video on The Code Artist!

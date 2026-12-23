@@ -1,0 +1,194 @@
+{
+"hello": {
+"text": "Hello, robot!",
+"png": null
+},
+"sum": {
+"text": "5",
+"png": null
+},
+"dog": {
+"text": "",
+"png": null
+},
+"rex": {
+"text": "'Rex: woof woof woof '",
+"png": null
+},
+"wimp": {
+"text": "",
+"png": null
+},
+"circ": {
+"text": "(300, 2) (300,)\n[-0.93872847 -0.35040304] 0",
+"png": null
+},
+"scat": {
+"text": "",
+"png": "nb_scat.png"
+},
+"wsplit": {
+"text": "",
+"png": null
+},
+"line": {
+"text": "",
+"png": null
+},
+"lcomp": {
+"text": "",
+"png": null
+},
+"lfit": {
+"text": "[0.6959152817726135, 0.46666666865348816]",
+"png": null
+},
+"deep": {
+"text": "Model: \"sequential_1\"\n+---------------------------------+------------------------+---------------+\n| Layer (type)                    | Output Shape           |       Param # |\n+---------------------------------+------------------------+---------------+\n| dense_1 (Dense)                 | (None, 16)             |            48 |\n| dense_2 (Dense)                 | (None, 16)             |           272 |\n| dense_3 (Dense)                 | (None, 1)              |            17 |\n+---------------------------------+------------------------+---------------+\n Total params: 337 (1.32 KB)\n Trainable params: 337 (1.32 KB)\n Non-trainable params: 0 (0.00 B)",
+"png": null
+},
+"dfit": {
+"text": "[0.03576238825917244, 0.9888888597488403]",
+"png": null
+},
+"ask": {
+"text": "array([[9.9999785e-01],\n       [3.9855645e-23]], dtype=float32)",
+"png": null
+},
+"pip": {
+"text": "",
+"png": null
+},
+"imp": {
+"text": "",
+"png": null
+},
+"down": {
+"text": "",
+"png": null
+},
+"listd": {
+"text": "120\n['n02085620-Chihuahua',\n 'n02085782-Japanese_spaniel',\n 'n02085936-Maltese_dog',\n 'n02086079-Pekinese',\n 'n02086240-Shih-Tzu']",
+"png": null
+},
+"breeds": {
+"text": "",
+"png": null
+},
+"count": {
+"text": "n02085620-Chihuahua 123\nn02110958-pug 175\nn02088364-beagle 164\nn02099601-golden_retriever 135\nn02099712-Labrador_retriever 161\nn02106662-German_shepherd 123\nn02110185-Siberian_husky 174\nn02110063-malamute 136\nn02106550-Rottweiler 139\nn02111889-Samoyed 166\ntotal 1496",
+"png": null
+},
+"look": {
+"text": "",
+"png": "nb_look.png"
+},
+"split": {
+"text": "",
+"png": null
+},
+"splitrun": {
+"text": "['test', 'train', 'val']",
+"png": null
+},
+"load": {
+"text": "Found 1043 files belonging to 10 classes.",
+"png": null
+},
+"load2": {
+"text": "Found 223 files belonging to 10 classes.\nFound 230 files belonging to 10 classes.",
+"png": null
+},
+"names": {
+"text": "['Chihuahua',\n 'German_shepherd',\n 'Labrador_retriever',\n 'Rottweiler',\n 'Samoyed',\n 'Siberian_husky',\n 'beagle',\n 'golden_retriever',\n 'malamute',\n 'pug']",
+"png": null
+},
+"batch": {
+"text": "(32, 160, 160, 3)\ntf.Tensor([0 0 0 0 0 0 0 0], shape=(8,), dtype=int32)\n0.0 255.0",
+"png": null
+},
+"small": {
+"text": "",
+"png": null
+},
+"smallsum": {
+"text": "Model: \"sequential\"\n+---------------------------------+------------------------+---------------+\n| Layer (type)                    | Output Shape           |       Param # |\n+---------------------------------+------------------------+---------------+\n| rescaling (Rescaling)           | (None, 160, 160, 3)    |             0 |\n| conv2d (Conv2D)                 | (None, 158, 158, 16)   |           448 |\n| max_pooling2d (MaxPooling2D)    | (None, 79, 79, 16)     |             0 |\n| conv2d_1 (Conv2D)               | (None, 77, 77, 32)     |         4,640 |\n| max_pooling2d_1 (MaxPooling2D)  | (None, 38, 38, 32)     |             0 |\n| conv2d_2 (Conv2D)               | (None, 36, 36, 64)     |        18,496 |\n| max_pooling2d_2 (MaxPooling2D)  | (None, 18, 18, 64)     |             0 |\n| flatten (Flatten)               | (None, 20736)          |             0 |\n| dense (Dense)                   | (None, 64)             |     1,327,168 |\n| dense_1 (Dense)                 | (None, 10)             |           650 |\n+---------------------------------+------------------------+---------------+\n Total params: 1,351,402 (5.16 MB)\n Trainable params: 1,351,402 (5.16 MB)\n Non-trainable params: 0 (0.00 B)",
+"png": null
+},
+"smallcomp": {
+"text": "",
+"png": null
+},
+"smallfit": {
+"text": "Epoch 1/12\n33/33 - 4s - 129ms/step - accuracy: 0.1016 - loss: 2.3051 - val_accuracy: 0.1121 - val_loss: 2.2584\nEpoch 2/12\n33/33 - 4s - 130ms/step - accuracy: 0.2205 - loss: 2.1670 - val_accuracy: 0.2377 - val_loss: 2.1290\nEpoch 3/12\n33/33 - 6s - 168ms/step - accuracy: 0.3202 - loss: 1.9201 - val_accuracy: 0.2870 - val_loss: 2.0348\nEpoch 4/12\n33/33 - 4s - 107ms/step - accuracy: 0.4008 - loss: 1.6932 - val_accuracy: 0.3004 - val_loss: 2.0608\nEpoch 5/12\n33/33 - 5s - 150ms/step - accuracy: 0.5129 - loss: 1.4043 - val_accuracy: 0.3408 - val_loss: 2.1166\nEpoch 6/12\n33/33 - 3s - 105ms/step - accuracy: 0.6520 - loss: 1.0978 - val_accuracy: 0.3094 - val_loss: 2.5127\nEpoch 7/12\n33/33 - 4s - 113ms/step - accuracy: 0.7776 - loss: 0.7045 - val_accuracy: 0.3004 - val_loss: 2.9152\nEpoch 8/12\n33/33 - 5s - 147ms/step - accuracy: 0.8696 - loss: 0.4302 - val_accuracy: 0.2735 - val_loss: 3.7372\nEpoch 9/12\n33/33 - 5s - 153ms/step - accuracy: 0.9396 - loss: 0.1942 - val_accuracy: 0.2870 - val_loss: 4.0446\nEpoch 10/12\n33/33 - 3s - 103ms/step - accuracy: 0.9655 - loss: 0.1290 - val_accuracy: 0.2960 - val_loss: 4.2055\nEpoch 11/12\n33/33 - 5s - 162ms/step - accuracy: 0.9837 - loss: 0.0766 - val_accuracy: 0.3184 - val_loss: 4.2887\nEpoch 12/12\n33/33 - 5s - 152ms/step - accuracy: 0.9923 - loss: 0.0337 - val_accuracy: 0.3049 - val_loss: 5.3116",
+"png": null
+},
+"smallplot": {
+"text": "",
+"png": "nb_smallplot.png"
+},
+"smalltest": {
+"text": "[4.8466901779174805, 0.30434781312942505]",
+"png": null
+},
+"eyes": {
+"text": "",
+"png": null
+},
+"aug": {
+"text": "",
+"png": null
+},
+"model": {
+"text": "Model: \"sequential_2\"\n+---------------------------------+------------------------+---------------+\n| Layer (type)                    | Output Shape           |       Param # |\n+---------------------------------+------------------------+---------------+\n| sequential_1 (Sequential)       | (None, 160, 160, 3)    |             0 |\n| rescaling_1 (Rescaling)         | (None, 160, 160, 3)    |             0 |\n| mobilenetv2_1.00_160            | (None, 5, 5, 1280)     |     2,257,984 |\n| (Functional)                    |                        |               |\n| global_average_pooling2d        | (None, 1280)           |             0 |\n| (GlobalAveragePooling2D)        |                        |               |\n| dropout (Dropout)               | (None, 1280)           |             0 |\n| dense_2 (Dense)                 | (None, 10)             |        12,810 |\n+---------------------------------+------------------------+---------------+\n Total params: 2,270,794 (8.66 MB)\n Trainable params: 12,810 (50.04 KB)\n Non-trainable params: 2,257,984 (8.61 MB)",
+"png": null
+},
+"modelfit": {
+"text": "Epoch 1/8\n33/33 - 13s - 405ms/step - accuracy: 0.4976 - loss: 1.5856 - val_accuracy: 0.8565 - val_loss: 0.4961\nEpoch 2/8\n33/33 - 8s - 236ms/step - accuracy: 0.8130 - loss: 0.5760 - val_accuracy: 0.8969 - val_loss: 0.3100\nEpoch 3/8\n33/33 - 10s - 313ms/step - accuracy: 0.8552 - loss: 0.4280 - val_accuracy: 0.8969 - val_loss: 0.2778\nEpoch 4/8\n33/33 - 9s - 258ms/step - accuracy: 0.8878 - loss: 0.3231 - val_accuracy: 0.8969 - val_loss: 0.2769\nEpoch 5/8\n33/33 - 9s - 283ms/step - accuracy: 0.8859 - loss: 0.3036 - val_accuracy: 0.8969 - val_loss: 0.2551\nEpoch 6/8\n33/33 - 8s - 234ms/step - accuracy: 0.9003 - loss: 0.2707 - val_accuracy: 0.8969 - val_loss: 0.2594\nEpoch 7/8\n33/33 - 11s - 332ms/step - accuracy: 0.9089 - loss: 0.2494 - val_accuracy: 0.8924 - val_loss: 0.2610\nEpoch 8/8\n33/33 - 8s - 243ms/step - accuracy: 0.9262 - loss: 0.2299 - val_accuracy: 0.8879 - val_loss: 0.2657",
+"png": null
+},
+"modeltest": {
+"text": "[0.23130068182945251, 0.8999999761581421]",
+"png": null
+},
+"probs": {
+"text": "(230, 10)\n[0 0 0 0 0 0 2 0]\n[0 0 0 0 0 0 0 0]",
+"png": null
+},
+"conf": {
+"text": "",
+"png": "nb_conf.png"
+},
+"wake": {
+"text": "",
+"png": null
+},
+"tune": {
+"text": "Epoch 1/8\n33/33 - 15s - 456ms/step - accuracy: 0.9377 - loss: 0.1874 - val_accuracy: 0.8969 - val_loss: 0.2569\nEpoch 2/8\n33/33 - 9s - 275ms/step - accuracy: 0.9271 - loss: 0.1882 - val_accuracy: 0.8879 - val_loss: 0.2764\nEpoch 3/8\n33/33 - 9s - 283ms/step - accuracy: 0.9319 - loss: 0.1765 - val_accuracy: 0.9013 - val_loss: 0.2750\nEpoch 4/8\n33/33 - 11s - 323ms/step - accuracy: 0.9377 - loss: 0.1618 - val_accuracy: 0.9013 - val_loss: 0.2662\nEpoch 5/8\n33/33 - 10s - 292ms/step - accuracy: 0.9578 - loss: 0.1319 - val_accuracy: 0.8924 - val_loss: 0.2808\nEpoch 6/8\n33/33 - 10s - 303ms/step - accuracy: 0.9501 - loss: 0.1441 - val_accuracy: 0.8924 - val_loss: 0.2898\nEpoch 7/8\n33/33 - 13s - 400ms/step - accuracy: 0.9549 - loss: 0.1362 - val_accuracy: 0.8879 - val_loss: 0.3003\nEpoch 8/8\n33/33 - 11s - 320ms/step - accuracy: 0.9463 - loss: 0.1422 - val_accuracy: 0.8969 - val_loss: 0.2859",
+"png": null
+},
+"tunetest": {
+"text": "[0.23054949939250946, 0.8999999761581421]",
+"png": null
+},
+"pred": {
+"text": "",
+"png": null
+},
+"predrun": {
+"text": "beagle 99.1 %\nChihuahua 0.5 %\nLabrador_retriever 0.3 %",
+"png": null
+},
+"save": {
+"text": "",
+"png": null
+},
+"guess": {
+"text": "",
+"png": null
+},
+"page": {
+"text": "* Running on local URL:  http://127.0.0.1:7860\n* To create a public link, set `share=True` in `launch()`.",
+"png": null
+}
+}

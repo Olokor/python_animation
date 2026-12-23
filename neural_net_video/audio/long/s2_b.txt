@@ -1,0 +1,1 @@
+Two of the points are red, and two are blue. A point is red when exactly one input is on. This rule is called X O R.

@@ -1,0 +1,539 @@
+1
+00:00:00,400 --> 00:00:02,272
+This is Elon.
+
+2
+00:00:02,322 --> 00:00:06,258
+His two biggest companies might become one. And he's not allowed in the room.
+
+3
+00:00:06,557 --> 00:00:10,253
+In June, SpaceX sold shares to the public for the first time.
+
+4
+00:00:10,374 --> 00:00:13,397
+It was the biggest stock market debut in history.
+
+5
+00:00:13,518 --> 00:00:17,981
+Overnight, he became the first person reported to be worth a trillion dollars.
+
+6
+00:00:18,102 --> 00:00:22,518
+Four months later, he confirmed Tesla and SpaceX were studying a merger.
+
+7
+00:00:22,638 --> 00:00:26,262
+Together, worth about three and a half trillion dollars.
+
+8
+00:00:26,382 --> 00:00:28,782
+But he owns a big piece of both companies.
+
+9
+00:00:28,902 --> 00:00:31,374
+So he's sitting on both sides of the table.
+
+10
+00:00:31,493 --> 00:00:33,893
+Which means the deal has to be made without him.
+
+11
+00:00:34,014 --> 00:00:38,694
+A $3.5 trillion deal. Negotiated by everyone except him.
+
+12
+00:00:38,993 --> 00:00:41,322
+Teacher: Who's the father of the bride?
+
+13
+00:00:41,402 --> 00:00:43,274
+Teacher: Elon.
+
+14
+00:00:43,353 --> 00:00:45,537
+Teacher: And the father of the groom?
+
+15
+00:00:45,618 --> 00:00:50,466
+Teacher: Also Elon. That's why he's not allowed to write the prenup.
+
+16
+00:00:50,545 --> 00:00:55,369
+So who decides? How do you split something this big? And why does he want it at all?
+
+17
+00:00:57,190 --> 00:01:00,358
+June twelfth, 2026. New York.
+
+18
+00:01:00,478 --> 00:01:04,438
+SpaceX priced its shares at a hundred and thirty-five dollars each.
+
+19
+00:01:04,558 --> 00:01:08,950
+It raised seventy-five billion dollars. The largest IPO ever.
+
+20
+00:01:09,070 --> 00:01:14,422
+By the close, the stock was up nineteen percent, at about a hundred and sixty-one dollars.
+
+21
+00:01:14,542 --> 00:01:18,454
+That valued the rocket company at around two point one trillion dollars.
+
+22
+00:01:18,573 --> 00:01:22,293
+And only about four percent of the company was actually up for trading.
+
+23
+00:01:22,414 --> 00:01:24,694
+Teacher: I got some SpaceX.
+
+24
+00:01:24,774 --> 00:01:26,646
+Teacher: How much?
+
+25
+00:01:26,725 --> 00:01:28,766
+Teacher: Roughly one bolt.
+
+26
+00:01:28,846 --> 00:01:36,454
+Months earlier, in February, SpaceX had bought Musk's AI company, xAI, which also owned the social network X.
+
+27
+00:01:36,573 --> 00:01:41,134
+So the rocket company is also an AI company, and a social media company.
+
+28
+00:01:41,253 --> 00:01:47,589
+And it still loses money. Last year it booked about eighteen point seven billion dollars of revenue, and no profit.
+
+29
+00:01:47,709 --> 00:01:50,805
+Investors paid around ninety times its yearly sales.
+
+30
+00:01:50,925 --> 00:01:57,237
+Picture a lemonade stand that sells a hundred dollars a year. At that price, you'd pay nine thousand dollars to buy it.
+
+31
+00:01:57,357 --> 00:02:01,221
+They aren't paying for today. They're paying for Mars and AI in space.
+
+32
+00:02:03,221 --> 00:02:05,357
+Here's the whole problem in one picture.
+
+33
+00:02:05,477 --> 00:02:08,310
+Musk owns about forty-two percent of SpaceX.
+
+34
+00:02:08,430 --> 00:02:14,117
+His special class of shares carries ten votes each, so he controls more than eighty percent of the votes.
+
+35
+00:02:14,237 --> 00:02:19,973
+At Tesla he owns about twenty percent, after exercising more than three hundred million options in June.
+
+36
+00:02:20,093 --> 00:02:23,813
+Now imagine SpaceX buys Tesla, paying with its own shares.
+
+37
+00:02:23,933 --> 00:02:27,317
+Every extra dollar SpaceX pays goes to Tesla's owners.
+
+38
+00:02:27,437 --> 00:02:30,677
+As a Tesla owner, Musk gets twenty cents of that dollar.
+
+39
+00:02:30,798 --> 00:02:33,990
+As a SpaceX owner, he loses forty-two cents of it.
+
+40
+00:02:34,110 --> 00:02:38,934
+So on paper, every extra dollar paid for Tesla costs him about twenty-two cents.
+
+41
+00:02:39,054 --> 00:02:46,782
+And at this size, tiny changes are huge. Move the split by one percentage point, and thirty-five billion dollars changes hands.
+
+42
+00:02:46,902 --> 00:02:50,334
+That's about a hundred dollars for every person in the United States.
+
+43
+00:02:50,454 --> 00:02:53,502
+Teacher: So on paper, he'd rather Tesla sold cheap?
+
+44
+00:02:53,581 --> 00:02:56,918
+Teacher: On paper. That's why he isn't in the room.
+
+45
+00:02:56,997 --> 00:02:58,870
+Teacher: So who is?
+
+46
+00:02:58,949 --> 00:03:02,405
+Teacher: People whose whole job is making Tesla expensive.
+
+47
+00:03:02,485 --> 00:03:09,133
+To be fair, Musk says he supports a merger and has stepped back from the talks. Independent directors are negotiating.
+
+48
+00:03:09,253 --> 00:03:13,021
+Same man. Two pockets. Pulling opposite ways.
+
+49
+00:03:15,021 --> 00:03:18,837
+October twentieth. SpaceX's third-quarter earnings call.
+
+50
+00:03:18,957 --> 00:03:26,373
+An analyst asked about a merger with Tesla. Musk said both companies had formed special committees, at the request of shareholders.
+
+51
+00:03:26,493 --> 00:03:32,493
+A special committee is a small group of independent directors. People with no money riding on one side.
+
+52
+00:03:32,614 --> 00:03:36,334
+They hire their own bankers and lawyers. And they can say no.
+
+53
+00:03:36,454 --> 00:03:42,526
+Musk called himself a conflicted party. He described the process as an odd kabuki dance, and said this.
+
+54
+00:03:42,646 --> 00:03:44,566
+I can't be in the conversation.
+
+55
+00:03:44,966 --> 00:03:48,349
+Tesla's committee is led by its chair, Robyn Denholm.
+
+56
+00:03:48,469 --> 00:03:51,734
+SpaceX's committee has six independent directors.
+
+57
+00:03:51,853 --> 00:03:57,301
+Two days later, SpaceX filed its quarterly report. Buried inside was one sentence.
+
+58
+00:03:57,421 --> 00:04:02,078
+Any deal needs approval from its committee, its board, and its controlling shareholder.
+
+59
+00:04:02,198 --> 00:04:04,550
+The controlling shareholder is Musk.
+
+60
+00:04:04,670 --> 00:04:07,166
+Teacher: So we negotiate without him.
+
+61
+00:04:07,246 --> 00:04:09,118
+Teacher: Correct.
+
+62
+00:04:09,198 --> 00:04:11,550
+Teacher: And then he signs off on it.
+
+63
+00:04:11,629 --> 00:04:17,197
+Teacher: Also correct. He's out in the hallway. Holding the key.
+
+64
+00:04:17,278 --> 00:04:20,206
+He can't negotiate it. He can still veto it.
+
+65
+00:04:22,206 --> 00:04:26,286
+So how do you merge two giants? Reports describe a few options.
+
+66
+00:04:26,406 --> 00:04:32,526
+SpaceX could buy Tesla in an all-stock deal. Tesla owners would swap their shares for SpaceX shares.
+
+67
+00:04:32,646 --> 00:04:35,838
+Or both companies could sit under one brand new parent.
+
+68
+00:04:35,958 --> 00:04:41,886
+Either way, the number that matters is the exchange ratio. How many new shares each old share becomes.
+
+69
+00:04:42,006 --> 00:04:46,110
+Think of one giant pizza, worth three and a half trillion dollars.
+
+70
+00:04:46,230 --> 00:04:56,358
+If SpaceX is worth about two trillion, and Tesla about one and a half, SpaceX owners get about fifty-seven percent of the slices. Tesla owners, about forty-three.
+
+71
+00:04:56,478 --> 00:05:00,774
+But those values move every day. And each side will argue about the future.
+
+72
+00:05:00,894 --> 00:05:08,670
+Analysts expect SpaceX's revenue to jump from about forty-nine billion dollars this year to three hundred and thirty-six billion in 2028.
+
+73
+00:05:08,790 --> 00:05:16,230
+Tesla's car sales, meanwhile, fell for a second year in a row in 2025. Its profit dropped forty-six percent.
+
+74
+00:05:16,350 --> 00:05:20,670
+But Tesla's investors are betting on robotaxis and humanoid robots.
+
+75
+00:05:20,790 --> 00:05:23,502
+Teacher: Fifty-seven, forty-three.
+
+76
+00:05:23,581 --> 00:05:25,454
+Teacher: Says who?
+
+77
+00:05:25,533 --> 00:05:27,909
+Teacher: Today's stock prices.
+
+78
+00:05:27,990 --> 00:05:29,862
+Teacher: And tomorrow?
+
+79
+00:05:29,942 --> 00:05:32,365
+Teacher: Tomorrow we argue again.
+
+80
+00:05:32,446 --> 00:05:38,446
+Then there's control. SpaceX shares come in two classes, and Musk's class carries ten votes per share.
+
+81
+00:05:38,566 --> 00:05:45,262
+Tesla shares get one vote each. In a SpaceX takeover, Tesla's owners would move into a company he controls.
+
+82
+00:05:45,382 --> 00:05:48,478
+More slices of the future. Less say over it.
+
+83
+00:05:50,478 --> 00:05:53,934
+Even if both committees agree, Tesla's owners get a vote.
+
+84
+00:05:54,054 --> 00:06:00,918
+And the bar is high. A merger needs a majority of all Tesla shares that exist. Not just most of the votes cast.
+
+85
+00:06:01,038 --> 00:06:03,413
+Musk himself called it quite a high hurdle.
+
+86
+00:06:03,533 --> 00:06:07,134
+Here's why. A share that never votes counts the same as a no.
+
+87
+00:06:07,254 --> 00:06:11,790
+Imagine a class election where every student who stays home counts as a vote against.
+
+88
+00:06:11,910 --> 00:06:15,342
+Musk's roughly twenty percent fills the first part of the jar.
+
+89
+00:06:15,462 --> 00:06:20,934
+The other thirty percent has to come from millions of other owners. Many hold a few shares in an app.
+
+90
+00:06:21,054 --> 00:06:29,094
+That's why a new program matters. Tesla won approval from the US securities regulator to let small investors vote with the board automatically.
+
+91
+00:06:29,214 --> 00:06:33,486
+People who sign up choose what it covers. One option includes mergers.
+
+92
+00:06:33,606 --> 00:06:39,342
+Supporters call it a way to give small investors a voice. Critics say it makes it easier for the board to win.
+
+93
+00:06:39,462 --> 00:06:42,174
+Teacher: Wait. My app can vote for me?
+
+94
+00:06:42,254 --> 00:06:44,150
+Teacher: Only if you switched it on.
+
+95
+00:06:44,230 --> 00:06:46,102
+Teacher: Did I?
+
+96
+00:06:46,182 --> 00:06:48,174
+Teacher: That's a very good question.
+
+97
+00:06:48,254 --> 00:06:52,958
+One more twist. Both companies moved their legal homes from Delaware to Texas.
+
+98
+00:06:53,078 --> 00:07:01,718
+Texas law makes it harder to sue directors. And in an all-stock deal with SpaceX, Tesla owners would likely lose the right to ask a court for a higher price.
+
+99
+00:07:01,838 --> 00:07:08,270
+Last time Tesla bought a company tied to Musk, SolarCity in 2016, the lawsuit lasted seven years.
+
+100
+00:07:08,390 --> 00:07:11,030
+Tesla won in the end, in 2023.
+
+101
+00:07:11,150 --> 00:07:14,054
+Half of every share. Even the sleeping ones.
+
+102
+00:07:16,054 --> 00:07:20,518
+So why merge at all? Musk's answer comes down to chips, robots and AI.
+
+103
+00:07:20,638 --> 00:07:26,710
+In March, Tesla and SpaceX announced Terafab, a joint chip factory in Austin, Texas.
+
+104
+00:07:26,830 --> 00:07:30,430
+The goal: chips with a terawatt of computing power every year.
+
+105
+00:07:30,550 --> 00:07:34,966
+In his words: we either build the Terafab, or we don't have the chips.
+
+106
+00:07:35,086 --> 00:07:38,350
+He said about eighty percent of that computing would go to space.
+
+107
+00:07:38,470 --> 00:07:43,846
+SpaceX has asked US regulators to let it launch up to one million data-center satellites.
+
+108
+00:07:43,966 --> 00:07:47,878
+The idea: run AI in orbit, powered by sunlight.
+
+109
+00:07:47,998 --> 00:07:52,726
+Tesla's cars and robots need the same chips. One company could plan it all.
+
+110
+00:07:52,846 --> 00:07:58,822
+The money is already tangled. In January, Tesla agreed to invest two billion dollars in xAI.
+
+111
+00:07:58,942 --> 00:08:03,814
+Weeks later SpaceX bought xAI, and Tesla's stake turned into SpaceX shares.
+
+112
+00:08:03,934 --> 00:08:06,958
+Teacher: So Tesla owns a bit of SpaceX.
+
+113
+00:08:07,038 --> 00:08:10,014
+Teacher: And SpaceX might buy all of Tesla.
+
+114
+00:08:10,094 --> 00:08:12,086
+Teacher: So who owns who?
+
+115
+00:08:12,166 --> 00:08:15,382
+Teacher: Ask the committee. Not him.
+
+116
+00:08:15,462 --> 00:08:22,782
+Critics see a risk. Tesla makes a profit. SpaceX still loses money. Tesla owners would be swapping one for the other.
+
+117
+00:08:22,902 --> 00:08:28,662
+Fans see one company with rockets, AI, chips and robots, worth more together than apart.
+
+118
+00:08:28,782 --> 00:08:31,854
+Same pizza. Two very different forecasts.
+
+119
+00:08:33,854 --> 00:08:38,270
+December third. Tesla's annual meeting, at its factory in Austin.
+
+120
+00:08:38,389 --> 00:08:40,669
+Investors hoped for news about the deal.
+
+121
+00:08:40,789 --> 00:08:46,693
+Instead, chair Robyn Denholm said the merger was not on the agenda, and there would be no questions about it.
+
+122
+00:08:46,813 --> 00:08:51,445
+Her words: while we are making progress, we have not yet reached agreement.
+
+123
+00:08:51,565 --> 00:08:57,709
+Two big proxy advisers had urged shareholders to vote against her re-election. She was re-elected anyway.
+
+124
+00:08:57,829 --> 00:09:01,885
+Bloomberg had reported in November that a deal could come as soon as December.
+
+125
+00:09:02,005 --> 00:09:07,885
+On the prediction market Polymarket, bettors put the odds of an announcement this year at thirty-six percent.
+
+126
+00:09:08,005 --> 00:09:10,957
+By the end of 2027? Ninety percent.
+
+127
+00:09:11,077 --> 00:09:17,005
+And Musk can't sell his SpaceX shares until June 2027 anyway. They're locked up after the IPO.
+
+128
+00:09:17,125 --> 00:09:20,461
+No deal yet. Two committees. And a clock.
+
+129
+00:09:22,461 --> 00:09:25,341
+So, can Elon Musk merge his own companies?
+
+130
+00:09:25,461 --> 00:09:31,629
+Not alone. It takes two committees, two boards, and more than half of every Tesla share in existence.
+
+131
+00:09:31,750 --> 00:09:36,142
+And the number to watch isn't the three and a half trillion. It's the slice.
+
+132
+00:09:36,261 --> 00:09:39,405
+Every percentage point is thirty-five billion dollars.
+
+133
+00:09:39,525 --> 00:09:43,389
+Right now that slice is being argued over in a room he can't enter.
+
+134
+00:09:43,509 --> 00:09:47,374
+When that door opens, Tesla's owners will finally see the price.
+
+135
+00:09:47,494 --> 00:09:51,214
+He built both machines. Someone else decides how they're joined.

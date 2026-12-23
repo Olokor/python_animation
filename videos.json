@@ -1,0 +1,1295 @@
+[
+  {
+    "title": "Why No One Can Copy ASML?",
+    "channel": "Tradeoff Layer",
+    "views": 2670655,
+    "likes": 14285,
+    "duration_sec": 756,
+    "upload_date": "20261018",
+    "subscribers": 18200,
+    "description": "Why can't anyone copy ASML? Every advanced AI chip, from Nvidia's GPUs to the chip in your phone, is printed by an EUV lithography machine that only one company on Earth can build. This is the story of how ASML went from a leaky shed in Eindhoven to the most important company in the semiconductor industry, and why not even China can catch up.\n\nInside the machine, a laser hits a drop of molten tin fifty thousand times a second to make extreme ultraviolet light. Zeiss mirrors so smooth that, blown up to the size of Germany, their biggest bump would be a tenth of a millimeter. A wafer table that ",
+    "url": "https://www.youtube.com/watch?v=KTY7TnGIVNY",
+    "transcript": [
+      {
+        "start": 0.0,
+        "text": "The whole future of AI depends on a"
+      },
+      {
+        "start": 2.24,
+        "text": "laser hitting a drop of tin 50,000 times"
+      },
+      {
+        "start": 5.199,
+        "text": "a second in a box built in one Dutch"
+      },
+      {
+        "start": 7.48,
+        "text": "town. Only one company on Earth can"
+      },
+      {
+        "start": 9.52,
+        "text": "build that box. Japan tried and quit."
+      },
+      {
+        "start": 12.159,
+        "text": "America's last big maker sold out to it."
+      },
+      {
+        "start": 14.239,
+        "text": "China is trying in secret. So, how did a"
+      },
+      {
+        "start": 16.84,
+        "text": "company born in a leaky shed end up"
+      },
+      {
+        "start": 19.04,
+        "text": "alone at the top? Here's the strange"
+      },
+      {
+        "start": 20.879,
+        "text": "part. What makes ASML impossible to copy"
+      },
+      {
+        "start": 24.079,
+        "text": "is the very thing that almost killed it."
+      },
+      {
+        "start": 26.079,
+        "text": "Eindhoven, the Netherlands, 1984. Arthur"
+      },
+      {
+        "start": 29.2,
+        "text": "del Prado has built a company selling"
+      },
+      {
+        "start": 30.92,
+        "text": "equipment to chip makers. Now, he wants"
+      },
+      {
+        "start": 33.439,
+        "text": "into one of the hardest parts of their"
+      },
+      {
+        "start": 34.959,
+        "text": "business, printing the microscopic"
+      },
+      {
+        "start": 37.04,
+        "text": "patterns that become circuits. Philips,"
+      },
+      {
+        "start": 39.4,
+        "text": "the electronics giant, already has a"
+      },
+      {
+        "start": 41.24,
+        "text": "machine for that, but it can't sell it."
+      },
+      {
+        "start": 43.04,
+        "text": "So, Philips pushes the project out the"
+      },
+      {
+        "start": 44.919,
+        "text": "door into a joint company with del"
+      },
+      {
+        "start": 46.84,
+        "text": "Prado's firm, ASM International. The new"
+      },
+      {
+        "start": 49.04,
+        "text": "company is called ASML Lithography, A S"
+      },
+      {
+        "start": 52.24,
+        "text": "M L. It gets a few dozen people, a leaky"
+      },
+      {
+        "start": 54.799,
+        "text": "shed next to a Philips office, and 17"
+      },
+      {
+        "start": 57.119,
+        "text": "machines nobody wants. Each partner is"
+      },
+      {
+        "start": 59.759,
+        "text": "supposed to put in $2.1 million. Philips"
+      },
+      {
+        "start": 63.119,
+        "text": "counts the 17 unsold machines as most of"
+      },
+      {
+        "start": 65.48,
+        "text": "its share and wires $300,000. Market"
+      },
+      {
+        "start": 69.16,
+        "text": "share, zero."
+      },
+      {
+        "start": 71.12,
+        "text": "The new boss, Frits van Hout gets a"
+      },
+      {
+        "start": 73.08,
+        "text": "warning from his own engineers. Not to"
+      },
+      {
+        "start": 75.48,
+        "text": "burst your bubble, but we think you're"
+      },
+      {
+        "start": 77.16,
+        "text": "crazy to come back here. The steppers"
+      },
+      {
+        "start": 79.44,
+        "text": "are a bottomless pit."
+      },
+      {
+        "start": 81.239,
+        "text": "Steppers, that's what these chip"
+      },
+      {
+        "start": 83.08,
+        "text": "printing machines were called. And it"
+      },
+      {
+        "start": 84.839,
+        "text": "got worse. Chips are made in clean"
+      },
+      {
+        "start": 86.959,
+        "text": "rooms, rooms so clean that one speck of"
+      },
+      {
+        "start": 89.48,
+        "text": "dust could ruin a chip. ASML's first"
+      },
+      {
+        "start": 92.279,
+        "text": "machine, the PAS 2000, moved the wafer"
+      },
+      {
+        "start": 95.04,
+        "text": "with oil pressure, like the power"
+      },
+      {
+        "start": 96.8,
+        "text": "steering in a car."
+      },
+      {
+        "start": 98.559,
+        "text": "And like a lot of old cars, it leaked."
+      },
+      {
+        "start": 101.16,
+        "text": "After all the cleanup was done and the"
+      },
+      {
+        "start": 102.8,
+        "text": "customers came in, it was smelling like"
+      },
+      {
+        "start": 104.76,
+        "text": "an old car shop. That's Martin van den"
+      },
+      {
+        "start": 107.279,
+        "text": "Brink, one of the first engineers, fresh"
+      },
+      {
+        "start": 109.639,
+        "text": "out of university. Years later, he"
+      },
+      {
+        "start": 111.8,
+        "text": "explained why he took a job at a company"
+      },
+      {
+        "start": 113.68,
+        "text": "like this."
+      },
+      {
+        "start": 115.12,
+        "text": "I said yes because I couldn't care less."
+      },
+      {
+        "start": 117.76,
+        "text": "He would stay for 40 years. ASML ripped"
+      },
+      {
+        "start": 120.919,
+        "text": "out the oil and switched to electric"
+      },
+      {
+        "start": 122.48,
+        "text": "motors. Within 2 years, Van den Brink,"
+      },
+      {
+        "start": 125.08,
+        "text": "still in his 20s, was leading one of its"
+      },
+      {
+        "start": 127.12,
+        "text": "most important projects. But the company"
+      },
+      {
+        "start": 129.559,
+        "text": "still had no money. And that's when it"
+      },
+      {
+        "start": 131.679,
+        "text": "made the decision that changed"
+      },
+      {
+        "start": 133.119,
+        "text": "everything."
+      },
+      {
+        "start": 134.24,
+        "text": "The giants of this business were"
+      },
+      {
+        "start": 135.559,
+        "text": "Japanese. Nikon and Canon made almost"
+      },
+      {
+        "start": 137.919,
+        "text": "everything themselves. Lenses, motors,"
+      },
+      {
+        "start": 140.759,
+        "text": "the lot. ASML couldn't afford that. So,"
+      },
+      {
+        "start": 143.479,
+        "text": "it did the opposite. It bought the best"
+      },
+      {
+        "start": 145.24,
+        "text": "parts from specialists and kept one job"
+      },
+      {
+        "start": 147.36,
+        "text": "for itself, making them all work"
+      },
+      {
+        "start": 149.16,
+        "text": "together. Picture a Formula 1 team too"
+      },
+      {
+        "start": 151.32,
+        "text": "poor to build its own engine. So, it"
+      },
+      {
+        "start": 153.119,
+        "text": "buys the engine from Ferrari, the tires"
+      },
+      {
+        "start": 155.08,
+        "text": "from Pirelli, and puts everything into"
+      },
+      {
+        "start": 157.08,
+        "text": "making the car win. ASML's Ferrari was"
+      },
+      {
+        "start": 159.479,
+        "text": "Zeiss, a German optics company. Zeiss"
+      },
+      {
+        "start": 161.959,
+        "text": "made the lenses. In 1988, ASML nearly"
+      },
+      {
+        "start": 164.8,
+        "text": "died anyway. Its Dutch partner pulled"
+      },
+      {
+        "start": 167.119,
+        "text": "out and Philips came close to shutting"
+      },
+      {
+        "start": 168.919,
+        "text": "it down. One Philips board member, Henk"
+      },
+      {
+        "start": 171.52,
+        "text": "Bodd\u00e9, talked his colleagues into one"
+      },
+      {
+        "start": 173.6,
+        "text": "final helping hand. In 1991, it paid"
+      },
+      {
+        "start": 176.919,
+        "text": "off. The PAS 5500, built in modules like"
+      },
+      {
+        "start": 181.0,
+        "text": "Lego. When something broke in a"
+      },
+      {
+        "start": 182.679,
+        "text": "customer's factory, you swap the module"
+      },
+      {
+        "start": 184.72,
+        "text": "and kept going. IBM bought it. That"
+      },
+      {
+        "start": 186.6,
+        "text": "machine kept ASML alive. But in 1995,"
+      },
+      {
+        "start": 190.36,
+        "text": "Nikon and Canon still had more than"
+      },
+      {
+        "start": 192.04,
+        "text": "three quarters of the market. ASML had"
+      },
+      {
+        "start": 194.679,
+        "text": "16%. Then, around 2001, ASML taught its"
+      },
+      {
+        "start": 198.6,
+        "text": "machine to do two things at once."
+      },
+      {
+        "start": 200.519,
+        "text": "Before, a machine would load a wafer,"
+      },
+      {
+        "start": 202.679,
+        "text": "measure it, and only then print on it."
+      },
+      {
+        "start": 205.119,
+        "text": "While it measured, the most expensive"
+      },
+      {
+        "start": 206.919,
+        "text": "part of the machine sat waiting. ASML's"
+      },
+      {
+        "start": 209.119,
+        "text": "new machine, Twinscan, had two tables."
+      },
+      {
+        "start": 211.839,
+        "text": "While one wafer was being printed, the"
+      },
+      {
+        "start": 213.72,
+        "text": "next one was already being measured."
+      },
+      {
+        "start": 215.48,
+        "text": "Nikon's machines could be a touch more"
+      },
+      {
+        "start": 217.119,
+        "text": "precise. ASML's were faster. And in a"
+      },
+      {
+        "start": 220.119,
+        "text": "chip factory, more wafers every hour"
+      },
+      {
+        "start": 222.239,
+        "text": "means more money. Around this time, the"
+      },
+      {
+        "start": 224.519,
+        "text": "company from the shed passed Nikon. ASML"
+      },
+      {
+        "start": 227.519,
+        "text": "was number one. December 2001. A"
+      },
+      {
+        "start": 230.72,
+        "text": "conference in the United States. The"
+      },
+      {
+        "start": 232.72,
+        "text": "whole industry is stuck. To draw thinner"
+      },
+      {
+        "start": 235.16,
+        "text": "lines on a chip, you need a thinner pen."
+      },
+      {
+        "start": 237.559,
+        "text": "For light, that means a shorter"
+      },
+      {
+        "start": 239.08,
+        "text": "wavelength. So, everyone was moving from"
+      },
+      {
+        "start": 241.279,
+        "text": "light of 193 nm to 157. But, the new"
+      },
+      {
+        "start": 245.119,
+        "text": "lenses split the light in two, and the"
+      },
+      {
+        "start": 247.08,
+        "text": "picture blurred. It was built into the"
+      },
+      {
+        "start": 248.759,
+        "text": "crystal itself. There was no fixing it."
+      },
+      {
+        "start": 250.839,
+        "text": "At that conference, an ASML researcher"
+      },
+      {
+        "start": 253.08,
+        "text": "named Jan Mulkens heard an old idea come"
+      },
+      {
+        "start": 255.44,
+        "text": "back. Put a thin layer of purified water"
+      },
+      {
+        "start": 258.32,
+        "text": "under the lens. Water bends light. It's"
+      },
+      {
+        "start": 260.64,
+        "text": "why a straw looks broken in a glass."
+      },
+      {
+        "start": 262.839,
+        "text": "Inside water, the old light acts like"
+      },
+      {
+        "start": 265.04,
+        "text": "light of about 134 nm. A thinner pen"
+      },
+      {
+        "start": 268.76,
+        "text": "with no new laser. TSMC's Burn Lin was"
+      },
+      {
+        "start": 271.399,
+        "text": "pushing the same idea. But, water inside"
+      },
+      {
+        "start": 273.64,
+        "text": "a precision machine sounded crazy. Water"
+      },
+      {
+        "start": 276.279,
+        "text": "was associated with splashes, droplets,"
+      },
+      {
+        "start": 278.6,
+        "text": "and bubbles. Would that really work in a"
+      },
+      {
+        "start": 280.6,
+        "text": "complex and highly accurate imaging"
+      },
+      {
+        "start": 282.519,
+        "text": "system? ASML bet that it would. Its"
+      },
+      {
+        "start": 285.2,
+        "text": "first prototype was printing by the"
+      },
+      {
+        "start": 286.88,
+        "text": "autumn of 2003. Nikon followed a year"
+      },
+      {
+        "start": 289.279,
+        "text": "later. Canon never shipped one. By 2006,"
+      },
+      {
+        "start": 292.359,
+        "text": "ASML had about three quarters of this"
+      },
+      {
+        "start": 294.399,
+        "text": "new market. But, water could only"
+      },
+      {
+        "start": 296.44,
+        "text": "stretch the old light so far. The next"
+      },
+      {
+        "start": 298.919,
+        "text": "step was a far shorter light, 13.5 nm,"
+      },
+      {
+        "start": 303.08,
+        "text": "extreme ultraviolet, EUV. Scientists had"
+      },
+      {
+        "start": 307.0,
+        "text": "shown it could print patterns. Almost"
+      },
+      {
+        "start": 309.2,
+        "text": "nobody thought it would ever work in a"
+      },
+      {
+        "start": 310.839,
+        "text": "factory. One American researcher"
+      },
+      {
+        "start": 312.88,
+        "text": "remembered a professor asking him, \"But,"
+      },
+      {
+        "start": 315.04,
+        "text": "can you actually do anything useful with"
+      },
+      {
+        "start": 316.76,
+        "text": "this stuff?\" In 1997, Intel led a group"
+      },
+      {
+        "start": 320.08,
+        "text": "of American companies paying three US"
+      },
+      {
+        "start": 322.16,
+        "text": "national labs to find out. ASML got in."
+      },
+      {
+        "start": 325.399,
+        "text": "Japanese companies didn't. In 2006, ASML"
+      },
+      {
+        "start": 328.959,
+        "text": "shipped its first two EUV test machines."
+      },
+      {
+        "start": 331.76,
+        "text": "They worked, barely. The light was so"
+      },
+      {
+        "start": 334.359,
+        "text": "weak that they crawled. The man who"
+      },
+      {
+        "start": 336.399,
+        "text": "started ASML's EUV program, Jos"
+      },
+      {
+        "start": 338.88,
+        "text": "Benschop, later admitted, \"I once said"
+      },
+      {
+        "start": 341.399,
+        "text": "naively that EUV would be in volume"
+      },
+      {
+        "start": 343.64,
+        "text": "production in 2006.\""
+      },
+      {
+        "start": 345.843,
+        "text": "[sighs][gasps] He was off by 13 years."
+      },
+      {
+        "start": 349.119,
+        "text": "And by 2012, the money was running out."
+      },
+      {
+        "start": 351.559,
+        "text": "So, ASML did something suppliers never"
+      },
+      {
+        "start": 353.959,
+        "text": "do. It asked its customers to pay for"
+      },
+      {
+        "start": 356.44,
+        "text": "the future. Intel bought 15%of ASML."
+      },
+      {
+        "start": 360.0,
+        "text": "TSMC bought five. Samsung, three."
+      },
+      {
+        "start": 363.119,
+        "text": "Together, almost 4 billion euros for"
+      },
+      {
+        "start": 365.32,
+        "text": "shares, plus about 1.4 billion more for"
+      },
+      {
+        "start": 367.92,
+        "text": "research. These three fight over every"
+      },
+      {
+        "start": 370.44,
+        "text": "nanometer. So, why would they fund the"
+      },
+      {
+        "start": 372.6,
+        "text": "same supplier? Because the bet was too"
+      },
+      {
+        "start": 375.04,
+        "text": "big for any one of them. If EUV failed,"
+      },
+      {
+        "start": 377.72,
+        "text": "they all hit the same wall. If it"
+      },
+      {
+        "start": 379.64,
+        "text": "worked, they all needed it. So, they"
+      },
+      {
+        "start": 382.0,
+        "text": "split the risk. ASML used its new"
+      },
+      {
+        "start": 384.359,
+        "text": "strength to buy the company making its"
+      },
+      {
+        "start": 386.16,
+        "text": "light source, Cymer, in San Diego."
+      },
+      {
+        "start": 388.6,
+        "text": "Vandenbrink, now its technology chief,"
+      },
+      {
+        "start": 390.839,
+        "text": "put it bluntly to Peter Wennink, then"
+      },
+      {
+        "start": 392.72,
+        "text": "the finance chief. \"We will not make it"
+      },
+      {
+        "start": 394.919,
+        "text": "if we do not do this.\" Meanwhile,"
+      },
+      {
+        "start": 397.0,
+        "text": "Nikon's annual report said its own EUV"
+      },
+      {
+        "start": 399.32,
+        "text": "work had not gone as planned. After"
+      },
+      {
+        "start": 401.239,
+        "text": "2013, it stopped mentioning EUV. ASML"
+      },
+      {
+        "start": 404.88,
+        "text": "was the only one left in the race. So,"
+      },
+      {
+        "start": 407.44,
+        "text": "let's go inside the box. A generator"
+      },
+      {
+        "start": 409.44,
+        "text": "fires drops of molten tin through a"
+      },
+      {
+        "start": 411.399,
+        "text": "vacuum. Each one is about a third the"
+      },
+      {
+        "start": 413.559,
+        "text": "width of a human hair, flying at around"
+      },
+      {
+        "start": 415.679,
+        "text": "250 km/h. A laser, built by the German"
+      },
+      {
+        "start": 419.239,
+        "text": "company Trumpf, hits each drop twice."
+      },
+      {
+        "start": 421.839,
+        "text": "The first pulse flattens it into a"
+      },
+      {
+        "start": 423.48,
+        "text": "pancake. The second blasts it into"
+      },
+      {
+        "start": 425.64,
+        "text": "plasma, about 40 times hotter than the"
+      },
+      {
+        "start": 428.119,
+        "text": "surface of the sun."
+      },
+      {
+        "start": 429.679,
+        "text": "That plasma glows with EUV light, 50,000"
+      },
+      {
+        "start": 433.399,
+        "text": "times a second."
+      },
+      {
+        "start": 434.88,
+        "text": "Imagine shooting a mosquito out of the"
+      },
+      {
+        "start": 436.6,
+        "text": "air with a sniper rifle. Now put the"
+      },
+      {
+        "start": 438.799,
+        "text": "sniper and the mosquito on a roller"
+      },
+      {
+        "start": 440.76,
+        "text": "coaster."
+      },
+      {
+        "start": 442.44,
+        "text": "Then the light has to travel. And EUV"
+      },
+      {
+        "start": 444.88,
+        "text": "light is swallowed by almost everything."
+      },
+      {
+        "start": 447.2,
+        "text": "Even air. Even glass. So, there are no"
+      },
+      {
+        "start": 449.959,
+        "text": "lenses. Only mirrors in a vacuum."
+      },
+      {
+        "start": 453.08,
+        "text": "Zeiss makes them from about a hundred"
+      },
+      {
+        "start": 455.0,
+        "text": "layers just a few nanometers thick. Blow"
+      },
+      {
+        "start": 457.2,
+        "text": "one up to the size of Germany, and its"
+      },
+      {
+        "start": 459.08,
+        "text": "biggest bump would be be tenth of a"
+      },
+      {
+        "start": 460.6,
+        "text": "millimeter high. And under the light,"
+      },
+      {
+        "start": 462.359,
+        "text": "the wafer sits on a table floating on"
+      },
+      {
+        "start": 464.359,
+        "text": "magnets. It accelerates faster than a"
+      },
+      {
+        "start": 466.72,
+        "text": "fighter jet, then stops to within about"
+      },
+      {
+        "start": 468.839,
+        "text": "the width of an atom. For years, the"
+      },
+      {
+        "start": 470.72,
+        "text": "light kept failing. Just before"
+      },
+      {
+        "start": 472.0,
+        "text": "Christmas 2017, the team finally"
+      },
+      {
+        "start": 474.519,
+        "text": "reported stable power. In January, it"
+      },
+      {
+        "start": 477.239,
+        "text": "collapsed. Tin from the plasma was"
+      },
+      {
+        "start": 479.48,
+        "text": "fogging the main mirror. The fix, found"
+      },
+      {
+        "start": 481.959,
+        "text": "in February, was tiny."
+      },
+      {
+        "start": 484.079,
+        "text": "A small amount of oxygen added to the"
+      },
+      {
+        "start": 486.04,
+        "text": "vacuum. That might have been the most"
+      },
+      {
+        "start": 487.799,
+        "text": "exciting moment of introducing EUV. In"
+      },
+      {
+        "start": 490.679,
+        "text": "2019, the first phones with EUV made"
+      },
+      {
+        "start": 493.2,
+        "text": "chips went on sale. Samsung's Galaxy"
+      },
+      {
+        "start": 495.48,
+        "text": "Note 10. Then Huawei's Mate 30, with a"
+      },
+      {
+        "start": 498.279,
+        "text": "chip made at TSMC. At a workshop that"
+      },
+      {
+        "start": 501.08,
+        "text": "year, Ben Schop held up his phone. 13"
+      },
+      {
+        "start": 503.64,
+        "text": "years late, EUV was in his pocket. Then"
+      },
+      {
+        "start": 506.799,
+        "text": "came the twist. Within a year, the"
+      },
+      {
+        "start": 509.0,
+        "text": "United States had cut Huawei off from"
+      },
+      {
+        "start": 511.0,
+        "text": "TSMC. And the one EUV machine a Chinese"
+      },
+      {
+        "start": 514.039,
+        "text": "chip maker had ordered never left the"
+      },
+      {
+        "start": 516.0,
+        "text": "Netherlands. We'll come back to that."
+      },
+      {
+        "start": 517.719,
+        "text": "Today's newest machine is called"
+      },
+      {
+        "start": 519.32,
+        "text": "High-NA. It's about the size of a"
+      },
+      {
+        "start": 521.52,
+        "text": "double-decker bus, and it weighs more"
+      },
+      {
+        "start": 523.2,
+        "text": "than 150 tons. It reportedly costs"
+      },
+      {
+        "start": 526.239,
+        "text": "around $380 million."
+      },
+      {
+        "start": 529.0,
+        "text": "Delivering one of these machines takes"
+      },
+      {
+        "start": 530.559,
+        "text": "40 containers, 20 trucks, and three"
+      },
+      {
+        "start": 533.2,
+        "text": "cargo jumbo jets. To print even smaller,"
+      },
+      {
+        "start": 536.119,
+        "text": "the light has to hit the wafer at"
+      },
+      {
+        "start": 537.64,
+        "text": "steeper angles. But at those angles, the"
+      },
+      {
+        "start": 540.2,
+        "text": "mirrors can't shrink the picture equally"
+      },
+      {
+        "start": 542.119,
+        "text": "in every direction. So, ASML shrinks it"
+      },
+      {
+        "start": 545.039,
+        "text": "four times one way and eight times the"
+      },
+      {
+        "start": 547.32,
+        "text": "other. Intel got the first one at the"
+      },
+      {
+        "start": 548.88,
+        "text": "start of 2024."
+      },
+      {
+        "start": 550.839,
+        "text": "So, the big question. The physics is"
+      },
+      {
+        "start": 553.359,
+        "text": "published. The patents are public. Why"
+      },
+      {
+        "start": 555.919,
+        "text": "can't a superpower just copy it?"
+      },
+      {
+        "start": 558.239,
+        "text": "Remember the Formula 1 team? Today, ASML"
+      },
+      {
+        "start": 561.2,
+        "text": "has more than 5,000 suppliers. Suppliers"
+      },
+      {
+        "start": 564.2,
+        "text": "build about 85%of each machine. Some"
+      },
+      {
+        "start": 567.239,
+        "text": "can't be replaced. Every mirror comes"
+      },
+      {
+        "start": 569.599,
+        "text": "from Zeiss. And ASML's own annual report"
+      },
+      {
+        "start": 572.44,
+        "text": "says Zeiss's factories limit how many"
+      },
+      {
+        "start": 574.479,
+        "text": "machines the the can get. Trump builds"
+      },
+      {
+        "start": 577.0,
+        "text": "the laser. VDL, a Dutch company, builds"
+      },
+      {
+        "start": 579.88,
+        "text": "big mechanical modules like the housing"
+      },
+      {
+        "start": 581.919,
+        "text": "of the light source. None of it is on"
+      },
+      {
+        "start": 583.799,
+        "text": "the open market. These companies design"
+      },
+      {
+        "start": 585.96,
+        "text": "their parts side by side with ASML for"
+      },
+      {
+        "start": 588.479,
+        "text": "decades. In 2018, a Chinese state"
+      },
+      {
+        "start": 591.559,
+        "text": "newspaper told a story about the founder"
+      },
+      {
+        "start": 593.559,
+        "text": "of China's top chip machine maker. An"
+      },
+      {
+        "start": 596.0,
+        "text": "ASML engineer had once told him that"
+      },
+      {
+        "start": 598.08,
+        "text": "even with the blueprints, his company"
+      },
+      {
+        "start": 599.96,
+        "text": "couldn't build the machine because the"
+      },
+      {
+        "start": 601.88,
+        "text": "blueprints don't hold the real secret."
+      },
+      {
+        "start": 604.52,
+        "text": "How to keep the laser's heat from"
+      },
+      {
+        "start": 606.039,
+        "text": "bending a mirror. How to stop a passing"
+      },
+      {
+        "start": 608.119,
+        "text": "truck from shaking the wafer. When to"
+      },
+      {
+        "start": 610.4,
+        "text": "add a whiff of oxygen. 40 years of trial"
+      },
+      {
+        "start": 613.479,
+        "text": "and error in people's heads."
+      },
+      {
+        "start": 616.119,
+        "text": "You can't photocopy that. Which brings"
+      },
+      {
+        "start": 618.52,
+        "text": "us back to China. In 2018, the"
+      },
+      {
+        "start": 620.919,
+        "text": "Netherlands approved the sale of one EUV"
+      },
+      {
+        "start": 623.239,
+        "text": "machine to China's biggest chip maker,"
+      },
+      {
+        "start": 625.359,
+        "text": "SMIC. Washington pushed back and shared"
+      },
+      {
+        "start": 628.239,
+        "text": "an intelligence report with the Dutch"
+      },
+      {
+        "start": 629.679,
+        "text": "Prime Minister. The license ran out. The"
+      },
+      {
+        "start": 632.239,
+        "text": "machine never left. So, China took the"
+      },
+      {
+        "start": 634.799,
+        "text": "long way. It prints the hardest layers"
+      },
+      {
+        "start": 637.039,
+        "text": "several times with older machines. It"
+      },
+      {
+        "start": 639.28,
+        "text": "works. Huawei's phones run on chips made"
+      },
+      {
+        "start": 641.679,
+        "text": "this way, but it's slower, more"
+      },
+      {
+        "start": 643.52,
+        "text": "expensive, and more chips come out"
+      },
+      {
+        "start": 645.359,
+        "text": "broken. ASML's boss, Christophe Fouquet,"
+      },
+      {
+        "start": 648.559,
+        "text": "says that without EUV, China will lag 10"
+      },
+      {
+        "start": 651.32,
+        "text": "to 15 years behind. While China chases a"
+      },
+      {
+        "start": 654.039,
+        "text": "machine from 2019, the line outside"
+      },
+      {
+        "start": 656.559,
+        "text": "ASML's door keeps growing. On October"
+      },
+      {
+        "start": 659.32,
+        "text": "14th, 2026, ASML reported its biggest"
+      },
+      {
+        "start": 662.839,
+        "text": "quarter ever, 11.7 billion euros in"
+      },
+      {
+        "start": 666.28,
+        "text": "sales in 3 months. The reason is AI."
+      },
+      {
+        "start": 670.599,
+        "text": "Remember the 800 billion dollars from"
+      },
+      {
+        "start": 672.44,
+        "text": "our last episode? Much of it buys AI"
+      },
+      {
+        "start": 674.96,
+        "text": "chips. Nvidia designs them. TSMC makes"
+      },
+      {
+        "start": 678.52,
+        "text": "them. And TSMC makes them with ASML's"
+      },
+      {
+        "start": 681.599,
+        "text": "machines. ASML even warned it won't be"
+      },
+      {
+        "start": 684.559,
+        "text": "able to build enough machines for its"
+      },
+      {
+        "start": 686.039,
+        "text": "customers in 2027 or 2028. Some"
+      },
+      {
+        "start": 689.44,
+        "text": "customers already want to order for"
+      },
+      {
+        "start": 691.0,
+        "text": "2029. So, can a country with almost"
+      },
+      {
+        "start": 694.28,
+        "text": "unlimited money buy what ASML has? It"
+      },
+      {
+        "start": 697.4,
+        "text": "can hire engineers, it can buy parts, it"
+      },
+      {
+        "start": 700.159,
+        "text": "can even build a copy that makes the"
+      },
+      {
+        "start": 701.599,
+        "text": "light. What it can't buy is 40 years,"
+      },
+      {
+        "start": 705.039,
+        "text": "the shed, the oil, a puddle of water,"
+      },
+      {
+        "start": 708.2,
+        "text": "three rivals paying for one bet, a whiff"
+      },
+      {
+        "start": 711.0,
+        "text": "of oxygen, and thousands of suppliers"
+      },
+      {
+        "start": 713.4,
+        "text": "who grew up around one company because"
+      },
+      {
+        "start": 715.52,
+        "text": "that company was too poor to build its"
+      },
+      {
+        "start": 717.52,
+        "text": "own machine. Remember the strange part"
+      },
+      {
+        "start": 719.919,
+        "text": "from the start? Here it is. ASML's"
+      },
+      {
+        "start": 722.64,
+        "text": "weakness became its wall. Its first"
+      },
+      {
+        "start": 725.679,
+        "text": "boss, Gjalt Smit, wrote that if you"
+      },
+      {
+        "start": 728.039,
+        "text": "started again today, he doubted the same"
+      },
+      {
+        "start": 730.359,
+        "text": "company would ever emerge, if indeed any"
+      },
+      {
+        "start": 733.88,
+        "text": "company at all. But ASML has a wall of"
+      },
+      {
+        "start": 736.2,
+        "text": "its own coming. Its engineers are"
+      },
+      {
+        "start": 738.239,
+        "text": "already studying the next machine. And"
+      },
+      {
+        "start": 740.559,
+        "text": "at some point, the lines on a chip get"
+      },
+      {
+        "start": 742.679,
+        "text": "close to the size of atoms. You can't"
+      },
+      {
+        "start": 744.84,
+        "text": "cut silicon smaller than an atom. When"
+      },
+      {
+        "start": 746.84,
+        "text": "we get there, is it the end of the road"
+      },
+      {
+        "start": 748.559,
+        "text": "for faster chips or the start of a"
+      },
+      {
+        "start": 750.32,
+        "text": "completely different kind of computing?"
+      },
+      {
+        "start": 752.679,
+        "text": "Only time will tell. Tell us what you"
+      },
+      {
+        "start": 754.679,
+        "text": "think in the comments."
+      }
+    ]
+  }
+]

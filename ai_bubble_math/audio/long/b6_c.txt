@@ -1,0 +1,1 @@
+Let f be the share of orders funded by the supplier's own capital. Outside demand is one minus f. At zero, all of it is external. At one half, only half is.

@@ -1,0 +1,71 @@
+1
+00:00:00,400 --> 00:00:08,439
+Robot: This A I learns nothing. Zero training. And it still scores ninety one percent!
+
+2
+00:00:08,589 --> 00:00:13,774
+Teacher: Because it uses the oldest trick in the world. Ask the neighbours. Watch.
+
+3
+00:00:14,073 --> 00:00:23,914
+Here are two hundred and ten fruits. Softness goes across, colour goes up. Orange is ripe. Blue is unripe.
+
+4
+00:00:24,113 --> 00:00:30,473
+Teacher: Now a new fruit arrives. This star. Ripe or not? Let's find its closest neighbours.
+
+5
+00:00:30,673 --> 00:00:34,921
+Teacher: Distance is just Pythagoras. How far across, and how far up?
+
+6
+00:00:35,121 --> 00:00:42,706
+Robot: Across, minus zero point zero five. Up, plus zero point zero five.
+
+7
+00:00:42,905 --> 00:00:45,833
+Teacher: Square them, add them, then square root.
+
+8
+00:00:46,033 --> 00:00:56,762
+Robot: Zero point zero zero two five, twice, makes zero point zero zero five. Square root... zero point zero seven!
+
+9
+00:00:57,061 --> 00:01:08,846
+Do that for every fruit, and sort. The five closest are zero point zero seven, zero point zero nine, zero point one two, zero point one five, and zero point one seven away.
+
+10
+00:01:09,045 --> 00:01:10,917
+Teacher: Now they vote.
+
+11
+00:01:11,117 --> 00:01:16,613
+Robot: Four ripe. One unripe. Ripe wins!
+
+12
+00:01:16,914 --> 00:01:26,370
+That's k nearest neighbours, with k equal to five. No training. It just remembers every fruit, and votes when you ask.
+
+13
+00:01:26,569 --> 00:01:28,873
+Robot: What if k is one?
+
+14
+00:01:29,073 --> 00:01:35,194
+Teacher: Then you copy your single closest neighbour, mistakes and all. Five neighbours smooth the mistakes out.
+
+15
+00:01:35,493 --> 00:01:44,325
+In code, it's three lines. On ninety fruits it had never seen, it got eighty two right. Ninety one percent.
+
+16
+00:01:44,626 --> 00:01:50,986
+Teacher: The big idea: things that are close together are usually alike. Houses, songs, even customers.
+
+17
+00:01:51,186 --> 00:01:56,658
+Robot: So I'm lazy, but correct. My favourite kind of smart.
+
+18
+00:01:56,858 --> 00:02:00,410
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

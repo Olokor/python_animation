@@ -1,0 +1,42 @@
+Build a dog breed predictor with deep learning, from zero. We start with what a neuron is, see how layers bend space with the circles dataset, then build the whole project in Python with TensorFlow and Keras: a network of our own (28%), borrowed eyes with transfer learning (91%), fine-tuning (93%), real-world photos (76%), and a small web app at the end.
+
+No maths background needed. If you can add and multiply, you can follow it.
+
+TIMELINE
+0:00 Intro
+0:55 What Is Deep Learning?
+4:18 How a Network Learns
+5:58 The Project: Name That Breed
+8:09 Pause: Why Deep Learning?
+11:24 The Circle Experiment
+13:56 How a Layer Bends Space
+18:07 Eyes Made of Numbers
+21:07 Step 1: Get the Photos
+22:32 Step 2: Three Piles
+24:15 Step 3: Our First Network
+26:40 Training Day
+29:32 Step 4: Borrowed Eyes
+33:03 Step 5: The Husky Problem
+35:34 Step 6: The Real World
+38:07 When Your Code Fights Back
+39:57 Step 7: Make It an App
+41:11 All 120 Breeds
+41:59 The Whole Story
+
+DATASET (Stanford Dogs, 120 breeds, 20,580 photos)
+Page: http://vision.stanford.edu/aditya86/ImageNetDogs/main.html
+Photos: images.tar, 757 MB, on that page
+
+WHAT YOU NEED
+pip install tensorflow scikit-learn gradio
+Slow computer? Use Google Colab: https://colab.research.google.com
+
+Your scores will be a little different from ours: our copy of the ten breeds had 1,496 photos, the full download has a few more.
+
+Dataset credit: Aditya Khosla, Nityananda Jayadevaprakash, Bangpeng Yao and Li Fei-Fei. Novel Dataset for Fine-Grained Image Categorization. FGVC workshop, CVPR 2011.
+The real-world test photos came from the Dog CEO image collection: https://github.com/jigsawpieces/dog-api-images
+
+YOUR TURN: choose three things you can photograph, 50 photos of each, three folders. What did you choose, and what score did you get? Tell us in the comments.
+
+#deeplearning #machinelearning #python #tensorflow #keras #computervision #ai #dogs #codingforbeginners #thecodeartist
+

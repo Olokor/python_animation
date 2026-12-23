@@ -1,0 +1,84 @@
+{
+  "scene": "L01InventMoney",
+  "fps": 30.0,
+  "duration": 104.0333,
+  "beats": [
+    {
+      "id": "a01",
+      "text": "Lesson one. Invent money.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "a02",
+      "text": "Alex and Jordan walk past the same shop. A delivery business, for sale. Fifteen thousand dollars.",
+      "start": 3.3667,
+      "end": 10.0667,
+      "planned": 6.725
+    },
+    {
+      "id": "a03",
+      "text": "Alex says what most of us say.",
+      "start": 10.0667,
+      "end": 14.2667,
+      "planned": 4.2
+    },
+    {
+      "id": "a04",
+      "text": "Jordan asks something different. How could I afford it? Notice what happens. One sentence closes the door and the brain stops working. The other one opens it, and suddenly there are options. A partner. Starting smaller. Selling to customers before buying anything. Saving for six months.",
+      "start": 14.2667,
+      "end": 32.7333,
+      "planned": 18.489
+    },
+    {
+      "id": "a05",
+      "text": "Here's where money actually gets invented. Look at this market at lunchtime. Forty traders, all hungry, none of them able to leave their stalls.",
+      "start": 32.7333,
+      "end": 42.5667,
+      "planned": 9.862
+    },
+    {
+      "id": "a06",
+      "text": "That's not a crowd. That's a problem people will pay to solve.",
+      "start": 42.5667,
+      "end": 47.7,
+      "planned": 5.156
+    },
+    {
+      "id": "a07",
+      "text": "So Jordan organizes three riders and an order line. Every delivery brings money in.",
+      "start": 47.7,
+      "end": 53.6667,
+      "planned": 5.94
+    },
+    {
+      "id": "a08",
+      "text": "And the honest part. Fuel, wages and repairs take money out. What's left is the real profit.",
+      "start": 53.6667,
+      "end": 60.8,
+      "planned": 7.117
+    },
+    {
+      "id": "a09",
+      "text": "Notice what made money here. Not luck. Not a big salary. Somebody saw a problem, organised a solution, and kept track of the numbers. Kiyosaki calls this financial intelligence, and he breaks it into four skills.",
+      "start": 60.8,
+      "end": 75.3667,
+      "planned": 14.568
+    },
+    {
+      "id": "a10",
+      "text": "Accounting, so you can read the numbers. Investing, so money can make money. Markets, so you know what people want. And the law, so you know the rules you're playing by.",
+      "start": 75.3667,
+      "end": 87.9667,
+      "planned": 12.607
+    },
+    {
+      "id": "a11",
+      "text": "One thing this lesson is not. It's not think positive and get rich. Positive thinking pays zero bills. The question only matters if you go and answer it.",
+      "start": 87.9667,
+      "end": 99.3667,
+      "planned": 11.43
+    }
+  ]
+}

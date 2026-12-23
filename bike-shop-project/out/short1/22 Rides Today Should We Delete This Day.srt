@@ -1,0 +1,51 @@
+1
+00:00:00,400 --> 00:00:07,624
+Robot: Yesterday, our bike shop had more than four thousand rides. Today... twenty two!
+
+2
+00:00:07,844 --> 00:00:11,900
+Boss: That's a mistake in the file! Delete it!
+
+3
+00:00:12,120 --> 00:00:18,048
+Teacher: Stop! Never delete a number, only because you don't like it. Let's play detective.
+
+4
+00:00:18,268 --> 00:00:25,179
+Teacher: First, look at the date. Twenty ninth of October, twenty twelve. On that day, a hurricane hit the city.
+
+5
+00:00:25,429 --> 00:00:28,262
+Robot: So twenty two is... true?
+
+6
+00:00:28,512 --> 00:00:35,975
+It's true. The file even says who rode. Twenty members, and two visitors.
+
+7
+00:00:36,225 --> 00:00:41,625
+Robot: Two people visited the city, saw a hurricane, and said, let's rent a bike!
+
+8
+00:00:41,875 --> 00:00:53,587
+Teacher: So that number is strange, but it's true. It stays. Now look at another day. The humidity is zero. That means, no water in the air. But on the same day, it was raining!
+
+9
+00:00:53,837 --> 00:00:58,325
+Robot: Dry air, and rain? That's impossible!
+
+10
+00:00:58,575 --> 00:01:11,487
+Teacher: So that one is a mistake. The sensor was broken. And we repair it. The day before was seventy eight. The day after was sixty five. So we go halfway. About seventy one.
+
+11
+00:01:11,737 --> 00:01:18,938
+Robot: Impossible? Repair it. Strange, but true? Keep it!
+
+12
+00:01:19,188 --> 00:01:22,356
+Boss: And tomorrow, I look out of the window.
+
+13
+00:01:22,606 --> 00:01:29,878
+Teacher: A strange number like that is called an outlier. To build this machine with us, watch the full project on The Code Artist!

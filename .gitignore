@@ -1,0 +1,66 @@
+# ---- private: never upload ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*client_secret*.json
+cookies*.txt
+
+# ---- Python and tools ----
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- made again by running the code ----
+work/
+media/
+stills/
+frames/
+bg3d/
+audition/
+partial_movie_files/
+parts_*/
+*.pkl
+*.npy
+*.npz
+*.log
+*.mp3.src
+*.part.*
+
+# ---- finished videos and sound: too big for GitHub (100 MB a file) ----
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.zip
+
+# ---- voice models ----
+tts_models/
+*.onnx
+*.bin
+*.pt
+
+# ---- previews and leftovers ----
+output/previews/
+*/output/texts/
+*/output/voiceovers/
+
+# ---- private photos ----
+megamusk/20*.jpg

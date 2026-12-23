@@ -1,0 +1,150 @@
+======================================================================
+scenes_a.py
+======================================================================
+You're looking for a home. Three houses. Three prices. And each one tells a story.
+
+Put them on a graph, and a pattern appears. Bigger houses cost more.
+
+A model draws a line through them. Now a new house shows up: one hundred square meters. What will it sell for?
+
+Two models make two predictions. A says a hundred and eighty thousand. B says two hundred forty thousand. The house actually sold for two hundred thousand.
+
+Look at those gaps. A is twenty thousand too low. B is forty thousand too high. And those gaps are about to become math.
+
+So here's the big question. How do we teach a machine to recognize when its predictions are wrong, and how do we measure just how wrong they are?
+
+And here's the twist. Different ways of measuring the very same error can lead to completely different models. Let's find out why.
+
+Let's start with a simple question. Can we predict a house's price from its size? Here are eight houses.
+
+Linear regression says: draw a straight line. The predicted price, y-hat, equals m times x, plus b.
+
+Here, x is the input, the house size. y-hat is the predicted price. m is the slope: how fast the price rises for each extra square meter. And b is the intercept: the prediction when x is zero.
+
+Right now, this line misses almost every house. Those red gaps are the residuals.
+
+Turn the slope and the intercept, and the line moves, and every gap changes with it. Watch the line settle toward the points.
+
+Even the best line won't hit every point, and that's fine. Regression isn't about perfect predictions. It's about learning a useful relationship from data.
+
+Here's a tiny dataset: four houses, prices in thousands of dollars. The actual prices are one hundred, one fifty, two hundred, and two fifty. The model predicted a hundred ten, a hundred forty, one ninety, and two eighty.
+
+To get each residual, subtract the prediction from the actual value.
+
+Each residual is just a vertical gap: minus ten, plus ten, plus ten, and minus thirty.
+
+Why not just add them up? Because plus ten and minus ten cancel each other. A model could look perfect on paper while being wrong everywhere.
+
+So we need a rule that turns each error into a penalty. That rule is called a loss function.
+
+Four words to keep straight. A residual is one gap. A loss function penalizes one error. The training objective is the total loss a model minimizes. And an evaluation metric is the number we report. They sometimes share a formula, but their jobs are different.
+
+To build MSE, start with the residuals as line segments. Minus ten, plus ten, plus ten, and minus thirty.
+
+Now square each one. Literally. The segment becomes a square, and the area of that square is the penalty.
+
+A hundred, a hundred, a hundred, and nine hundred. See how that one big miss swallows everything?
+
+Now the formula, one piece at a time. Take each error. Square it. Add them all up. And divide by how many there are.
+
+Add them up and you get twelve hundred. Divide by four. That's an MSE of three hundred.
+
+Squaring does two things. Every error becomes positive, and big errors are punished far more than small ones. Compare an error of five with an error of twenty.
+
+Four times the error, sixteen times the penalty.
+
+That's why MSE is popular for house prices, energy use, and demand forecasting, anywhere big misses are costly. But there are two catches. It's very sensitive to outliers. And its units are squared. If the target is in dollars, MSE is in squared dollars.
+
+In NumPy, that entire formula is one line.
+
+MSE is great mathematically, but squared units are awkward. Three hundred what? Squared thousands of dollars?
+
+The fix is simple. Take the square root. A square with an area of three hundred has sides about seventeen point three long.
+
+That gives us RMSE: root mean squared error. The square root of three hundred is about seventeen point three two.
+
+On the graph, it's a distance. A typical miss of about seventeen point three, in the same units as the prices themselves.
+
+If those prices are in thousands, MSE is three hundred million squared dollars, while RMSE is about seventeen thousand three hundred dollars. Much easier to explain.
+
+Two warnings. RMSE is not the average absolute error, and it doesn't mean every prediction is off by that amount. And because the square root preserves order, minimizing RMSE gives the same model as minimizing MSE.
+
+You'll see RMSE in house-price comparisons, electricity demand forecasts, equipment output estimates, and reports for non-technical audiences.
+
+MAE takes a more direct route. Instead of squaring the errors, just ignore the sign.
+
+Negative residuals flip upward and become plain distances. Now every error counts the same way: by its size.
+
+MAE is the average of those absolute errors. Ten plus ten plus ten plus thirty is sixty. Divide by four, and the MAE is fifteen. The typical miss is fifteen thousand dollars.
+
+Now put MSE and MAE side by side on the same four errors. In MSE, the big miss supplies seventy-five percent of the total. In MAE, only fifty percent. MAE is calmer, but the outlier still pulls hard.
+
+MAE works well when every unit of error costs about the same, like delivery times, demand forecasts, or house-price estimates. It's less sensitive to outliers than MSE, but it is not immune.
+
+======================================================================
+scenes_b.py
+======================================================================
+MSE, RMSE and MAE are the classics. But a handful of other losses solve real problems. Let's tour seven of them, quickly.
+
+Huber loss is a hybrid. Small errors get squared, smooth and gentle. Big errors switch to a straight line, so outliers can't take over.
+
+With delta equal to ten, a residual of five costs twelve and a half. Ten costs fifty. Thirty costs only two fifty, where half-squared error would charge four fifty.
+
+Reach for it when data has surprises: a few very expensive houses, or sensor spikes.
+
+Log-cosh is the log of the hyperbolic cosine. Smooth everywhere. Small residuals behave like half the squared error, large ones like the absolute error.
+
+A residual of half gives about point one two. A residual of ten gives about nine point three, while squared error says one hundred. We compute it stably, so huge residuals never overflow. Popular in neural-network regression.
+
+Sometimes you don't want the average. A delivery company wants a time that's met nine times out of ten. Quantile loss, or pinball loss, penalizes mistakes unevenly.
+
+With tau at point nine, underpredicting by ten costs nine. Overpredicting by ten costs just one. So the model learns to lean high. Great for delivery times, inventory, and demand forecasts.
+
+MAPE measures percentage error. Ninety against a hundred is off by ten percent. Two twenty against two hundred is also off by ten percent. So MAPE is ten percent. Business teams love that.
+
+But be careful. If an actual value is zero, MAPE is undefined. Near zero it explodes. And it behaves badly with negative targets.
+
+MSLE first moves values onto a log scale. There, a gap of ten at a hundred, and a gap of twenty at two hundred, look similar, because MSLE cares about relative differences.
+
+Here it comes to about point zero zero nine nine five. Values must be at least minus one, and in practice we keep them non-negative. Think sales and demand, where quantities span wide ranges.
+
+Epsilon-insensitive loss powers support vector regression. Draw a tolerance band around the prediction. Inside the band, the loss is exactly zero.
+
+With epsilon at five, residuals of three and minus four cost nothing. A residual of twelve overshoots by seven, so the loss is seven. Perfect for engineering tolerances.
+
+MASE is different. It's an evaluation metric for time series, not a pointwise training loss. We divide the model's average error by the average error of a naive forecast that repeats the previous value.
+
+The naive baseline misses by one point seven five. Our model misses by one. So MASE is about point five seven. Below one means we beat the baseline, even across series with different scales.
+
+======================================================================
+scenes_c.py
+======================================================================
+Now let's code the other losses, starting with Huber and log-cosh.
+
+Next, quantile loss and the epsilon-insensitive loss.
+
+And finally, MAPE and MSLE.
+
+Let's put them all side by side: what each one measures, how it reacts to outliers, and when to use it.
+
+Notice the pattern. The squared losses are sensitive to outliers. Absolute and hybrid losses are calmer. And MAPE, MSLE, and MASE exist for percentages, relative differences, and forecasting.
+
+Here's one dataset, our four errors, run through three losses. Squared error turns the thirty into nine hundred. Absolute error keeps it at thirty. Huber with delta ten lands in between, at two fifty. Same errors, three different stories.
+
+One warning. Metric values are only comparable when you know which metric, which units, which target transformation, and which dataset produced them.
+
+In classification, accuracy is simple: the percentage of correct answers. Regression is different. The house sold for two hundred thousand. Prediction A says a hundred ninety-eight thousand. Prediction B says a hundred fifty thousand. Which one is, say, eighty percent accurate?
+
+The question doesn't make sense. Regression has no single built-in accuracy. Instead we report an error like MAE or RMSE, or a tolerance we define ourselves, like within five percent.
+
+You might also hear about R-squared. It compares your model to a baseline that always guesses the average. It is a goodness-of-fit score. It is not the percentage of predictions that are correct.
+
+So keep three things apart. The regression line makes predictions. Residuals are the gaps. And metrics boil those gaps down to a number.
+
+Quick recap. MSE punishes large errors hard. RMSE puts the error back in original units. MAE is the straightforward average miss. Huber blends squared and absolute. Quantile loss predicts percentiles. MAPE gives percentages, with real limits. MSLE compares log values. Epsilon-insensitive ignores errors inside a band. And MASE measures forecasts against a naive baseline.
+
+Here's the big idea. The best loss function is not necessarily the one with the smallest number. It is the one that matches the mistakes you care about in the real world.
+
+If this helped, subscribe, and tell me in the comments which machine-learning concept you want explained next. See you in the next one.
+
+Narration: 1736 words -> about 10.0 minutes of speech (estimate).

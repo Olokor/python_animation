@@ -1,0 +1,1 @@
+Here are the four hidden neurons from the finished network. Each one cuts the square in its own way. Alone, none of them solves it. Together, they do.

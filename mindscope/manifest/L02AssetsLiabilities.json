@@ -1,0 +1,112 @@
+{
+  "scene": "L02AssetsLiabilities",
+  "fps": 30.0,
+  "duration": 142.3333,
+  "beats": [
+    {
+      "id": "b01",
+      "text": "Lesson two. Assets versus liabilities.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "b02",
+      "text": "If you remember one idea from this book, make it this one.",
+      "start": 3.3667,
+      "end": 8.5,
+      "planned": 5.156
+    },
+    {
+      "id": "b03",
+      "text": "Most people think an asset is anything expensive they own. Kiyosaki's version is brutally simple. An asset puts money in your pocket. A liability takes money out. That's it. That's the whole test.",
+      "start": 8.5,
+      "end": 21.8667,
+      "planned": 13.391
+    },
+    {
+      "id": "b04",
+      "text": "So let's test some things. Rental property that pays more than it costs. Shares that pay dividends. A profitable business. A book that earns royalties. All money in.",
+      "start": 22.2667,
+      "end": 33.6667,
+      "planned": 11.43
+    },
+    {
+      "id": "b05",
+      "text": "Now credit card debt. A phone on a payment plan. A car loan. Money out.",
+      "start": 33.6667,
+      "end": 39.9667,
+      "planned": 6.332
+    },
+    {
+      "id": "b06",
+      "text": "Alex gets a raise and does what feels natural. A new car. Thirty five thousand dollars. He feels great. For about a week.",
+      "start": 39.9667,
+      "end": 49.4333,
+      "planned": 9.47
+    },
+    {
+      "id": "b07",
+      "text": "Then the car starts sending invoices. The loan. Fuel. Insurance. Maintenance.",
+      "start": 49.4333,
+      "end": 54.2,
+      "planned": 4.764
+    },
+    {
+      "id": "b08",
+      "text": "That's over a thousand dollars leaving every month. More than twelve thousand a year. And here's the part nobody tells you at the showroom. The car is also losing value every single day it sits in the driveway.",
+      "start": 54.2,
+      "end": 69.5333,
+      "planned": 15.352
+    },
+    {
+      "id": "b09",
+      "text": "Jordan spends far less. Eight thousand dollars on a small self service laundry kiosk.",
+      "start": 69.5333,
+      "end": 75.4667,
+      "planned": 5.94
+    },
+    {
+      "id": "b10",
+      "text": "Customers pay. Jordan pays for space, power and repairs. What's left, about two hundred and twenty dollars a month, flows back.",
+      "start": 75.4667,
+      "end": 84.1667,
+      "planned": 8.685
+    },
+    {
+      "id": "b11",
+      "text": "It's not glamorous. Nobody posts a laundry kiosk on social media. But every month, it adds a coin to the left pillar. And when Jordan buys a second one, and a third, those coins start stacking.",
+      "start": 84.1667,
+      "end": 98.8667,
+      "planned": 14.568
+    },
+    {
+      "id": "b12",
+      "text": "Put it on paper and the difference is obvious. Alex's money flows from salary straight into expenses. Jordan's assets feed her income, which feeds everything else.",
+      "start": 98.8667,
+      "end": 109.5,
+      "planned": 10.646
+    },
+    {
+      "id": "b13",
+      "text": "Now the fine print the book skips. Context changes everything. That same car, driven for a ride hailing app, can bring in more than it costs. Flip. Asset.",
+      "start": 109.5,
+      "end": 120.9,
+      "planned": 11.43
+    },
+    {
+      "id": "b14",
+      "text": "A rental that costs more than its rent? Flip. Liability.",
+      "start": 120.9,
+      "end": 125.2667,
+      "planned": 4.372
+    },
+    {
+      "id": "b15",
+      "text": "And in real accounting, your car and your home are assets either way, because they have value. The pocket test is a lens for cash flow. Not the official rulebook.",
+      "start": 125.2667,
+      "end": 137.4667,
+      "planned": 12.215
+    }
+  ]
+}

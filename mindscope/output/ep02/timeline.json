@@ -1,0 +1,1417 @@
+{
+ "episode": "MindScope E02 \u00b7 How Numbers Lie",
+ "video": "MindScope_E02_HowNumbersLie_silent.mp4",
+ "fps": 30,
+ "duration": 945.5333,
+ "voice": {
+  "name": "en-US-GuyNeural",
+  "rate": "+5%",
+  "volume": "+0%"
+ },
+ "scenes": [
+  {
+   "scene": "E2S1_PowerOfANumber",
+   "offset": 0.0,
+   "duration": 81.9667,
+   "mood": "drive",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:drive",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "impact",
+     "gain_db": -2
+    },
+    {
+     "t": 12.5333,
+     "name": "glitch",
+     "gain_db": -8
+    },
+    {
+     "t": 15.9667,
+     "name": "shatter",
+     "gain_db": -4
+    },
+    {
+     "t": 25.4,
+     "name": "whoosh",
+     "gain_db": -2
+    },
+    {
+     "t": 27.4,
+     "name": "impact",
+     "gain_db": 0
+    },
+    {
+     "t": 31.3,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 32.5,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 33.7,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 34.9,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 36.1,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 37.3,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 75.8333,
+     "name": "swell",
+     "gain_db": -6
+    }
+   ]
+  },
+  {
+   "scene": "E2S2_Context",
+   "offset": 81.9667,
+   "duration": 121.0,
+   "mood": "dark",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:dark",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 9.8667,
+     "name": "impact",
+     "gain_db": -6
+    },
+    {
+     "t": 72.7,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 103.6333,
+     "name": "glitch",
+     "gain_db": -6
+    },
+    {
+     "t": 104.1333,
+     "name": "stamp",
+     "gain_db": -4
+    },
+    {
+     "t": 113.2333,
+     "name": "impact",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "scene": "E2S3_Charts",
+   "offset": 202.9667,
+   "duration": 143.4333,
+   "mood": "drive",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:drive",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 56.0333,
+     "name": "swell",
+     "gain_db": -8
+    },
+    {
+     "t": 135.1333,
+     "name": "impact",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "scene": "E2S4_Averages",
+   "offset": 346.4,
+   "duration": 151.1333,
+   "mood": "soft",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:soft",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 8.2667,
+     "name": "shatter",
+     "gain_db": -10
+    },
+    {
+     "t": 22.9333,
+     "name": "low_hit",
+     "gain_db": -8
+    },
+    {
+     "t": 67.4667,
+     "name": "coins",
+     "gain_db": -10
+    },
+    {
+     "t": 145.6333,
+     "name": "impact",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "scene": "E2S5_Denominator",
+   "offset": 497.5333,
+   "duration": 96.5667,
+   "mood": "dark",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:dark",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 4.1,
+     "name": "count",
+     "gain_db": -10
+    },
+    {
+     "t": 90.3333,
+     "name": "impact",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "scene": "E2S6_Correlation",
+   "offset": 594.1,
+   "duration": 101.3,
+   "mood": "soft",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:soft",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 27.6,
+     "name": "shimmer",
+     "gain_db": -10
+    },
+    {
+     "t": 57.3333,
+     "name": "scan",
+     "gain_db": -8
+    },
+    {
+     "t": 94.3333,
+     "name": "impact",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "scene": "E2S7_Selective",
+   "offset": 695.4,
+   "duration": 93.4667,
+   "mood": "drive",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:drive",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 7.0,
+     "name": "scan",
+     "gain_db": -8
+    },
+    {
+     "t": 32.7333,
+     "name": "stamp",
+     "gain_db": -6
+    },
+    {
+     "t": 55.6667,
+     "name": "impact",
+     "gain_db": -8
+    },
+    {
+     "t": 86.1667,
+     "name": "impact",
+     "gain_db": -4
+    }
+   ]
+  },
+  {
+   "scene": "E2S8_BetterReader",
+   "offset": 788.8667,
+   "duration": 91.4,
+   "mood": "hopeful",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:hopeful",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 13.9333,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 15.8,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 17.6667,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 19.5333,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 27.5667,
+     "name": "stamp",
+     "gain_db": -4
+    },
+    {
+     "t": 36.6,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 38.9333,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 43.2,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 47.4667,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 52.1,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 56.5667,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 60.9667,
+     "name": "pop",
+     "gain_db": -12
+    },
+    {
+     "t": 64.8667,
+     "name": "pop",
+     "gain_db": -12
+    }
+   ]
+  },
+  {
+   "scene": "E2S9_Revelation",
+   "offset": 880.2667,
+   "duration": 65.2667,
+   "mood": "resolve",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:resolve",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "impact",
+     "gain_db": -4
+    },
+    {
+     "t": 10.3333,
+     "name": "swell",
+     "gain_db": -8
+    },
+    {
+     "t": 47.1333,
+     "name": "impact",
+     "gain_db": -4
+    },
+    {
+     "t": 51.3,
+     "name": "impact",
+     "gain_db": -4
+    },
+    {
+     "t": 57.4667,
+     "name": "click",
+     "gain_db": -4
+    }
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "id": "e2_s1_01",
+   "text": "Imagine seeing a statistic that says ninety-seven percent of people agree with something. Would you believe it?",
+   "start": 0.0,
+   "slot": 6.79,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 7.0467
+  },
+  {
+   "id": "e2_s1_02",
+   "text": "Now imagine discovering that the number is technically correct... but the way it was presented completely changed what you understood.",
+   "start": 7.1667,
+   "slot": 8.5,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 8.68
+  },
+  {
+   "id": "e2_s1_03",
+   "text": "Because sometimes, the most dangerous statistics aren't false. They're incomplete, selectively presented, or stripped of the context that gives them meaning.",
+   "start": 15.9667,
+   "slot": 8.64,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 8.8133
+  },
+  {
+   "id": "e2_s1_04",
+   "text": "This is MindScope. And this is how numbers lie.",
+   "start": 24.9,
+   "slot": 3.91,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 4.68
+  },
+  {
+   "id": "e2_s1_05",
+   "text": "Every day, you scroll past numbers. Four out of five. Up three hundred percent. One in ten. A record high.",
+   "start": 29.7,
+   "slot": 8.96,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 9.1133
+  },
+  {
+   "id": "e2_s1_06",
+   "text": "They feel solid. Objective. Like facts handed to us by nature.",
+   "start": 38.9333,
+   "slot": 4.95,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 5.1134
+  },
+  {
+   "id": "e2_s1_07",
+   "text": "But in Weaponized Lies, Daniel Levitin makes a point that changes how you see every one of them.",
+   "start": 44.1667,
+   "slot": 6.96,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 7.0133
+  },
+  {
+   "id": "e2_s1_08",
+   "text": "People gather statistics. People choose what to count, how to count it, which numbers to share with you, and which words to wrap around them.",
+   "start": 51.3,
+   "slot": 10.08,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 10.2467
+  },
+  {
+   "id": "e2_s1_09",
+   "text": "As he puts it, statistics are not facts. They are interpretations.",
+   "start": 61.6667,
+   "slot": 4.77,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 5.0466
+  },
+  {
+   "id": "e2_s1_10",
+   "text": "And your interpretation may be just as good as the interpretation of the person reporting them.",
+   "start": 66.8333,
+   "slot": 6.11,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 6.28
+  },
+  {
+   "id": "e2_s1_11",
+   "text": "So here is the question this episode is built around. Can a number be true, and still mislead you?",
+   "start": 73.2333,
+   "slot": 7.64,
+   "scene": "E2S1_PowerOfANumber",
+   "window": 8.6134
+  },
+  {
+   "id": "e2_s2_01",
+   "text": "Let's start with the most familiar number of all. The percentage.",
+   "start": 81.9667,
+   "slot": 4.63,
+   "scene": "E2S2_Context",
+   "window": 4.78
+  },
+  {
+   "id": "e2_s2_02",
+   "text": "Here's an illustrative example. Two headlines describe the same event.",
+   "start": 86.8667,
+   "slot": 4.27,
+   "scene": "E2S2_Context",
+   "window": 4.3467
+  },
+  {
+   "id": "e2_s2_03",
+   "text": "The first says: complaints about a new product rose one hundred percent.",
+   "start": 91.3334,
+   "slot": 4.99,
+   "scene": "E2S2_Context",
+   "window": 5.0466
+  },
+  {
+   "id": "e2_s2_04",
+   "text": "The second says: complaints went from one to two.",
+   "start": 96.5,
+   "slot": 3.91,
+   "scene": "E2S2_Context",
+   "window": 4.08
+  },
+  {
+   "id": "e2_s2_05",
+   "text": "Both are true. One hundred percent sounds like a crisis. One extra complaint sounds like an ordinary Tuesday.",
+   "start": 100.7,
+   "slot": 7.46,
+   "scene": "E2S2_Context",
+   "window": 8.2134
+  },
+  {
+   "id": "e2_s2_06",
+   "text": "A percentage describes change relative to where you started. Without the starting point, you can't tell how big the change really is.",
+   "start": 109.0334,
+   "slot": 8.72,
+   "scene": "E2S2_Context",
+   "window": 9.38
+  },
+  {
+   "id": "e2_s2_07",
+   "text": "Levitin shows how easily this trips people up, even when the arithmetic looks simple.",
+   "start": 118.5334,
+   "slot": 5.53,
+   "scene": "E2S2_Context",
+   "window": 5.58
+  },
+  {
+   "id": "e2_s2_08",
+   "text": "Suppose you earn a thousand dollars a week, and your pay is cut by fifty percent. You're now on five hundred.",
+   "start": 124.2334,
+   "slot": 8.36,
+   "scene": "E2S2_Context",
+   "window": 8.4133
+  },
+  {
+   "id": "e2_s2_09",
+   "text": "Then you get a fifty percent raise. Are you back to a thousand? No. Fifty percent of five hundred is only two hundred and fifty. You're at seven hundred and fifty.",
+   "start": 132.7667,
+   "slot": 12.78,
+   "scene": "E2S2_Context",
+   "window": 12.9467
+  },
+  {
+   "id": "e2_s2_10",
+   "text": "Same percentage. Different baseline. Different amount of money.",
+   "start": 145.8334,
+   "slot": 3.87,
+   "scene": "E2S2_Context",
+   "window": 4.6466
+  },
+  {
+   "id": "e2_s2_11",
+   "text": "Here's another from the book. If an interest rate rises from three percent to four percent, that's an increase of one percentage point.",
+   "start": 150.6,
+   "slot": 9.08,
+   "scene": "E2S2_Context",
+   "window": 9.1467
+  },
+  {
+   "id": "e2_s2_12",
+   "text": "But measured against the starting value of three, it's also a thirty-three percent increase.",
+   "start": 159.8667,
+   "slot": 5.53,
+   "scene": "E2S2_Context",
+   "window": 5.58
+  },
+  {
+   "id": "e2_s2_13",
+   "text": "Both descriptions are accurate. Someone who wants it to sound small says one point. Someone who wants it to sound big says thirty-three percent.",
+   "start": 165.5667,
+   "slot": 9.62,
+   "scene": "E2S2_Context",
+   "window": 10.38
+  },
+  {
+   "id": "e2_s2_14",
+   "text": "And some percentages simply can't be true. A cost that falls by one hundred percent has already dropped to zero.",
+   "start": 176.0667,
+   "slot": 7.86,
+   "scene": "E2S2_Context",
+   "window": 7.9133
+  },
+  {
+   "id": "e2_s2_15",
+   "text": "Yet Levitin cites published claims of a two hundred percent reduction in complaints, and even a twelve thousand percent drop in the cost of a phone call.",
+   "start": 184.1,
+   "slot": 10.2,
+   "scene": "E2S2_Context",
+   "window": 10.98
+  },
+  {
+   "id": "e2_s2_16",
+   "text": "So whenever you see a percentage, always ask: what is the actual baseline?",
+   "start": 195.2,
+   "slot": 5.49,
+   "scene": "E2S2_Context",
+   "window": 7.6467
+  },
+  {
+   "id": "e2_s3_01",
+   "text": "Levitin points out that our brains didn't evolve to read long tables of numbers. We look for patterns in pictures.",
+   "start": 202.9667,
+   "slot": 7.86,
+   "scene": "E2S3_Charts",
+   "window": 7.9133
+  },
+  {
+   "id": "e2_s3_02",
+   "text": "That's what makes charts so useful, and so easy to abuse.",
+   "start": 211.0,
+   "slot": 4.45,
+   "scene": "E2S3_Charts",
+   "window": 5.1134
+  },
+  {
+   "id": "e2_s3_03",
+   "text": "The simplest trick is not to label the axes at all. Without units, a line can mean almost anything.",
+   "start": 216.2334,
+   "slot": 7.64,
+   "scene": "E2S3_Charts",
+   "window": 7.7133
+  },
+  {
+   "id": "e2_s3_04",
+   "text": "One chart in the book shows a company's sales with no vertical axis, and a caption that simply says: it's been another great year.",
+   "start": 224.0667,
+   "slot": 9.44,
+   "scene": "E2S3_Charts",
+   "window": 10.1133
+  },
+  {
+   "id": "e2_s3_05",
+   "text": "Now watch what a labeled axis can still do.",
+   "start": 234.3,
+   "slot": 3.59,
+   "scene": "E2S3_Charts",
+   "window": 3.6467
+  },
+  {
+   "id": "e2_s3_06",
+   "text": "In 2012, a television news graphic compared the top income tax rate today with the rate if a tax cut were allowed to expire.",
+   "start": 238.0667,
+   "slot": 9.12,
+   "scene": "E2S3_Charts",
+   "window": 9.18
+  },
+  {
+   "id": "e2_s3_07",
+   "text": "Thirty-five percent, against thirty-nine point six percent.",
+   "start": 247.3667,
+   "slot": 3.01,
+   "scene": "E2S3_Charts",
+   "window": 3.08
+  },
+  {
+   "id": "e2_s3_08",
+   "text": "The vertical axis started at thirty-four percent. So the second bar stood more than five times taller than the first.",
+   "start": 250.5667,
+   "slot": 7.86,
+   "scene": "E2S3_Charts",
+   "window": 8.0133
+  },
+  {
+   "id": "e2_s3_09",
+   "text": "Now let the axis start at zero. The real increase is four point six percentage points, about thirteen percent more than thirty-five.",
+   "start": 258.7,
+   "slot": 8.72,
+   "scene": "E2S3_Charts",
+   "window": 8.78
+  },
+  {
+   "id": "e2_s3_10",
+   "text": "Noticeable. But nowhere near five times.",
+   "start": 267.6,
+   "slot": 2.83,
+   "scene": "E2S3_Charts",
+   "window": 3.48
+  },
+  {
+   "id": "e2_s3_11",
+   "text": "To be fair, a truncated axis isn't automatically dishonest. Sometimes you need to zoom in to see real variation.",
+   "start": 271.2,
+   "slot": 7.64,
+   "scene": "E2S3_Charts",
+   "window": 7.7134
+  },
+  {
+   "id": "e2_s3_12",
+   "text": "The problem comes when the quantity could be zero, and the picture invites you to read the height of a bar as the size of the change.",
+   "start": 279.0334,
+   "slot": 10.2,
+   "scene": "E2S3_Charts",
+   "window": 10.88
+  },
+  {
+   "id": "e2_s3_13",
+   "text": "Here's a subtler trick from the book. A company's sales drop twelve percent from one quarter to the next.",
+   "start": 290.0334,
+   "slot": 7.5,
+   "scene": "E2S3_Charts",
+   "window": 7.58
+  },
+  {
+   "id": "e2_s3_14",
+   "text": "Plot sales per quarter, and the line goes down. Not a great look for a press conference.",
+   "start": 297.7334,
+   "slot": 6.93,
+   "scene": "E2S3_Charts",
+   "window": 6.98
+  },
+  {
+   "id": "e2_s3_15",
+   "text": "So plot cumulative sales instead: the running total of everything sold so far.",
+   "start": 304.8334,
+   "slot": 5.35,
+   "scene": "E2S3_Charts",
+   "window": 5.4133
+  },
+  {
+   "id": "e2_s3_16",
+   "text": "A running total can only go up. The drop is still there, hidden in a slightly flatter slope, but most eyes never notice it.",
+   "start": 310.3667,
+   "slot": 9.58,
+   "scene": "E2S3_Charts",
+   "window": 9.6467
+  },
+  {
+   "id": "e2_s3_17",
+   "text": "Levitin notes that Apple's chief executive, Tim Cook, used exactly this kind of cumulative chart in a presentation on iPhone sales.",
+   "start": 320.1334,
+   "slot": 8.18,
+   "scene": "E2S3_Charts",
+   "window": 8.8466
+  },
+  {
+   "id": "e2_s3_18",
+   "text": "So before you trust a chart, check the labels, check where each axis starts, and check exactly what is being plotted.",
+   "start": 329.1,
+   "slot": 8.32,
+   "scene": "E2S3_Charts",
+   "window": 8.88
+  },
+  {
+   "id": "e2_s3_19",
+   "text": "Remember. The chart is not the data. It is a representation of the data.",
+   "start": 338.1,
+   "slot": 6.03,
+   "scene": "E2S3_Charts",
+   "window": 8.18
+  },
+  {
+   "id": "e2_s4_01",
+   "text": "Next, the average. One number that claims to describe everyone.",
+   "start": 346.4,
+   "slot": 4.41,
+   "scene": "E2S4_Averages",
+   "window": 4.48
+  },
+  {
+   "id": "e2_s4_02",
+   "text": "Levitin's first warning is about the word itself. An average can mean three different things: the mean, the median, or the mode.",
+   "start": 351.0,
+   "slot": 9.18,
+   "scene": "E2S4_Averages",
+   "window": 9.9467
+  },
+  {
+   "id": "e2_s4_03",
+   "text": "Picture a room with nine people. Eight of them have a net worth of around a hundred thousand dollars.",
+   "start": 361.0667,
+   "slot": 7.5,
+   "scene": "E2S4_Averages",
+   "window": 7.5466
+  },
+  {
+   "id": "e2_s4_04",
+   "text": "The ninth is on the verge of bankruptcy, with debts that leave him at minus five hundred thousand.",
+   "start": 368.7333,
+   "slot": 6.96,
+   "scene": "E2S4_Averages",
+   "window": 7.0134
+  },
+  {
+   "id": "e2_s4_05",
+   "text": "Add everything up and divide by nine. The mean is about thirty-three thousand dollars.",
+   "start": 375.8667,
+   "slot": 5.71,
+   "scene": "E2S4_Averages",
+   "window": 5.78
+  },
+  {
+   "id": "e2_s4_06",
+   "text": "That number describes nobody in the room. One outlier dragged it down.",
+   "start": 381.7667,
+   "slot": 4.99,
+   "scene": "E2S4_Averages",
+   "window": 5.1466
+  },
+  {
+   "id": "e2_s4_07",
+   "text": "Now line everyone up from lowest to highest, and take the person in the middle. That's the median: one hundred thousand dollars.",
+   "start": 387.0333,
+   "slot": 9.04,
+   "scene": "E2S4_Averages",
+   "window": 9.1134
+  },
+  {
+   "id": "e2_s4_08",
+   "text": "The most common value, the mode, is one hundred and one thousand. Here, both describe the room far better than the mean.",
+   "start": 396.2667,
+   "slot": 9.0,
+   "scene": "E2S4_Averages",
+   "window": 9.78
+  },
+  {
+   "id": "e2_s4_09",
+   "text": "Outliers can pull the other way too. The book imagines two towns, each with one hundred people.",
+   "start": 406.1667,
+   "slot": 6.93,
+   "scene": "E2S4_Averages",
+   "window": 6.98
+  },
+  {
+   "id": "e2_s4_10",
+   "text": "In Town A, ninety-nine people earn eighty thousand a year, and one person who struck oil earns five million.",
+   "start": 413.2667,
+   "slot": 7.46,
+   "scene": "E2S4_Averages",
+   "window": 7.5133
+  },
+  {
+   "id": "e2_s4_11",
+   "text": "In Town B, half earn one hundred thousand, and half earn one hundred and forty thousand.",
+   "start": 420.9,
+   "slot": 6.39,
+   "scene": "E2S4_Averages",
+   "window": 6.4467
+  },
+  {
+   "id": "e2_s4_12",
+   "text": "Town A has the higher mean income: about one hundred and twenty-nine thousand, against one hundred and twenty thousand for Town B.",
+   "start": 427.4667,
+   "slot": 8.72,
+   "scene": "E2S4_Averages",
+   "window": 8.78
+  },
+  {
+   "id": "e2_s4_13",
+   "text": "But pick one person from each town at random, and in ninety-nine cases out of a hundred, the person from Town B earns more.",
+   "start": 436.3667,
+   "slot": 9.26,
+   "scene": "E2S4_Averages",
+   "window": 9.3133
+  },
+  {
+   "id": "e2_s4_14",
+   "text": "Assuming an individual matches the average of their group has a name. Levitin calls it the ecological fallacy.",
+   "start": 445.8,
+   "slot": 7.14,
+   "scene": "E2S4_Averages",
+   "window": 7.9133
+  },
+  {
+   "id": "e2_s4_15",
+   "text": "Here's one that surprises most people. For Americans born in 1850, life expectancy at birth was only around forty years.",
+   "start": 453.8333,
+   "slot": 8.0,
+   "scene": "E2S4_Averages",
+   "window": 8.08
+  },
+  {
+   "id": "e2_s4_16",
+   "text": "That doesn't mean people rarely reached sixty. So many infants and children died that those early deaths pulled the average down.",
+   "start": 462.0333,
+   "slot": 8.22,
+   "scene": "E2S4_Averages",
+   "window": 8.28
+  },
+  {
+   "id": "e2_s4_17",
+   "text": "According to the book, a woman who had already reached fifty in 1850 could expect to live to about seventy-three.",
+   "start": 470.4333,
+   "slot": 7.68,
+   "scene": "E2S4_Averages",
+   "window": 8.4467
+  },
+  {
+   "id": "e2_s4_18",
+   "text": "And an average tells you nothing about the range. Death Valley's average annual temperature is a comfortable seventy-seven degrees Fahrenheit. Its recorded extremes run from fifteen to one hundred and thirty-four.",
+   "start": 479.0,
+   "slot": 12.14,
+   "scene": "E2S4_Averages",
+   "window": 12.9133
+  },
+  {
+   "id": "e2_s4_19",
+   "text": "One average cannot always describe an entire population.",
+   "start": 492.0333,
+   "slot": 3.23,
+   "scene": "E2S4_Averages",
+   "window": 5.38
+  },
+  {
+   "id": "e2_s5_01",
+   "text": "Now, the number hiding underneath the number.",
+   "start": 497.5333,
+   "slot": 3.01,
+   "scene": "E2S5_Denominator",
+   "window": 3.08
+  },
+  {
+   "id": "e2_s5_02",
+   "text": "News reports called 2014 one of the deadliest years for plane crashes. Twenty-two accidents. Nine hundred and ninety-two deaths.",
+   "start": 500.7333,
+   "slot": 7.82,
+   "scene": "E2S5_Denominator",
+   "window": 7.98
+  },
+  {
+   "id": "e2_s5_03",
+   "text": "Every one of those deaths is a tragedy. But the count alone can't tell you whether flying is getting safer or more dangerous.",
+   "start": 508.8333,
+   "slot": 8.94,
+   "scene": "E2S5_Denominator",
+   "window": 9.0133
+  },
+  {
+   "id": "e2_s5_04",
+   "text": "For that you need the denominator: how many people flew. And there are far more flights today than ever before.",
+   "start": 517.9666,
+   "slot": 8.18,
+   "scene": "E2S5_Denominator",
+   "window": 8.7467
+  },
+  {
+   "id": "e2_s5_05",
+   "text": "Measured that way, Levitin writes, flying is safer now than it has ever been. On a single flight with a major airline, the chance of being killed is about one in five million.",
+   "start": 526.8333,
+   "slot": 12.96,
+   "scene": "E2S5_Denominator",
+   "window": 13.6133
+  },
+  {
+   "id": "e2_s5_06",
+   "text": "Counts and rates answer different questions. A count tells you how many. A rate tells you how likely.",
+   "start": 540.5666,
+   "slot": 7.46,
+   "scene": "E2S5_Denominator",
+   "window": 8.1134
+  },
+  {
+   "id": "e2_s5_07",
+   "text": "The book has a quieter example. A survey of streets in Los Angeles found one street recycling two point two times as much as any other.",
+   "start": 548.8,
+   "slot": 10.02,
+   "scene": "E2S5_Denominator",
+   "window": 10.08
+  },
+  {
+   "id": "e2_s5_08",
+   "text": "Before handing out an award, ask how many people live there. That street might simply be longer, or lined with apartment buildings.",
+   "start": 559.0,
+   "slot": 8.86,
+   "scene": "E2S5_Denominator",
+   "window": 8.9133
+  },
+  {
+   "id": "e2_s5_09",
+   "text": "Measure recycling per resident, and the champion street might look completely ordinary.",
+   "start": 568.0333,
+   "slot": 4.81,
+   "scene": "E2S5_Denominator",
+   "window": 5.48
+  },
+  {
+   "id": "e2_s5_10",
+   "text": "Watch for one word in particular: access. A cable channel available in a hundred million homes, Levitin notes, doesn't mean a hundred million people are watching. It doesn't mean even one person is.",
+   "start": 573.6333,
+   "slot": 13.46,
+   "scene": "E2S5_Denominator",
+   "window": 14.1133
+  },
+  {
+   "id": "e2_s5_11",
+   "text": "A number without its denominator can hide the real story.",
+   "start": 587.8666,
+   "slot": 3.95,
+   "scene": "E2S5_Denominator",
+   "window": 6.1134
+  },
+  {
+   "id": "e2_s6_01",
+   "text": "Some of the most persuasive charts show two lines moving together.",
+   "start": 594.1,
+   "slot": 4.31,
+   "scene": "E2S6_Correlation",
+   "window": 4.38
+  },
+  {
+   "id": "e2_s6_02",
+   "text": "Here's a pairing Levitin uses. As the weather warms, ice cream sales climb. So does the number of people wearing shorts.",
+   "start": 598.6,
+   "slot": 8.68,
+   "scene": "E2S6_Correlation",
+   "window": 8.7467
+  },
+  {
+   "id": "e2_s6_03",
+   "text": "Put them on one chart, and they rise and fall almost in lockstep. Statisticians call this a correlation.",
+   "start": 607.4667,
+   "slot": 7.28,
+   "scene": "E2S6_Correlation",
+   "window": 7.3466
+  },
+  {
+   "id": "e2_s6_04",
+   "text": "So does ice cream make people wear shorts? Do shorts make people buy ice cream?",
+   "start": 614.9333,
+   "slot": 6.07,
+   "scene": "E2S6_Correlation",
+   "window": 6.2467
+  },
+  {
+   "id": "e2_s6_05",
+   "text": "Neither. A third factor drives both: the summer heat. Statisticians call this the third factor x explanation.",
+   "start": 621.3,
+   "slot": 7.43,
+   "scene": "E2S6_Correlation",
+   "window": 8.08
+  },
+  {
+   "id": "e2_s6_06",
+   "text": "When two things move together, there are four possibilities. A causes B. B causes A. Something else causes both. Or it's pure coincidence.",
+   "start": 629.5,
+   "slot": 10.04,
+   "scene": "E2S6_Correlation",
+   "window": 10.7133
+  },
+  {
+   "id": "e2_s6_07",
+   "text": "Coincidences are more common than you'd think. The book shows a chart from Tyler Vigen's collection, where pool drownings track the number of films starring Nicolas Cage.",
+   "start": 640.3333,
+   "slot": 10.52,
+   "scene": "E2S6_Correlation",
+   "window": 10.58
+  },
+  {
+   "id": "e2_s6_08",
+   "text": "Search through enough data, and you are almost guaranteed to find two unrelated things moving together.",
+   "start": 651.0333,
+   "slot": 6.25,
+   "scene": "E2S6_Correlation",
+   "window": 6.9134
+  },
+  {
+   "id": "e2_s6_09",
+   "text": "Charts can even manufacture a relationship. Give a graph two vertical axes, and the right-hand scale can be stretched or squeezed until the lines match, or until they don't.",
+   "start": 658.0667,
+   "slot": 11.38,
+   "scene": "E2S6_Correlation",
+   "window": 12.0466
+  },
+  {
+   "id": "e2_s6_10",
+   "text": "None of this makes correlation useless. A correlation tells you two things are associated, and that is often where good questions begin.",
+   "start": 670.2333,
+   "slot": 8.72,
+   "scene": "E2S6_Correlation",
+   "window": 8.78
+  },
+  {
+   "id": "e2_s6_11",
+   "text": "To show that one thing causes another, you need more: a controlled experiment, or careful logic that rules out the alternatives.",
+   "start": 679.1333,
+   "slot": 8.5,
+   "scene": "E2S6_Correlation",
+   "window": 9.18
+  },
+  {
+   "id": "e2_s6_12",
+   "text": "Two things moving together does not automatically mean one caused the other.",
+   "start": 688.4333,
+   "slot": 4.67,
+   "scene": "E2S6_Correlation",
+   "window": 6.8467
+  },
+  {
+   "id": "e2_s7_01",
+   "text": "Every statistic begins with a choice: which data to collect, and which to leave out.",
+   "start": 695.4,
+   "slot": 6.21,
+   "scene": "E2S7_Selective",
+   "window": 6.28
+  },
+  {
+   "id": "e2_s7_02",
+   "text": "Here's an illustrative field of measurements. Shine a spotlight on just the right corner,",
+   "start": 701.8,
+   "slot": 5.53,
+   "scene": "E2S7_Selective",
+   "window": 5.48
+  },
+  {
+   "id": "e2_s7_03",
+   "text": "and a convincing pattern appears. A clean, rising trend.",
+   "start": 707.4,
+   "slot": 4.05,
+   "scene": "E2S7_Selective",
+   "window": 4.2133
+  },
+  {
+   "id": "e2_s7_04",
+   "text": "Pull back to all the data, and the trend dissolves into noise.",
+   "start": 711.7333,
+   "slot": 4.81,
+   "scene": "E2S7_Selective",
+   "window": 5.48
+  },
+  {
+   "id": "e2_s7_05",
+   "text": "Levitin puts it bluntly. Want a tall average height? Measure people near the basketball court. Want incomes to look low? Ask near the unemployment office.",
+   "start": 717.3333,
+   "slot": 10.62,
+   "scene": "E2S7_Selective",
+   "window": 10.68
+  },
+  {
+   "id": "e2_s7_06",
+   "text": "And if you don't disclose how you selected your sample, no one will know.",
+   "start": 728.1333,
+   "slot": 5.53,
+   "scene": "E2S7_Selective",
+   "window": 5.68
+  },
+  {
+   "id": "e2_s7_07",
+   "text": "A sample is only representative if everyone in the group you're studying has an equal chance of being chosen.",
+   "start": 733.9333,
+   "slot": 7.18,
+   "scene": "E2S7_Selective",
+   "window": 7.7467
+  },
+  {
+   "id": "e2_s7_08",
+   "text": "Sometimes the bias comes from who chooses to answer. In 1936, the Literary Digest poll predicted that Alf Landon would beat Franklin Roosevelt.",
+   "start": 741.8,
+   "slot": 9.08,
+   "scene": "E2S7_Selective",
+   "window": 9.1467
+  },
+  {
+   "id": "e2_s7_09",
+   "text": "Roosevelt won in a landslide. As Levitin explains, his supporters were far less likely to take part in the poll.",
+   "start": 751.0667,
+   "slot": 8.0,
+   "scene": "E2S7_Selective",
+   "window": 8.68
+  },
+  {
+   "id": "e2_s7_10",
+   "text": "The same thing happens when a university surveys its graduates about their salaries. The ones doing well are eager to reply. The ones who are struggling stay quiet.",
+   "start": 759.8667,
+   "slot": 11.06,
+   "scene": "E2S7_Selective",
+   "window": 11.7133
+  },
+  {
+   "id": "e2_s7_11",
+   "text": "Even the famous four out of five dentists can mislead. In the survey behind that claim, dentists could recommend more than one brand.",
+   "start": 771.7,
+   "slot": 9.08,
+   "scene": "E2S7_Selective",
+   "window": 9.7467
+  },
+  {
+   "id": "e2_s7_12",
+   "text": "What you don't see may matter as much as what you do see.",
+   "start": 781.5667,
+   "slot": 5.03,
+   "scene": "E2S7_Selective",
+   "window": 7.18
+  },
+  {
+   "id": "e2_s8_01",
+   "text": "So how do you become a better reader of numbers? Levitin's advice starts with something simple: a plausibility check.",
+   "start": 788.8667,
+   "slot": 7.82,
+   "scene": "E2S8_BetterReader",
+   "window": 7.88
+  },
+  {
+   "id": "e2_s8_02",
+   "text": "A telemarketing boss claims his best salesperson made one thousand sales in a single day.",
+   "start": 796.8667,
+   "slot": 5.75,
+   "scene": "E2S8_BetterReader",
+   "window": 5.8133
+  },
+  {
+   "id": "e2_s8_03",
+   "text": "Five seconds to dial. Five to ring. Ten for the pitch, and forty to take the details. That's one sale a minute at best, or four hundred and eighty in an eight-hour day.",
+   "start": 802.8,
+   "slot": 13.46,
+   "scene": "E2S8_BetterReader",
+   "window": 13.5134
+  },
+  {
+   "id": "e2_s8_04",
+   "text": "One thousand isn't impressive. It's impossible. No calculator needed.",
+   "start": 816.4334,
+   "slot": 4.23,
+   "scene": "E2S8_BetterReader",
+   "window": 4.88
+  },
+  {
+   "id": "e2_s8_05",
+   "text": "Then work through the questions this episode has given you.",
+   "start": 821.4334,
+   "slot": 3.95,
+   "scene": "E2S8_BetterReader",
+   "window": 3.9133
+  },
+  {
+   "id": "e2_s8_06",
+   "text": "Is the claim even plausible?",
+   "start": 825.4667,
+   "slot": 2.15,
+   "scene": "E2S8_BetterReader",
+   "window": 2.2133
+  },
+  {
+   "id": "e2_s8_07",
+   "text": "Is it percent or percentage points, and what's the baseline?",
+   "start": 827.8,
+   "slot": 4.09,
+   "scene": "E2S8_BetterReader",
+   "window": 4.1467
+  },
+  {
+   "id": "e2_s8_08",
+   "text": "Where does each axis start, and what exactly is plotted?",
+   "start": 832.0667,
+   "slot": 4.09,
+   "scene": "E2S8_BetterReader",
+   "window": 4.1467
+  },
+  {
+   "id": "e2_s8_09",
+   "text": "Which average is this, and how spread out are the values?",
+   "start": 836.3334,
+   "slot": 4.45,
+   "scene": "E2S8_BetterReader",
+   "window": 4.5133
+  },
+  {
+   "id": "e2_s8_10",
+   "text": "Is it a count or a rate? What's the denominator?",
+   "start": 840.9667,
+   "slot": 4.27,
+   "scene": "E2S8_BetterReader",
+   "window": 4.3467
+  },
+  {
+   "id": "e2_s8_11",
+   "text": "Could a third factor, or plain coincidence, explain the pattern?",
+   "start": 845.4334,
+   "slot": 4.23,
+   "scene": "E2S8_BetterReader",
+   "window": 4.28
+  },
+  {
+   "id": "e2_s8_12",
+   "text": "How was the sample collected, and who is missing?",
+   "start": 849.8334,
+   "slot": 3.73,
+   "scene": "E2S8_BetterReader",
+   "window": 3.78
+  },
+  {
+   "id": "e2_s8_13",
+   "text": "And is the number precise, or actually accurate?",
+   "start": 853.7334,
+   "slot": 3.37,
+   "scene": "E2S8_BetterReader",
+   "window": 3.4466
+  },
+  {
+   "id": "e2_s8_14",
+   "text": "That last one is easy to forget. If someone says sixteen point three nine percent of new car sales are electric, the decimals sound authoritative.",
+   "start": 857.3,
+   "slot": 9.8,
+   "scene": "E2S8_BetterReader",
+   "window": 9.78
+  },
+  {
+   "id": "e2_s8_15",
+   "text": "But as Levitin points out, they may have made it up, or asked a handful of people near an electric car dealership. Precision is not the same as accuracy.",
+   "start": 867.2,
+   "slot": 11.38,
+   "scene": "E2S8_BetterReader",
+   "window": 12.9467
+  },
+  {
+   "id": "e2_s9_01",
+   "text": "Let's go back to where we started. Ninety-seven percent of people agree.",
+   "start": 880.2667,
+   "slot": 4.99,
+   "scene": "E2S9_Revelation",
+   "window": 5.0467
+  },
+  {
+   "id": "e2_s9_02",
+   "text": "Here's the context we never showed you. This is an illustrative poll.",
+   "start": 885.4334,
+   "slot": 4.99,
+   "scene": "E2S9_Revelation",
+   "window": 5.0466
+  },
+  {
+   "id": "e2_s9_03",
+   "text": "Two thousand people were invited, all of them from the brand's own newsletter.",
+   "start": 890.6,
+   "slot": 5.17,
+   "scene": "E2S9_Revelation",
+   "window": 5.2467
+  },
+  {
+   "id": "e2_s9_04",
+   "text": "Only thirty-four replied. Thirty-three of them agreed.",
+   "start": 895.9667,
+   "slot": 3.19,
+   "scene": "E2S9_Revelation",
+   "window": 3.3467
+  },
+  {
+   "id": "e2_s9_05",
+   "text": "So the number is technically correct. Ninety-seven percent of the people who answered. And it tells you almost nothing about people in general.",
+   "start": 899.4334,
+   "slot": 9.26,
+   "scene": "E2S9_Revelation",
+   "window": 10.2133
+  },
+  {
+   "id": "e2_s9_06",
+   "text": "Numbers are powerful. They help us measure the world, discover patterns, and make better decisions. But they are not a substitute for thinking.",
+   "start": 909.7667,
+   "slot": 9.54,
+   "scene": "E2S9_Revelation",
+   "window": 9.7133
+  },
+  {
+   "id": "e2_s9_07",
+   "text": "Before you believe the next impressive statistic, look beyond the number. Look at the evidence behind it.",
+   "start": 919.6,
+   "slot": 6.93,
+   "scene": "E2S9_Revelation",
+   "window": 7.68
+  },
+  {
+   "id": "e2_s9_08",
+   "text": "Don't just read the numbers. Understand them.",
+   "start": 927.4,
+   "slot": 3.19,
+   "scene": "E2S9_Revelation",
+   "window": 4.0467
+  },
+  {
+   "id": "e2_s9_09",
+   "text": "This is MindScope. Explore ideas. Understand the world.",
+   "start": 931.5667,
+   "slot": 3.87,
+   "scene": "E2S9_Revelation",
+   "window": 4.0467
+  },
+  {
+   "id": "e2_s9_10",
+   "text": "If this changed how you see statistics, subscribe, and join us for the next episode.",
+   "start": 935.7334,
+   "slot": 6.03,
+   "scene": "E2S9_Revelation",
+   "window": 9.6799
+  }
+ ]
+}

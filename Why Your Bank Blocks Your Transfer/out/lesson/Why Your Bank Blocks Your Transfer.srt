@@ -1,0 +1,1030 @@
+1
+00:00:00,400 --> 00:00:03,344
+Robot: I built a fraud detector for a bank.
+
+2
+00:00:03,364 --> 00:00:07,373
+Robot: It is ninety-seven point
+nine percent accurate!
+
+3
+00:00:07,564 --> 00:00:11,812
+Teacher: Wow. So tell us, how many
+fraudsters did it catch?
+
+4
+00:00:12,002 --> 00:00:14,104
+Robot: Zero.
+
+5
+00:00:14,894 --> 00:00:16,941
+Teacher: Zero? Hmm.
+
+6
+00:00:17,131 --> 00:00:21,859
+Teacher: Well, today you'll see how
+machine learning models can
+
+7
+00:00:21,879 --> 00:00:26,935
+Teacher: have a very good accuracy and
+still be completely useless.
+
+8
+00:00:26,955 --> 00:00:33,238
+Teacher: Also, you'll see why your bank blocked
+a particular transaction you made.
+
+9
+00:00:33,258 --> 00:00:39,873
+Teacher: And lastly, you'll train a small fraud
+detection model in Python yourself.
+
+10
+00:00:40,063 --> 00:00:45,463
+Teacher: And maybe we'll just fix the
+AI detector model as well.
+
+11
+00:00:45,483 --> 00:00:48,193
+Teacher: So let's jump right in.
+
+12
+00:00:50,583 --> 00:00:55,687
+Teacher: Let's look at a typical scenario.
+You just moved into a new apartment.
+
+13
+00:00:55,707 --> 00:00:59,772
+Teacher: Your new landlord is already
+expecting his money. Yeah.
+
+14
+00:00:59,792 --> 00:01:02,861
+Teacher: You send him 350 thousand for rent...
+
+15
+00:01:03,051 --> 00:01:07,594
+Teacher: ...and your bank says: transaction
+declined. Suspicious activity.
+
+16
+00:01:07,784 --> 00:01:11,710
+Robot: But it was your money! Your rent!
+
+17
+00:01:11,900 --> 00:01:16,548
+Teacher: Exactly. It's your money. Well, here
+is what happened behind the scenes.
+
+18
+00:01:16,568 --> 00:01:18,391
+Teacher: Somewhere inside the bank,
+
+19
+00:01:18,411 --> 00:01:23,063
+Teacher: a computer looked at that transfer
+and decided it looked like fraud.
+
+20
+00:01:23,253 --> 00:01:28,715
+Robot: How can a computer decide
+that? It doesn't even know you.
+
+21
+00:01:28,905 --> 00:01:32,032
+Teacher: Yes, the computer does not know you.
+
+22
+00:01:32,052 --> 00:01:35,729
+Teacher: But it has seen millions of past transfers.
+
+23
+00:01:35,749 --> 00:01:38,640
+Teacher: Some honest, and some fraudulent.
+
+24
+00:01:38,660 --> 00:01:42,744
+Teacher: And it learned what
+fraud usually looks like.
+
+25
+00:01:42,934 --> 00:01:46,618
+Teacher: This is one of the most common
+jobs in machine learning.
+
+26
+00:01:46,638 --> 00:01:48,593
+Teacher: It is called classification:
+
+27
+00:01:48,613 --> 00:01:53,283
+Teacher: looking at something and putting it
+in the particular box it belongs to.
+
+28
+00:01:53,303 --> 00:01:57,298
+Teacher: In this case, there are only
+two boxes. Honest, or fraud.
+
+29
+00:01:57,488 --> 00:02:01,750
+Robot: Like sorting oranges into
+good ones and bad ones?
+
+30
+00:02:01,940 --> 00:02:03,477
+Teacher: Yes, you're right.
+
+31
+00:02:03,497 --> 00:02:07,723
+Teacher: In this case, we have one
+question with two box options.
+
+32
+00:02:07,743 --> 00:02:10,733
+Teacher: Allow the transaction, or block it.
+
+33
+00:02:13,123 --> 00:02:15,692
+Teacher: Let's look at some real world data.
+
+34
+00:02:15,712 --> 00:02:20,523
+Teacher: Imagine one bank, on a particular
+day, having 5,000 transactions.
+
+35
+00:02:20,713 --> 00:02:25,729
+Teacher: Out of those 5,000 transactions,
+how many do you think were fraud?
+
+36
+00:02:25,919 --> 00:02:30,157
+Robot: Half? Two thousand five hundred?
+
+37
+00:02:30,347 --> 00:02:33,696
+Teacher: Oh. That was not even close.
+
+38
+00:02:33,716 --> 00:02:39,065
+Teacher: Only 104 transactions
+were actually fraudulent.
+
+39
+00:02:39,085 --> 00:02:43,105
+Teacher: That's about 2 out of every 100.
+
+40
+00:02:43,295 --> 00:02:46,957
+Robot: Oh. So fraud is rare.
+
+41
+00:02:47,147 --> 00:02:51,543
+Teacher: Very right. And that's exactly
+what fooled your detector.
+
+42
+00:02:51,563 --> 00:02:54,833
+Teacher: Tell me again what your detector does.
+
+43
+00:02:55,023 --> 00:03:00,581
+Robot: It looks at each transfer and
+says... allow. Every time.
+
+44
+00:03:00,771 --> 00:03:04,798
+Teacher: Hmm. Your detector just
+approves every transfer.
+
+45
+00:03:04,818 --> 00:03:11,413
+Teacher: And if you look at our data, 97 percent
+of our transfers are honest transactions.
+
+46
+00:03:11,433 --> 00:03:16,255
+Teacher: So it looks like your detector
+was 97 percent accurate.
+
+47
+00:03:16,445 --> 00:03:21,210
+Robot: Four thousand eight hundred and
+ninety six out of five thousand.
+
+48
+00:03:21,230 --> 00:03:24,907
+Robot: Ninety-seven point nine
+percent, to be exact!
+
+49
+00:03:25,097 --> 00:03:33,238
+Teacher: So it's right about all the honest transactions,
+and wrong about every single fraud.
+
+50
+00:03:33,258 --> 00:03:38,217
+Teacher: It caught zero out of
+104 fraudulent transfers.
+
+51
+00:03:38,407 --> 00:03:41,421
+Robot: So my high score was a lie?
+
+52
+00:03:41,611 --> 00:03:45,771
+Teacher: Well, not a lie. Just the wrong question.
+
+53
+00:03:45,791 --> 00:03:52,088
+Teacher: In this example, we have very few
+cases of fraudulent transfers.
+
+54
+00:03:52,108 --> 00:03:55,060
+Teacher: And in this kind of example,
+
+55
+00:03:55,080 --> 00:04:01,377
+Teacher: accuracy can look amazing even
+if the model does nothing at all.
+
+56
+00:04:01,397 --> 00:04:07,136
+Teacher: What that accuracy is showing
+us is just the honest cases,
+
+57
+00:04:07,156 --> 00:04:11,317
+Teacher: which are a large percentage of the data.
+
+58
+00:04:11,337 --> 00:04:15,404
+Teacher: 97 percent of the data are honest cases,
+
+59
+00:04:15,424 --> 00:04:20,327
+Teacher: and that is the accuracy
+our model is showing us.
+
+60
+00:04:20,347 --> 00:04:24,850
+Teacher: It did not even catch any fraudulent case.
+
+61
+00:04:25,040 --> 00:04:29,483
+Teacher: So always ask a second
+question: of your rare cases,
+
+62
+00:04:29,503 --> 00:04:36,746
+Teacher: which is the fraudulent case in this example,
+how many did the model actually catch?
+
+63
+00:04:36,936 --> 00:04:40,550
+Robot: I'm going to call it my
+trust-everybody model.
+
+64
+00:04:40,740 --> 00:04:43,975
+Teacher: So, lesson one for this video:
+
+65
+00:04:43,995 --> 00:04:50,007
+Teacher: accuracy means nothing if the
+case you are hunting is rare.
+
+66
+00:04:50,027 --> 00:04:54,374
+Teacher: Count the actual catches the model got.
+
+67
+00:04:56,764 --> 00:05:02,667
+Teacher: Yeah, so how do we even catch
+fraud? Think like a bank officer.
+
+68
+00:05:02,687 --> 00:05:06,365
+Teacher: What makes a transfer look strange?
+
+69
+00:05:06,555 --> 00:05:09,953
+Robot: Someone sending money at two A M?
+
+70
+00:05:10,143 --> 00:05:13,679
+Teacher: Good. Late at night. What else?
+
+71
+00:05:13,869 --> 00:05:16,307
+Robot: A brand new phone?
+
+72
+00:05:16,497 --> 00:05:21,760
+Teacher: Yes. A phone that the bank
+has never seen before.
+
+73
+00:05:21,780 --> 00:05:25,399
+Teacher: Here's our list of five clues.
+
+74
+00:05:25,589 --> 00:05:32,666
+Teacher: So these are the clues we are going
+to be working with in this example.
+
+75
+00:05:32,686 --> 00:05:40,046
+Teacher: Some clues are more suspicious than
+others, so let's give each one points.
+
+76
+00:05:40,066 --> 00:05:45,345
+Teacher: What these points mean is
+that some clues affect the
+
+77
+00:05:45,365 --> 00:05:50,549
+Teacher: chances of a transfer being
+fraud more than others.
+
+78
+00:05:50,569 --> 00:05:54,111
+Teacher: So let's give them some points.
+
+79
+00:05:54,301 --> 00:06:02,041
+Teacher: So a new phone gets 3 points. Late
+night gets 2. A bigger amount gets 4.
+
+80
+00:06:02,061 --> 00:06:07,702
+Teacher: A new recipient gets 2.
+A different state gets 1.
+
+81
+00:06:07,892 --> 00:06:11,266
+Robot: So the big amount is the scariest one?
+
+82
+00:06:11,456 --> 00:06:14,283
+Teacher: Well, in our example, yes.
+
+83
+00:06:14,303 --> 00:06:21,115
+Teacher: But if you think about it, when a
+transaction gets flagged as fraud,
+
+84
+00:06:21,135 --> 00:06:28,896
+Teacher: you often see a very large amount of
+money moving from one account to another.
+
+85
+00:06:28,916 --> 00:06:34,400
+Teacher: So banks want to check those
+kinds of transactions and
+
+86
+00:06:34,420 --> 00:06:39,619
+Teacher: make sure it's an honest
+transaction and not fraud.
+
+87
+00:06:39,639 --> 00:06:44,078
+Teacher: Now we add up the points for each transfer.
+
+88
+00:06:44,098 --> 00:06:48,823
+Teacher: First one: Tunde sends
+5,000 naira to his mum,
+
+89
+00:06:48,843 --> 00:06:53,438
+Teacher: from his own phone, at 2 in the afternoon.
+
+90
+00:06:53,628 --> 00:06:58,106
+Robot: No clues at all. Zero points!
+
+91
+00:06:58,296 --> 00:07:03,911
+Teacher: Next, someone opens Amaka's
+account on a new phone at 2 a.m.,
+
+92
+00:07:03,931 --> 00:07:09,970
+Teacher: and sends 500 thousand to an
+account she has never paid before.
+
+93
+00:07:10,160 --> 00:07:17,909
+Robot: New phone, three. Late night, two.
+Big amount, four. New recipient, two.
+
+94
+00:07:17,929 --> 00:07:23,782
+Robot: Three plus two plus four
+plus two... eleven points!
+
+95
+00:07:23,972 --> 00:07:29,440
+Teacher: Hmm. Eleven. Very suspicious,
+right? Now you, paying your rent.
+
+96
+00:07:29,460 --> 00:07:32,470
+Teacher: Your own phone, in the afternoon.
+
+97
+00:07:32,490 --> 00:07:37,549
+Teacher: But 350 thousand naira is much
+more than you usually send,
+
+98
+00:07:37,569 --> 00:07:40,830
+Teacher: and it's going to a new landlord.
+
+99
+00:07:41,020 --> 00:07:47,778
+Robot: Big amount, four. New
+recipient, two. Six points.
+
+100
+00:07:47,968 --> 00:07:54,146
+Teacher: Hmm. Okay. Six. Not zero, not
+eleven. Somewhere in the middle.
+
+101
+00:07:54,336 --> 00:07:57,326
+Robot: So is six fraud or not?
+
+102
+00:07:57,516 --> 00:07:59,921
+Teacher: That's the big question.
+
+103
+00:07:59,941 --> 00:08:04,512
+Teacher: The points give every
+transfer a suspicion score.
+
+104
+00:08:04,532 --> 00:08:10,045
+Teacher: But a score alone doesn't
+block anything. We need a line.
+
+105
+00:08:12,435 --> 00:08:16,148
+Teacher: Here's how it works.
+The bank picks a number.
+
+106
+00:08:16,168 --> 00:08:20,946
+Teacher: Any transfer that scores that
+number or above gets blocked.
+
+107
+00:08:20,966 --> 00:08:24,243
+Teacher: That number is called the threshold.
+
+108
+00:08:24,433 --> 00:08:29,199
+Robot: Threshold. Like the line
+at the door of a club.
+
+109
+00:08:29,389 --> 00:08:35,423
+Teacher: Yep, that's right. Let's say the
+bank puts the line at 5 points.
+
+110
+00:08:35,443 --> 00:08:37,720
+Teacher: Tunde, zero points?
+
+111
+00:08:37,910 --> 00:08:40,012
+Robot: Allowed.
+
+112
+00:08:40,202 --> 00:08:42,274
+Teacher: Amaka's account, eleven?
+
+113
+00:08:42,464 --> 00:08:46,630
+Robot: Blocked! Good, that was the thief.
+
+114
+00:08:46,820 --> 00:08:49,343
+Teacher: And your rent, six?
+
+115
+00:08:49,533 --> 00:08:56,027
+Robot: Six is more than five...
+blocked. Oh no. That's you!
+
+116
+00:08:56,217 --> 00:09:01,501
+Teacher: Yeah, that's me, at the end
+of the month, calling my bank.
+
+117
+00:09:01,521 --> 00:09:05,856
+Teacher: So, what if the bank moves the line up to 7?
+
+118
+00:09:06,046 --> 00:09:11,700
+Robot: Then your six is allowed! And the
+thief's eleven is still blocked.
+
+119
+00:09:11,890 --> 00:09:16,171
+Teacher: Right. Higher line, fewer
+honest people blocked.
+
+120
+00:09:16,191 --> 00:09:20,474
+Teacher: So why not put the line
+really high? Like 12?
+
+121
+00:09:20,664 --> 00:09:25,454
+Robot: Then nobody gets blocked.
+Everybody is happy!
+
+122
+00:09:25,644 --> 00:09:28,136
+Teacher: Well, that includes the thieves.
+
+123
+00:09:28,326 --> 00:09:30,428
+Robot: ...Oh.
+
+124
+00:09:31,218 --> 00:09:33,552
+Teacher: So the threshold is a dial.
+
+125
+00:09:33,572 --> 00:09:39,246
+Teacher: Turn it down: you catch more thieves,
+but you block more honest people.
+
+126
+00:09:39,266 --> 00:09:43,596
+Teacher: Turn it up: honest people
+pass, but so do thieves.
+
+127
+00:09:45,986 --> 00:09:49,418
+Teacher: Let's test our points
+on all 5,000 transfers,
+
+128
+00:09:49,438 --> 00:09:54,178
+Teacher: with the line in different
+places, serving as our threshold.
+
+129
+00:09:54,368 --> 00:10:04,212
+Teacher: Using a threshold of 3, we caught
+101 fraudulent transfers out of 104.
+
+130
+00:10:04,232 --> 00:10:07,128
+Teacher: Only 3 got away.
+
+131
+00:10:07,318 --> 00:10:09,420
+Robot: Amazing!
+
+132
+00:10:09,610 --> 00:10:13,186
+Teacher: But we also blocked 804 honest people.
+
+133
+00:10:13,206 --> 00:10:18,836
+Teacher: These are people who were not
+supposed to be flagged as fraud,
+
+134
+00:10:18,856 --> 00:10:22,852
+Teacher: but our model is flagging them as fraud.
+
+135
+00:10:23,042 --> 00:10:27,016
+Robot: Eight hundred and four angry
+people calling the bank!
+
+136
+00:10:27,206 --> 00:10:34,967
+Teacher: So let's change our threshold.
+Let's use 5 as our threshold.
+
+137
+00:10:34,987 --> 00:10:44,815
+Teacher: Using 5, we caught 93 fraudulent transfers,
+and we missed only 11 out of 104.
+
+138
+00:10:44,835 --> 00:10:49,313
+Teacher: And we blocked 179 honest people.
+
+139
+00:10:49,333 --> 00:10:56,128
+Teacher: Again, people who were not
+supposed to be blocked.
+
+140
+00:10:56,318 --> 00:11:01,473
+Teacher: So let's use a threshold of 7 this time.
+
+141
+00:11:01,493 --> 00:11:07,001
+Teacher: Using 7, we caught 80 fraudulent transfers.
+
+142
+00:11:07,021 --> 00:11:14,072
+Teacher: We missed 24, and we blocked
+only 32 honest transfers.
+
+143
+00:11:14,262 --> 00:11:19,780
+Teacher: So let's change the
+threshold again, and use 10.
+
+144
+00:11:19,800 --> 00:11:28,407
+Teacher: Using 10, we caught only 33 fraudulent
+transfers, and 71 thieves walked free.
+
+145
+00:11:28,427 --> 00:11:33,876
+Teacher: And we also blocked just
+one honest transfer.
+
+146
+00:11:34,066 --> 00:11:37,008
+Robot: So there is no perfect line?
+
+147
+00:11:37,198 --> 00:11:41,940
+Teacher: Yep. No perfect line. Every line
+makes two kinds of mistakes.
+
+148
+00:11:41,960 --> 00:11:45,382
+Teacher: Blocking an honest person is a false alarm.
+
+149
+00:11:45,402 --> 00:11:48,416
+Teacher: Letting a thief through is a miss.
+
+150
+00:11:48,606 --> 00:11:52,863
+Teacher: And the bank has to choose
+which mistake hurts more.
+
+151
+00:11:52,883 --> 00:11:58,536
+Teacher: A miss loses real money. A false
+alarm loses a customer's patience.
+
+152
+00:11:58,726 --> 00:12:02,196
+Robot: If I was the bank, I would hate both.
+
+153
+00:12:02,386 --> 00:12:06,036
+Teacher: Well, every bank does hate this situation.
+
+154
+00:12:06,056 --> 00:12:09,866
+Teacher: So they pick a line somewhere in the middle.
+
+155
+00:12:09,886 --> 00:12:13,297
+Teacher: Now you know why your rent got blocked.
+
+156
+00:12:13,317 --> 00:12:16,499
+Teacher: You were just a false alarm case.
+
+157
+00:12:17,289 --> 00:12:19,916
+Teacher: One more thing for later.
+
+158
+00:12:19,936 --> 00:12:27,126
+Teacher: In machine learning books, the share
+of thieves you catch is called recall,
+
+159
+00:12:27,146 --> 00:12:34,609
+Teacher: and the share of blocked transfers that
+really were fraud is called precision.
+
+160
+00:12:34,629 --> 00:12:38,808
+Teacher: Same two ideas: catches, and false alarms.
+
+161
+00:12:38,828 --> 00:12:44,716
+Teacher: These are just the machine
+learning names for these ideas.
+
+162
+00:12:47,106 --> 00:12:52,138
+Teacher: See now, one problem. We made
+up those points ourselves.
+
+163
+00:12:52,158 --> 00:12:58,787
+Teacher: 3 for a new phone, 4 for a big amount.
+Real banks don't guess, actually.
+
+164
+00:12:58,977 --> 00:13:01,799
+Robot: Then who chooses the points?
+
+165
+00:13:01,989 --> 00:13:07,214
+Teacher: The computer does. You show it
+thousands of past transfers,
+
+166
+00:13:07,234 --> 00:13:11,959
+Teacher: with the right answers for
+each one: honest or fraud.
+
+167
+00:13:11,979 --> 00:13:17,703
+Teacher: It tries some points, checks how
+many it gets wrong, and adjusts.
+
+168
+00:13:17,723 --> 00:13:19,452
+Teacher: Over and over.
+
+169
+00:13:19,642 --> 00:13:24,600
+Robot: Guess, check, adjust. Like my homework!
+
+170
+00:13:24,790 --> 00:13:29,104
+Teacher: The model that does this is
+called logistic regression.
+
+171
+00:13:29,124 --> 00:13:31,381
+Teacher: Don't worry about the name.
+
+172
+00:13:31,401 --> 00:13:35,054
+Teacher: It learns a point for
+each clue, adds them up,
+
+173
+00:13:35,074 --> 00:13:40,446
+Teacher: and turns the total into a chance
+of fraud, from 0 to 100 percent.
+
+174
+00:13:41,236 --> 00:13:42,987
+Teacher: Here's the code.
+
+175
+00:13:43,007 --> 00:13:49,539
+Teacher: First we load our transfers: five
+clue columns, and one answer column.
+
+176
+00:13:49,559 --> 00:13:52,800
+Teacher: 1 for fraud, and 0 for honest.
+
+177
+00:13:52,990 --> 00:13:57,891
+Teacher: We keep 30 percent aside
+as a test for the model.
+
+178
+00:13:57,911 --> 00:14:05,691
+Teacher: After the model has trained, we use it
+to check if the model is really learning.
+
+179
+00:14:05,711 --> 00:14:11,420
+Teacher: It tests the model on transfers
+it has not seen before.
+
+180
+00:14:11,610 --> 00:14:13,594
+Teacher: Then one line trains it.
+
+181
+00:14:13,784 --> 00:14:15,886
+Robot: Fit!
+
+182
+00:14:16,076 --> 00:14:25,346
+Teacher: So here are the points the model
+learned. A new phone got 2.89 points.
+
+183
+00:14:25,366 --> 00:14:32,752
+Teacher: Late night got 1.84 points.
+Big amount got 3.19 points.
+
+184
+00:14:32,772 --> 00:14:40,534
+Teacher: New recipient got 2.51 points.
+Different state got 1.80.
+
+185
+00:14:40,724 --> 00:14:46,014
+Robot: Big amount is still the scariest!
+And new phone is second.
+
+186
+00:14:46,034 --> 00:14:49,090
+Robot: Almost the same as our guess!
+
+187
+00:14:49,280 --> 00:14:51,148
+Teacher: Yeah. Almost the same.
+
+188
+00:14:51,168 --> 00:14:56,595
+Teacher: But this time the computer found them
+from the data, not from guessing.
+
+189
+00:14:56,615 --> 00:15:02,001
+Teacher: Now, for any transfer, it gives a
+chance of fraud. Amaka's account?
+
+190
+00:15:02,191 --> 00:15:05,565
+Robot: Ninety-three percent chance of fraud.
+
+191
+00:15:05,755 --> 00:15:07,418
+Teacher: And your rent?
+
+192
+00:15:07,608 --> 00:15:12,998
+Robot: About ten percent. Ten
+point five, to be exact.
+
+193
+00:15:13,188 --> 00:15:16,413
+Teacher: Now the threshold comes back.
+
+194
+00:15:16,433 --> 00:15:22,411
+Teacher: By default, Python blocks
+anything at 50 percent or more.
+
+195
+00:15:22,431 --> 00:15:31,116
+Teacher: On our 1,500 test transfers, that caught
+only 15 out of 31 frauds in our test set.
+
+196
+00:15:31,306 --> 00:15:35,424
+Robot: Only fifteen? That's terrible!
+
+197
+00:15:35,614 --> 00:15:38,921
+Teacher: Yeah, half the thieves escaped.
+
+198
+00:15:38,941 --> 00:15:44,910
+Teacher: Because fraud is rare, the
+model is rarely 50 percent sure.
+
+199
+00:15:44,930 --> 00:15:48,142
+Teacher: So we move the dial ourselves.
+
+200
+00:15:48,162 --> 00:15:52,990
+Teacher: One line: block anything
+at 10 percent or more.
+
+201
+00:15:53,010 --> 00:16:00,939
+Teacher: Now we catch 26 out of 31 in our test
+set, and 31 honest people were blocked.
+
+202
+00:16:01,129 --> 00:16:07,201
+Robot: Wait. Your rent was ten point
+five percent. So at ten percent...
+
+203
+00:16:07,221 --> 00:16:09,063
+Robot: blocked again!
+
+204
+00:16:09,253 --> 00:16:14,065
+Teacher: Yeah, blocked again. That's the
+price of catching more thieves.
+
+205
+00:16:16,455 --> 00:16:19,137
+Teacher: So, back to the question from the start.
+
+206
+00:16:19,157 --> 00:16:21,967
+Teacher: Why did your bank block your transfer?
+
+207
+00:16:22,157 --> 00:16:27,571
+Robot: Because it scored above the
+line! Big amount, new person...
+
+208
+00:16:27,761 --> 00:16:33,015
+Teacher: Right. Real banks use hundreds
+of clues, not just five.
+
+209
+00:16:33,035 --> 00:16:39,719
+Teacher: But the idea is the same: clues become
+a score, the score meets a line,
+
+210
+00:16:39,739 --> 00:16:47,120
+Teacher: and the bank chooses that line knowing
+some honest people would get blocked.
+
+211
+00:16:47,310 --> 00:16:50,293
+Teacher: So if it happens to you, don't panic.
+
+212
+00:16:50,313 --> 00:16:54,321
+Teacher: Just confirm from your bank
+app, or call your bank.
+
+213
+00:16:54,341 --> 00:16:58,380
+Teacher: You're just a false alarm.
+You're not a suspect.
+
+214
+00:16:59,170 --> 00:17:02,828
+Teacher: So, a few takeaways from this video.
+
+215
+00:17:02,848 --> 00:17:09,907
+Teacher: One: accuracy lies when the class you
+are trying to predict is very rare.
+
+216
+00:17:09,927 --> 00:17:16,618
+Teacher: Two: a model gives a score, and a
+threshold turns it into a decision.
+
+217
+00:17:16,638 --> 00:17:22,200
+Teacher: Three: every threshold trades
+false alarms for misses.
+
+218
+00:17:22,390 --> 00:17:26,604
+Robot: And four: never trust a
+model that trusts everybody.
+
+219
+00:17:26,794 --> 00:17:28,657
+Teacher: And yes, of course, four.
+
+220
+00:17:28,677 --> 00:17:33,459
+Teacher: Now tell me in the comments: has
+your bank ever blocked your transfer?
+
+221
+00:17:33,479 --> 00:17:36,565
+Teacher: If yes, what were you trying to pay for?
+
+222
+00:17:36,755 --> 00:17:42,014
+Teacher: In my next video, we'll build a
+fraud detector on a real dataset,
+
+223
+00:17:42,034 --> 00:17:46,777
+Teacher: with real fraud, and see if
+we can beat the lazy model.
+
+224
+00:17:46,967 --> 00:17:49,357
+Robot: Am I conscious yet?
+
+225
+00:17:49,547 --> 00:17:53,332
+Teacher: Haha, not yet. See you in the next one. Bye.

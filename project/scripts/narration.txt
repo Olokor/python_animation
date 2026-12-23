@@ -1,0 +1,240 @@
+WHY AI NEEDS GPUs - NARRATION SCRIPT
+Voice: en-US-GuyNeural | Rate: +5% | Volume: +0%
+Total words: 2291 | Total duration: 18:00.00
+
+SCENE 1 - The AI Revolution
+Start 00:00.00 | End 01:15.00 | Duration 75s | Words 155
+------------------------------------------------------------
+[00:01.50] How did a company that became famous for making graphics cards end up powering the artificial intelligence revolution?
+[00:09.24] Think about what AI does for us today.
+[00:13.41] A chatbot writes an answer in seconds.
+[00:17.22] An image generator paints a scene that never existed.
+[00:21.75] A self-driving car reads the road around it, many times every second.
+[00:27.35] A medical system scans an X-ray and highlights something a doctor should check.
+[00:33.31] Behind every one of these moments sits a vast data centre, humming day and night.
+[00:39.98] All of this requires computing power.
+[00:43.43] Modern AI systems perform an enormous number of mathematical operations, billions and even trillions of them, just to produce a single answer.
+[00:52.60] So here is the question that drives this entire video.
+[00:57.49] Why do companies building AI systems need GPUs, instead of relying only on traditional CPUs?
+[01:04.16] To find out, we have to meet both processors, starting with the one inside every computer you have ever used.
+
+SCENE 2 - Understanding the CPU
+Start 01:15.00 | End 03:00.00 | Duration 105s | Words 243
+------------------------------------------------------------
+[01:16.50] Let us begin with the Central Processing Unit, the CPU.
+[01:20.84] The CPU is the general-purpose brain of a computer.
+[01:24.82] It runs your apps and decides what happens next.
+[01:28.80] Inside a CPU core you will find a few key parts.
+[01:33.49] The control unit reads each instruction and directs the work.
+[01:37.83] The Arithmetic Logic Unit, or ALU, does the actual maths and logic.
+[01:42.88] Registers are tiny, extremely fast storage slots that hold the numbers being used right now.
+[01:49.00] And the cache is a small pool of fast memory that keeps frequently used data close, so the core does not waste time waiting.
+[01:58.34] A CPU is like a small team of highly skilled workers.
+[02:03.03] Each worker can handle many different, sophisticated jobs, from filing taxes to fixing a pipe.
+[02:09.16] Give a CPU a chain of tasks, task one, then two, then three, then four, and it works through them quickly and efficiently.
+[02:18.14] Now, a common myth says a CPU can only do one thing at a time.
+[02:24.26] That is not true.
+[02:26.45] Modern CPUs have multiple cores, and each core can work on its own task at the same time.
+[02:33.65] A workload can be divided across them, so four cores can share the load.
+[02:39.41] CPU performance is not simply a matter of clock speed, or of counting cores.
+[02:45.18] Cache size, memory access, and how well the software uses the hardware all matter just as much.
+[02:52.01] But what if the job is not complicated at all, just enormous?
+
+SCENE 3 - Understanding the GPU
+Start 03:00.00 | End 05:00.00 | Duration 120s | Words 268
+------------------------------------------------------------
+[03:01.50] That is where the Graphics Processing Unit, the GPU, comes in.
+[03:06.38] GPUs were originally created to accelerate graphics, the images and animations you see in video games.
+[03:13.05] Think about what it takes to draw one frame of a game.
+[03:18.29] Your screen has millions of pixels, and each pixel needs its colour and brightness calculated.
+[03:24.60] Those calculations are small and very similar to each other, and most of them do not depend on their neighbours.
+[03:32.70] So they can all be done in parallel.
+[03:36.51] Instead of a few powerful cores, a GPU contains thousands of smaller execution units, built to repeat simple operations again and again.
+[03:45.32] If a CPU is a small team of highly skilled workers, a GPU is a huge workforce of workers performing many similar tasks simultaneously.
+[03:54.85] Imagine one hundred small maths tasks.
+[03:57.95] A CPU, with a handful of workers, processes them in batches, a few at a time.
+[04:04.61] A GPU, with a vast number of units, takes on huge batches in one sweep.
+[04:10.93] Watch how quickly the progress bar fills.
+[04:14.38] This idea is called massively parallel computing.
+[04:17.83] But we need to be careful and accurate here.
+[04:22.00] A GPU core is not the same thing as a CPU core.
+[04:27.24] GPU units are simpler, and GPUs have their own architectures and memory systems.
+[04:32.84] Parallelism only helps when a task can be divided up efficiently.
+[04:37.72] A GPU is not automatically faster for every kind of computing task.
+[04:42.96] So the real question is this.
+[04:46.06] Does the maths behind AI split into thousands of small, similar pieces?
+[04:51.30] It does, and the proof is hiding inside a very simple grid of numbers.
+
+SCENE 4 - CPU vs GPU: The Mathematical Proof
+Start 05:00.00 | End 07:15.00 | Duration 135s | Words 316
+------------------------------------------------------------
+[05:01.50] Meet the matrix.
+[05:03.25] A matrix is just a grid of numbers arranged in rows and columns.
+[05:08.57] Here is matrix A, with the numbers one, two, three and four.
+[05:13.53] And here is matrix B, with five, six, seven and eight.
+[05:18.14] Multiplying them gives a new matrix, C.
+[05:21.32] Let us build the top-left number.
+[05:24.14] Take the first row of A and the first column of B.
+[05:29.10] Multiply one by five, multiply two by seven, then add the results.
+[05:34.06] Five plus fourteen gives nineteen.
+[05:36.53] Now look at the other three entries.
+[05:39.71] Each one is its own small calculation, a few multiplications and an addition.
+[05:45.03] And none of them needs to wait for the others.
+[05:49.28] A GPU can hand each of these calculations to a different unit and run them side by side.
+[05:56.38] A CPU can still do this, and do it well, but it has far fewer units to spread the work across.
+[06:04.56] Now scale this up.
+[06:06.67] A neural network does not multiply two tiny grids.
+[06:10.56] It multiplies grids with thousands or millions of entries, over and over, and the same pattern extends to tensors, which are matrices with extra dimensions.
+[06:20.16] That is why matrix multiplication sits at the heart of deep learning.
+[06:25.13] Again, let us stay accurate.
+[06:27.59] We are not saying a whole matrix multiplication happens in one single step.
+[06:32.91] Real performance depends on matrix dimensions, memory bandwidth, numerical precision, hardware architecture, software optimization, and the overhead of moving data around.
+[06:41.09] Because this maths is so central, NVIDIA added specialized hardware called Tensor Cores.
+[06:46.41] A Tensor Core is built to accelerate small matrix operations used in deep learning, doing a block of multiply-and-add work in a single hardware step.
+[06:56.02] So the match is almost perfect.
+[06:58.84] AI needs huge amounts of matrix maths, and GPUs are built to run huge amounts of similar maths in parallel.
+[07:06.66] Next, let us see exactly where that maths lives inside a neural network.
+
+SCENE 5 - How AI Uses GPUs
+Start 07:15.00 | End 09:15.00 | Duration 120s | Words 275
+------------------------------------------------------------
+[07:16.50] A neural network is a stack of layers.
+[07:20.05] An input layer receives data, such as the pixels of a photo or the words of a sentence.
+[07:27.17] Hidden layers transform that data step by step.
+[07:30.72] And an output layer gives the result, such as a label or the next word.
+[07:36.76] The data itself is stored as tensors, which are simply multidimensional arrays of numbers.
+[07:42.46] As information flows forward through the layers, each layer multiplies its input by a matrix of learned weights.
+[07:49.57] This is called forward propagation, and it is matrix multiplication again and again.
+[07:54.91] But how does a network learn those weights?
+[07:58.46] Through training, which follows a loop.
+[08:01.29] First, the network receives input data.
+[08:04.12] Second, it makes a prediction.
+[08:06.60] Third, the prediction is compared with the correct answer.
+[08:10.51] Fourth, a loss function measures how wrong it was.
+[08:14.41] Fifth, backpropagation works backwards through the network and calculates gradients, which show how each weight should change.
+[08:21.18] Sixth, the model parameters are updated.
+[08:24.01] And seventh, the process repeats, thousands or millions of times.
+[08:28.27] Watch the loss fall as the network improves.
+[08:31.82] Every pass is more matrix maths, which is why training is so demanding.
+[08:37.15] Once training is finished, we use the model, and that is called inference.
+[08:42.49] When a chatbot writes a reply, it is running inference, producing one piece of text after another.
+[08:49.25] GPUs help with both training and inference.
+[08:52.44] One more thing matters a great deal.
+[08:55.63] Large models contain billions of parameters, so memory capacity and memory bandwidth are crucial.
+[09:01.32] The chip must store and move enormous amounts of data, not just calculate.
+[09:06.66] So who built the hardware, and the software, that made all this practical?
+
+SCENE 6 - The NVIDIA Story
+Start 09:15.00 | End 11:00.00 | Duration 105s | Words 214
+------------------------------------------------------------
+[09:16.50] The company is NVIDIA.
+[09:19.30] It was founded in 1993, with a focus on graphics computing.
+[09:24.61] In 1999 it introduced the GeForce 256, which it marketed as the first GPU.
+[09:30.98] Then came a turning point in 2006, when NVIDIA introduced CUDA.
+[09:36.28] CUDA is a software platform for running general-purpose code on NVIDIA GPUs.
+[09:41.95] Before CUDA, using a graphics chip for anything else was awkward.
+[09:47.25] With CUDA, a developer could send a task to thousands of GPU threads.
+[09:53.27] Suddenly the same chip that drew game worlds could also run scientific simulations.
+[09:59.28] Then, in 2012, a neural network called AlexNet won a major image competition, trained on GPUs.
+[10:06.37] It showed the world that GPU-accelerated deep learning really worked.
+[10:11.32] A GPU for graphics, then for science, then for machine learning, and now for generative AI.
+[10:18.41] From 2022 onwards, the rise of generative AI sent demand for computing infrastructure soaring.
+[10:24.78] From 2024, the Blackwell architecture became a major part of NVIDIA's business.
+[10:30.44] And in 2026, the Vera Rubin platform began shipping.
+[10:35.03] But NVIDIA's position is not only about powerful chips.
+[10:39.62] CUDA, developer tools, networking, and memory all play a part.
+[10:44.57] And to be clear, NVIDIA did not invent AI, or the GPU concept.
+[10:50.59] It built a platform at the right moment, and the world built on top of it.
+
+SCENE 7 - NVIDIA's Business Explosion
+Start 11:00.00 | End 13:30.00 | Duration 150s | Words 314
+------------------------------------------------------------
+[11:01.50] Now let us follow the money, and see how all this technology becomes a business.
+[11:08.02] Here is the chain.
+[11:10.62] AI companies need computing capacity to train and run their models.
+[11:15.71] Cloud providers build data centres to supply that capacity.
+[11:20.09] Those data centres purchase GPUs, networking equipment, and other infrastructure.
+[11:24.83] And NVIDIA sells products and complete computing platforms that support this demand.
+[11:30.28] What does that look like in numbers?
+[11:33.95] On November 17, 2026, NVIDIA reported results for the third quarter of its fiscal year 2027.
+[11:40.83] Total revenue for the quarter was 115.8 billion dollars.
+[11:45.21] A year earlier, in the same quarter, it was 57.0 billion dollars.
+[11:50.66] That is growth of 103 percent.
+[11:53.97] Now look at the Data Center segment.
+[11:57.64] Data Center revenue reached 107.6 billion dollars this quarter, compared with 51.2 billion dollars in the same quarter a year before.
+[12:06.31] That is growth of 110 percent.
+[12:09.61] Notice how much of the total comes from Data Center.
+[12:14.35] It is now the main driver of NVIDIA's business.
+[12:18.73] Quick note, so we stay precise.
+[12:22.04] Revenue is the money a company brings in from sales.
+[12:26.78] It is not profit, it is not market value, and it says nothing about stock returns.
+[12:33.66] And nothing in this video is investment advice.
+[12:37.68] So why is demand growing so fast?
+[12:41.35] Large language models and generative AI need huge amounts of compute.
+[12:46.44] AI assistants and agents run constantly, serving millions of people.
+[12:51.18] Cloud computing providers keep expanding, and enterprises are adopting AI in their daily work.
+[12:57.35] Scientists use accelerated computing for research, and robotics and autonomous systems rely on it too.
+[13:03.87] This has given rise to a new idea, the AI factory.
+[13:08.97] An AI factory is a data centre designed to turn energy, computing hardware, and data into AI outputs.
+[13:16.56] In that sense, GPUs are increasingly becoming critical infrastructure.
+[13:20.94] But a single chip is no longer the whole story, as the next generation shows.
+
+SCENE 8 - The Next Generation: Blackwell and Vera Rubin
+Start 13:30.00 | End 15:30.00 | Duration 120s | Words 239
+------------------------------------------------------------
+[13:31.50] Let us look at the platform NVIDIA built for the current era, called Blackwell.
+[13:37.97] Blackwell is not just a faster chip.
+[13:41.94] It combines several ideas that all matter for modern AI.
+[13:46.99] An advanced GPU architecture, packed with Tensor Cores for matrix maths.
+[13:52.39] High-bandwidth memory, to feed those cores with data fast enough.
+[13:57.43] NVLink, a high-speed connection that lets GPUs talk to each other directly.
+[14:03.19] And high-speed networking, so that many machines can act together.
+[14:08.23] Why does this matter?
+[14:11.13] Because the biggest AI models no longer fit on one chip.
+[14:16.53] Their work is split across multiple GPUs, and across whole server racks.
+[14:22.29] The next step is Vera Rubin.
+[14:25.91] On November 17, 2026, NVIDIA reported that Vera Rubin NVL72 systems had begun shipping.
+[14:32.38] It helps to understand that Vera Rubin is a platform, not simply one standalone graphics card.
+[14:39.57] It brings together GPU compute, CPU coordination, memory, networking, power efficiency, and rack-scale architecture.
+[14:46.04] Picture a rack as one giant computer.
+[14:50.01] Dozens of GPUs, paired with CPUs, are wired together so closely that they behave like a single machine.
+[14:57.91] When a very large model needs to answer a question, the work is shared across them, and results flow back together.
+[15:06.88] Of course, not every AI application needs this enormous infrastructure.
+[15:11.93] Many useful models run on a laptop, a phone, or a single GPU.
+[15:18.04] Rack-scale systems are built for the largest training jobs and the busiest services.
+[15:24.16] Bigger machines bring bigger challenges, though.
+
+SCENE 9 - The Challenges and the Future
+Start 15:30.00 | End 17:00.00 | Duration 90s | Words 162
+------------------------------------------------------------
+[15:31.50] It would be easy to make this story sound like a straight line upward.
+[15:37.92] It is not, so let us look at the challenges.
+[15:42.91] First, energy.
+[15:45.04] AI data centres need enormous amounts of electricity.
+[15:49.32] Second, cooling.
+[15:51.45] High-performance processors generate heat, and that heat has to go somewhere.
+[15:56.79] Third, cost.
+[15:58.93] Building AI infrastructure is very expensive.
+[16:02.49] Fourth, competition.
+[16:04.62] AMD, Intel, Google, Amazon, and others are developing their own computing platforms and custom accelerators.
+[16:11.39] Fifth, software.
+[16:13.53] Hardware is only as fast as the software that uses it, so optimization matters a great deal.
+[16:21.02] And sixth, supply chains.
+[16:23.86] Advanced chips depend on complex global networks of manufacturing and materials.
+[16:29.21] And what about the CPU?
+[16:32.41] It is not disappearing.
+[16:35.26] Modern AI infrastructure uses CPUs and GPUs together.
+[16:39.54] CPUs manage general-purpose operations, system tasks, and coordination, while GPUs accelerate the highly parallel maths.
+[16:46.31] In the future, we may also see more specialized AI chips joining the mix.
+[16:52.73] CPUs, GPUs, and accelerators, each doing what it does best.
+
+SCENE 10 - The Big Picture
+Start 17:00.00 | End 18:00.00 | Duration 60s | Words 105
+------------------------------------------------------------
+[17:01.50] Let us return to where we started.
+[17:06.25] Artificial intelligence may look like software, but behind every intelligent model is a massive amount of computation.
+[17:14.57] CPUs remain essential, but GPUs have become incredibly important because they can accelerate the parallel mathematical operations that modern AI depends on.
+[17:24.68] NVIDIA understood this opportunity early, invested in its GPU ecosystem, and helped turn accelerated computing into one of the most important industries of our time.
+[17:35.86] And as AI continues to evolve, the race will not just be about building smarter models.
+[17:43.82] It will also be about building the machines capable of running them.
+[17:50.36] Understand the technology. Understand the future.

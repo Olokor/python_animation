@@ -1,0 +1,1 @@
+It means giving an operator like plus, equals, or less than a new meaning for your own classes. Python lets you. Java mostly does not.

@@ -1,0 +1,1 @@
+There, researchers were trying a strange recipe. Take a huge pile of text. Hide the next word. Ask the machine to guess. Do it billions of times.

@@ -1,0 +1,87 @@
+1
+00:00:00,400 --> 00:00:07,048
+Robot: I scored 100%! Perfect! Zero mistakes!
+
+2
+00:00:07,198 --> 00:00:11,710
+Teacher: 100%. On the practice questions. Sit down.
+
+3
+00:00:11,859 --> 00:00:14,475
+Robot: Why is nobody clapping?
+
+4
+00:00:14,775 --> 00:00:22,984
+Our model finds the closest neighbour and copies its colour. That is k = 1. One neighbour.
+
+5
+00:00:23,183 --> 00:00:28,703
+Teacher: Let's try k = 1, 5 and 15. Guess which one wins on new points.
+
+6
+00:00:28,903 --> 00:00:32,911
+Robot: One! It got 100%!
+
+7
+00:00:33,111 --> 00:00:36,255
+Teacher: Hold on to that guess. We'll check it soon.
+
+8
+00:00:36,455 --> 00:00:41,303
+Robot: Wait. Did I study, or did I just memorise?
+
+9
+00:00:41,603 --> 00:00:47,411
+Teacher: Here's a puzzle. On practice data, k = 1 can never be wrong. Why?
+
+10
+00:00:47,612 --> 00:00:49,916
+Robot: Because I'm a genius?
+
+11
+00:00:50,216 --> 00:00:55,183
+Teacher: Because the nearest neighbour of every practice point is... itself. Distance zero.
+
+12
+00:00:55,384 --> 00:01:01,648
+So 100% on practice proves nothing. It just looked up its own answer.
+
+13
+00:01:01,948 --> 00:01:06,028
+Teacher: Now the real exam. 90 new points it has never seen.
+
+14
+00:01:06,227 --> 00:01:15,083
+k = 1: 79 out of 90. k = 5: 82. k = 15: 80.
+
+15
+00:01:15,283 --> 00:01:18,955
+Robot: My 100% hero... came last?
+
+16
+00:01:19,255 --> 00:01:24,391
+In code: three values of k, each scored on practice and on the exam.
+
+17
+00:01:24,691 --> 00:01:30,115
+Teacher: That's why I wasn't clapping. Perfect on practice usually means it memorised the noise.
+
+18
+00:01:30,315 --> 00:01:33,987
+Robot: So I was the kid who memorised the answer sheet.
+
+19
+00:01:34,287 --> 00:01:38,919
+A good model does a bit worse on practice, and better on the real thing.
+
+20
+00:01:39,219 --> 00:01:45,219
+Teacher: But we cheated too. We used the exam to choose k. There's a way to choose without peeking.
+
+21
+00:01:45,419 --> 00:01:47,291
+Robot: Show me!
+
+22
+00:01:47,491 --> 00:01:52,267
+Teacher: Next short. Follow for more, and watch the full lesson on The Code Artist!

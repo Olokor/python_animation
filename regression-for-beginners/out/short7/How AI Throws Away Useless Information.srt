@@ -1,0 +1,75 @@
+1
+00:00:00,400 --> 00:00:05,104
+Robot: I counted pigeons for three days, and the A I threw them away!
+
+2
+00:00:05,354 --> 00:00:09,458
+Teacher: Good. It just learned what doesn't matter. Here's how.
+
+3
+00:00:09,708 --> 00:00:16,955
+Teacher: We want to guess the rent of a flat. The machine gives every clue a price tag, which says how much that clue changes the rent.
+
+4
+00:00:17,205 --> 00:00:29,805
+Teacher: New problem. Here are ten clues about a flat. Rooms, distance and floor really matter. The other seven are junk. The owner's shoe size. A lucky number. The pigeons on the roof.
+
+5
+00:00:30,085 --> 00:00:39,997
+Teacher: Let's see if the machine can tell. This is plain regression. Every bar is the price tag of one clue. Green clues matter. Red clues are junk.
+
+6
+00:00:40,277 --> 00:00:44,885
+Robot: It gave a price to everything! Even the pigeons!
+
+7
+00:00:45,165 --> 00:00:56,037
+Teacher: We want a model that's brave enough to say, this clue is worth nothing. So we charge a fee for every price tag. There are two ways to do it. They're called Ridge and Lasso.
+
+8
+00:00:56,587 --> 00:01:06,548
+Teacher: Say the shoe size gets a tiny price tag. Zero point one. And say that, by pure luck, it helps a little. It saves us two cents of mistakes.
+
+9
+00:01:06,827 --> 00:01:11,123
+Teacher: Ridge charges the number times itself. So what does it cost?
+
+10
+00:01:11,403 --> 00:01:17,715
+Robot: Zero point one, times zero point one. That's only one cent!
+
+11
+00:01:17,995 --> 00:01:21,931
+Teacher: It saves two cents, and costs one. Do you keep it?
+
+12
+00:01:22,211 --> 00:01:27,155
+Robot: Sure, I make a profit. The shoe size stays.
+
+13
+00:01:27,435 --> 00:01:33,699
+Teacher: Now Lasso. It just charges the number itself. Zero point one costs ten cents.
+
+14
+00:01:33,979 --> 00:01:41,107
+Robot: Save two cents, and pay ten? No way. The shoe size is out!
+
+15
+00:01:41,387 --> 00:01:57,275
+That's the whole difference. For Ridge, a tiny number is almost free, so junk can hide. For Lasso, even a tiny number has to earn its place. If a clue doesn't help enough, its price tag becomes exactly zero.
+
+16
+00:01:57,825 --> 00:02:01,378
+Teacher: So here are our ten clues again, this time with Lasso.
+
+17
+00:02:01,657 --> 00:02:09,769
+Robot: Rooms, distance, floor. And seven zeros! It found the junk by itself!
+
+18
+00:02:10,049 --> 00:02:12,425
+Robot: Goodbye, pigeons.
+
+19
+00:02:12,675 --> 00:02:17,355
+Teacher: For the Python code and the other models, watch the full lesson on The Code Artist!

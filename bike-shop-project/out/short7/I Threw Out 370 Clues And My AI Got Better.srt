@@ -1,0 +1,47 @@
+1
+00:00:00,400 --> 00:00:06,136
+Robot: I'm going on holiday! I packed four hundred and fifty four things!
+
+2
+00:00:06,355 --> 00:00:11,443
+Boss: Everything has to pay, my friend. Even the socks.
+
+3
+00:00:11,663 --> 00:00:20,064
+Teacher: The robot's A I has the same problem. Four hundred and fifty four clues, to guess how many bikes people ride. And most of them are junk.
+
+4
+00:00:20,283 --> 00:00:23,643
+Teacher: Look at this clue. The year, times the wind.
+
+5
+00:00:23,893 --> 00:00:26,221
+Robot: What does that even mean?
+
+6
+00:00:26,471 --> 00:00:36,024
+Teacher: Probably nothing. But by pure luck, it saves two cents. So let's say, every clue has to pay rent. And this one costs ten cents.
+
+7
+00:00:36,274 --> 00:00:40,713
+Robot: Save two, and pay ten? Get out!
+
+8
+00:00:40,963 --> 00:00:47,275
+Teacher: Do that with every clue. Three hundred and seventy are thrown out. Only eighty four stay.
+
+9
+00:00:47,525 --> 00:00:58,181
+And now the A I is better. On new days, it was wrong by seven hundred and eighty rides. Now it's wrong by only four hundred and ninety six.
+
+10
+00:00:58,431 --> 00:01:00,975
+Boss: And what's in the suitcase now?
+
+11
+00:01:01,225 --> 00:01:04,921
+Robot: A toothbrush. And one sock.
+
+12
+00:01:05,171 --> 00:01:12,756
+Teacher: Throwing out useless clues like this is called Lasso. To build this machine with us, watch the full project on The Code Artist!

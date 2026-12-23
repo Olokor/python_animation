@@ -1,0 +1,59 @@
+1
+00:00:00,400 --> 00:00:10,024
+Robot: Boss! My A I guesses how many bike rides we get. And it's never wrong! Not by a single ride!
+
+2
+00:00:10,244 --> 00:00:14,708
+Boss: You're a genius! I'll call the newspapers!
+
+3
+00:00:14,928 --> 00:00:19,847
+Teacher: Put the phone down. Nothing is perfect. Something is wrong here.
+
+4
+00:00:20,068 --> 00:00:27,724
+Teacher: When an A I is perfect, don't celebrate. Robot, it learns from clues about every day. Which clues did you give it?
+
+5
+00:00:27,974 --> 00:00:31,045
+Robot: They're called casual, and registered.
+
+6
+00:00:31,295 --> 00:00:37,176
+Teacher: Casual is the number of rides by visitors. Registered is the number of rides by members.
+
+7
+00:00:37,426 --> 00:00:44,194
+Robot: On the first day, three hundred and thirty one by visitors, and six hundred and fifty four by members.
+
+8
+00:00:44,444 --> 00:00:46,316
+Teacher: Now add them up.
+
+9
+00:00:46,566 --> 00:00:52,686
+Robot: Nine hundred and eighty... five. Oh. That's the answer.
+
+10
+00:00:52,936 --> 00:00:59,752
+Teacher: It's the answer, cut into two pieces. Your model didn't learn anything about bikes. It learned to add.
+
+11
+00:01:00,252 --> 00:01:07,620
+Teacher: And it's six in the morning. The boss wants a number for today. So tell me. How many visitors came today?
+
+12
+00:01:07,870 --> 00:01:11,998
+Robot: I don't know. Today hasn't happened yet!
+
+13
+00:01:12,248 --> 00:01:17,024
+Boss: Hello? Newspaper? Forget it.
+
+14
+00:01:17,274 --> 00:01:23,873
+Robot: So before I use a clue, I ask. Will I know this, when I have to guess?
+
+15
+00:01:24,123 --> 00:01:31,851
+Teacher: When the answer hides in the clues, it's called data leakage. To build this machine with us, watch the full project on The Code Artist!

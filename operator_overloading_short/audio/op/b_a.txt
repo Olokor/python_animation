@@ -1,0 +1,1 @@
+Why can you add two numbers, two strings, even two lists, but not two of your own objects? That is operator overloading.

@@ -1,0 +1,7 @@
+manim>=0.18.1
+manim-voiceover>=0.3.7
+edge-tts>=6.1.9
+mutagen>=1.47
+numpy
+pandas
+scikit-learn

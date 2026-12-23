@@ -1,0 +1,67 @@
+1
+00:00:00,400 --> 00:00:08,391
+Robot: Help! My error went from nine to a hundred and forty seven thousand. In seven steps!
+
+2
+00:00:08,592 --> 00:00:12,864
+Teacher: Your learning rate is too big. Come, let's fix it on the board.
+
+3
+00:00:13,164 --> 00:00:26,724
+Here's a tiny model with one number to learn, called w. Its error is w minus three, squared. The best w is three, where the error is zero. The bottom of this valley.
+
+4
+00:00:26,923 --> 00:00:32,828
+Teacher: To learn, you check the slope, and step downhill. The learning rate decides how big each step is.
+
+5
+00:00:33,027 --> 00:00:36,603
+Teacher: Start at w equals zero. What's the slope?
+
+6
+00:00:36,804 --> 00:00:42,276
+Robot: Two times, zero minus three. Minus six.
+
+7
+00:00:42,475 --> 00:00:49,795
+Teacher: Now a small step. Learning rate zero point one. New w is w, minus learning rate times slope.
+
+8
+00:00:49,996 --> 00:01:01,012
+Robot: Zero, minus zero point one times minus six. Zero point six! And the error drops from nine to five point seven six.
+
+9
+00:01:01,212 --> 00:01:07,475
+Repeat, and w creeps toward three. The error shrinks every single step.
+
+10
+00:01:07,776 --> 00:01:11,040
+Teacher: Now a giant learning rate. One point five.
+
+11
+00:01:11,240 --> 00:01:19,808
+Robot: Zero, minus one point five times minus six. Nine?! I jumped right over the valley!
+
+12
+00:01:20,008 --> 00:01:25,000
+Teacher: And at nine, the slope is twelve. So your next step is eighteen, backwards.
+
+13
+00:01:25,200 --> 00:01:32,736
+Robot: Minus nine. Error one hundred and forty four. I'm bouncing higher and higher!
+
+14
+00:01:33,036 --> 00:01:42,996
+Every jump overshoots further. That's the explosion. In code, it's the same loop. Only the learning rate changes.
+
+15
+00:01:43,296 --> 00:01:57,936
+Too small, and learning crawls. Too big, and it explodes. So try a few values, like zero point one, zero point zero one, and zero point zero zero one. Keep the one where the error falls steadily.
+
+16
+00:01:58,236 --> 00:02:02,964
+Robot: Bigger steps are not always faster. Noted.
+
+17
+00:02:03,164 --> 00:02:06,716
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

@@ -1,0 +1,43 @@
+1
+00:00:00,400 --> 00:00:07,816
+Robot: I'm the best car expert in the world! I visited two hundred cars, and I know every price!
+
+2
+00:00:08,035 --> 00:00:11,995
+Seller: Okay, expert. How much is this one?
+
+3
+00:00:12,215 --> 00:00:20,064
+Robot: Er... eight thousand? No. Fifty thousand? I never saw this one!
+
+4
+00:00:20,283 --> 00:00:22,347
+Teacher: So, what went wrong, robot?
+
+5
+00:00:22,597 --> 00:00:34,021
+Robot: I knew my two hundred cars by heart. On those, I was wrong by only eleven hundred pounds. On new cars, by more than seven thousand!
+
+6
+00:00:34,271 --> 00:00:40,871
+Teacher: Like a student who learns the old exam by heart. Perfect on the old questions, and lost on the new ones.
+
+7
+00:00:41,121 --> 00:00:51,921
+Teacher: And there are two ways to fix it. The first one. Make it expensive to memorise. Every wild number in his rule costs a fee. So he keeps his rule simple.
+
+8
+00:00:52,171 --> 00:00:59,107
+With the fee, he's wrong by only seventeen hundred pounds. On cars that he never saw.
+
+9
+00:00:59,357 --> 00:01:07,926
+Teacher: And the second way is even better. Show him more cars. You can learn two hundred cars by heart. But not fourteen thousand.
+
+10
+00:01:08,176 --> 00:01:13,311
+Robot: So I didn't need a better memory. I needed to understand!
+
+11
+00:01:13,561 --> 00:01:22,129
+Teacher: When a machine memorises, and doesn't learn, it's called overfitting. We build the whole machine, with real data, in the full video on The Code Artist!

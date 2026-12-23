@@ -1,0 +1,1 @@
+One rule to remember. Overloads must differ in their parameters. Changing only the return type is not enough.

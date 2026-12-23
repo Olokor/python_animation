@@ -1,0 +1,1 @@
+The top half builds the network. The bottom half is the loop. Forward pass, loss, blame, and a step downhill. Over and over.

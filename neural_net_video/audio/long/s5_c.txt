@@ -1,0 +1,1 @@
+That slope is called the gradient. We nudge the weight a small step against it, then do it again, and again. Downhill is learning.

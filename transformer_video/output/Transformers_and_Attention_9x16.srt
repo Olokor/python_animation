@@ -1,0 +1,104 @@
+1
+00:00:00,500 --> 00:00:04,348
+How does ChatGPT turn words into mathematics? The secret
+
+2
+00:00:04,448 --> 00:00:08,296
+is a neural network architecture called the Transformer.
+
+3
+00:00:10,800 --> 00:00:13,448
+First, text is split into tokens, small
+
+4
+00:00:13,548 --> 00:00:16,268
+pieces of words, not always whole words.
+
+5
+00:00:16,366 --> 00:00:19,650
+Each token gets an ID, a lookup number.
+
+6
+00:00:19,766 --> 00:00:22,457
+Then every ID becomes an embedding, a vector
+
+7
+00:00:22,557 --> 00:00:24,994
+of numbers the network can compute with.
+
+8
+00:00:28,800 --> 00:00:32,926
+Now the key idea. In this sentence, what does it refer
+
+9
+00:00:33,026 --> 00:00:37,700
+to? Self-attention lets each token look at every other token.
+
+10
+00:00:38,300 --> 00:00:41,841
+Each token makes a query, a key, and a value. The
+
+11
+00:00:41,941 --> 00:00:45,928
+query for it is compared with every key, giving scores.
+
+12
+00:00:46,033 --> 00:00:51,333
+Softmax turns scores into weights. Here, animal matters most.
+
+13
+00:00:51,933 --> 00:00:55,581
+Self-attention calculates how information from different tokens
+
+14
+00:00:55,681 --> 00:00:58,793
+can contribute to each token's updated representation.
+
+15
+00:01:02,800 --> 00:01:05,400
+A Transformer stacks blocks. Each block runs
+
+16
+00:01:05,500 --> 00:01:09,143
+multi-head attention, adds a residual connection, normalizes,
+
+17
+00:01:09,243 --> 00:01:12,396
+and passes everything through a feed-forward network.
+
+18
+00:01:13,033 --> 00:01:16,285
+The same block repeats many times. Block after
+
+19
+00:01:16,385 --> 00:01:20,877
+block, the model repeatedly refines contextual representations.
+
+20
+00:01:26,800 --> 00:01:31,562
+Finally, the model scores every possible next token. After the capital
+
+21
+00:01:31,662 --> 00:01:35,244
+of France is, Paris scores highest, so it comes next.
+
+22
+00:01:38,800 --> 00:01:42,594
+That is the core idea: text becomes tokens, tokens become vectors,
+
+23
+00:01:42,694 --> 00:01:46,548
+attention combines context, and the model predicts what comes next.
+
+24
+00:01:46,633 --> 00:01:50,258
+Want the full eight-minute breakdown, with the formulas and
+
+25
+00:01:50,358 --> 00:01:53,919
+neural network animations? Watch it on YouTube. Search for
+
+26
+00:01:54,019 --> 00:01:58,149
+Transformers and Attention Explained With Animations on my channel.
+

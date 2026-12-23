@@ -1,0 +1,63 @@
+{
+  "scene": "L03Systems",
+  "fps": 30.0,
+  "duration": 89.5333,
+  "beats": [
+    {
+      "id": "d01",
+      "text": "Lesson three. Build systems, not just muscles.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "d02",
+      "text": "Meet Azer. Azer is one of the hardest working people you'll ever see. Wake up. Commute. Work. Get paid. Repeat.",
+      "start": 3.3667,
+      "end": 11.8333,
+      "planned": 8.293
+    },
+    {
+      "id": "d03",
+      "text": "And it works. Honestly, it works. The bills get paid. But only as long as Azer keeps running. The income is attached to Azer's body. Every dollar needs Azer to show up and do the work.",
+      "start": 11.8333,
+      "end": 26.4,
+      "planned": 14.568
+    },
+    {
+      "id": "d04",
+      "text": "Then Azer takes two weeks off. And the money takes two weeks off too.",
+      "start": 26.4,
+      "end": 32.8667,
+      "planned": 6.5
+    },
+    {
+      "id": "d05",
+      "text": "Chuma started the same way. But Chuma spent two hard years building something. A website. A small team. Written processes, so the work didn't depend on one person.",
+      "start": 32.8667,
+      "end": 45.6667,
+      "planned": 11.43
+    },
+    {
+      "id": "d06",
+      "text": "Now orders come in at midnight, get packed in the morning and delivered by afternoon, whether Chuma is in the room or not.",
+      "start": 45.6667,
+      "end": 55.7667,
+      "planned": 9.47
+    },
+    {
+      "id": "d07",
+      "text": "And to be clear, this isn't passive income in the lazy sense. Systems break. Stock runs out. Staff get sick. Chuma still manages, every week.",
+      "start": 55.7667,
+      "end": 66.0,
+      "planned": 10.254
+    },
+    {
+      "id": "d08",
+      "text": "Building it took effort, money and plenty of mistakes. Running it still takes attention. The difference is that Chuma's income doesn't vanish the day Chuma rests. Azer sells time. Chuma owns a system. Both work hard. Only one of them can take a week off and still get paid.",
+      "start": 66.0,
+      "end": 85.6333,
+      "planned": 19.666
+    }
+  ]
+}

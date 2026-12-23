@@ -1,0 +1,1 @@
+You have used this already. System dot out dot println is overloaded. It accepts an int, a string, a boolean, and many more types.

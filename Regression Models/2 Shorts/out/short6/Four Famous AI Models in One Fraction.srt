@@ -1,0 +1,67 @@
+1
+00:00:00,400 --> 00:00:07,000
+Robot: Four famous models. Four scary names. One tiny fraction!
+
+2
+00:00:07,200 --> 00:00:11,519
+Teacher: Three over two. Change it in one place, and you get a different model. Watch.
+
+3
+00:00:11,720 --> 00:00:19,544
+Three over two is normal regression. It's the best weight for our three flats. One point five.
+
+4
+00:00:19,743 --> 00:00:23,655
+Teacher: Add one to the bottom, and that's Ridge. It shrinks the weight.
+
+5
+00:00:23,856 --> 00:00:27,216
+Robot: Three over three. One.
+
+6
+00:00:27,416 --> 00:00:32,600
+Teacher: Take one off the top instead, and that's Lasso. It can push a weight all the way to zero.
+
+7
+00:00:32,799 --> 00:00:36,375
+Robot: Two over two. One again!
+
+8
+00:00:36,576 --> 00:00:39,167
+Teacher: Do both, and you get the Elastic Net.
+
+9
+00:00:39,368 --> 00:00:43,832
+Robot: Two over three. Zero point six seven!
+
+10
+00:00:44,032 --> 00:00:53,056
+Why would you want both? Because of twins. Two clues that say nearly the same thing, like size in metres, and size in feet.
+
+11
+00:00:53,256 --> 00:00:56,136
+Teacher: Lasso keeps one twin, and drops the other.
+
+12
+00:00:56,335 --> 00:00:58,207
+Robot: That's cold.
+
+13
+00:00:58,408 --> 00:01:03,376
+Teacher: Elastic Net keeps both, and shares the work. Zero point eight six each.
+
+14
+00:01:03,576 --> 00:01:13,992
+So remember it like this. Overlapping clues: Ridge. Mostly junk: Lasso. Junk and twins: Elastic Net.
+
+15
+00:01:14,192 --> 00:01:17,600
+Teacher: And if you can remember three over two, you can remember all four.
+
+16
+00:01:17,800 --> 00:01:20,848
+Robot: It was one model, wearing hats.
+
+17
+00:01:21,048 --> 00:01:24,528
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

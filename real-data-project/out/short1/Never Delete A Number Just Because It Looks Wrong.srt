@@ -1,0 +1,75 @@
+1
+00:00:00,400 --> 00:00:07,096
+Robot: Twenty two bike rides! In a city that makes four thousand five hundred a day!
+
+2
+00:00:07,346 --> 00:00:12,338
+Teacher: Is that number broken, or is it true? Choose wrong, and your A I learns a lie.
+
+3
+00:00:12,588 --> 00:00:21,276
+Teacher: These are real days of a city bike system. For every day, we know the weather, and the number of rides. And two numbers look very strange.
+
+4
+00:00:21,526 --> 00:00:29,038
+Teacher: First, the humidity. That's how much water is in the air. One day says zero percent. What would that mean?
+
+5
+00:00:29,318 --> 00:00:33,230
+Robot: No water in the air. None at all.
+
+6
+00:00:33,830 --> 00:00:37,910
+But the same row in the file also says that it was raining.
+
+7
+00:00:38,190 --> 00:00:42,510
+Robot: So the air was completely dry, while it rained on my head?
+
+8
+00:00:42,790 --> 00:00:46,150
+Teacher: That can't be true. The sensor was broken.
+
+9
+00:00:46,750 --> 00:00:55,366
+Teacher: So let's repair it. Look at the neighbours. The day before, the humidity was seventy eight. The day after, it was sixty five.
+
+10
+00:00:55,646 --> 00:01:00,614
+Robot: So I go halfway between them. About seventy one!
+
+11
+00:01:00,894 --> 00:01:07,278
+Teacher: Now the other one. Twenty two rides. A normal day has about four thousand five hundred.
+
+12
+00:01:07,558 --> 00:01:10,846
+Robot: Broken! Delete it!
+
+13
+00:01:11,126 --> 00:01:19,118
+Teacher: Careful. First, look at the date. Twenty ninth of October, twenty twelve. On that day, a hurricane hit the city.
+
+14
+00:01:19,398 --> 00:01:22,230
+Robot: So twenty two is... true?
+
+15
+00:01:22,510 --> 00:01:29,974
+It's true. The file even says who rode. Twenty members, and two visitors.
+
+16
+00:01:30,254 --> 00:01:35,654
+Robot: Two people visited the city, saw a hurricane, and said, let's rent a bike!
+
+17
+00:01:35,934 --> 00:01:47,070
+Teacher: That's the difference. A broken number is a mistake, so you repair it. A strange number can be the truth, so you keep it. Never delete a number only because you don't like it.
+
+18
+00:01:47,670 --> 00:01:54,438
+Robot: Broken? Repair it. Strange but true? Keep it!
+
+19
+00:01:54,688 --> 00:02:00,568
+Teacher: Exactly. To build the whole project with us, watch the full video on The Code Artist!

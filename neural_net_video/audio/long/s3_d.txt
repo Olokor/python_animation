@@ -1,0 +1,1 @@
+Right now the weights are random, so this neuron is basically guessing. Look at its answers. Nowhere near the truth.

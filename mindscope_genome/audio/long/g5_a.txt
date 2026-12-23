@@ -1,0 +1,1 @@
+Last year, DeepMind released AlphaGenome, a model that predicts what DNA does in fixed tissues and cell lines.

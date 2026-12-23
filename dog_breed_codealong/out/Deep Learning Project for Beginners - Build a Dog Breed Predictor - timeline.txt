@@ -1,0 +1,23 @@
+0:00 Intro
+1:00 What Is Deep Learning?
+4:24 How a Network Learns
+6:03 The Project: Name That Breed
+8:14 Pause: Why Deep Learning?
+11:29 Open Your Notebook
+13:00 Class, Object, Method, Parameter
+14:39 The Circle Experiment
+20:47 How a Layer Bends Space
+23:54 Build It: Circles in the Notebook
+26:38 Eyes Made of Numbers
+29:39 Step 1: Get the Photos
+32:53 Step 2: Three Piles
+35:44 Loading Photos With Keras
+38:06 Step 3: Our First Network
+42:01 Training Day
+45:22 Step 4: Borrowed Eyes
+50:32 Step 5: The Husky Problem
+55:00 Step 6: The Real World
+58:19 When Your Code Fights Back
+1:00:26 Step 7: Make It an App
+1:02:03 All 120 Breeds
+1:02:52 The Whole Story

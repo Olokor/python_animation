@@ -1,0 +1,4 @@
+edge-tts>=6.1
+numpy>=1.24
+# only needed to re-render scenes:
+# manim==0.22.0

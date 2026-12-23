@@ -1,0 +1,1 @@
+Time to press run. Same four points. Same learning rate. Watch the loss.

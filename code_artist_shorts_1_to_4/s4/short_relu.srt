@@ -1,0 +1,75 @@
+1
+00:00:00,400 --> 00:00:05,800
+Robot: I have two layers and sixteen neurons... and I'm worse than a coin flip!
+
+2
+00:00:05,950 --> 00:00:11,086
+Teacher: Because you're missing one tiny function. Add it, and you'll hit ninety nine percent.
+
+3
+00:00:11,386 --> 00:00:20,626
+Here's the puzzle. Blue dots in the middle. Orange dots in a ring around them. Can a straight line split them?
+
+4
+00:00:20,826 --> 00:00:24,018
+Robot: No matter how I turn it... nope.
+
+5
+00:00:24,217 --> 00:00:32,497
+A straight line gets thirty eight percent. And stacking more layers doesn't help. Here's why, by hand.
+
+6
+00:00:32,698 --> 00:00:40,450
+Teacher: Layer one multiplies by two. Layer two multiplies by three. Put in x equals one. What comes out?
+
+7
+00:00:40,649 --> 00:00:45,929
+Robot: One times two is two. Two times three is six.
+
+8
+00:00:46,129 --> 00:00:48,001
+Teacher: And x equals two?
+
+9
+00:00:48,201 --> 00:00:58,161
+Robot: Four, then twelve. Wait. It's just six times x. Two layers became one straight line!
+
+10
+00:00:58,462 --> 00:01:07,126
+Multiply, then multiply again, and you only ever get a straight line. That's why sixteen neurons scored thirty three percent.
+
+11
+00:01:07,426 --> 00:01:13,426
+Teacher: The fix is called ReLU. If a number is negative, make it zero. Otherwise, keep it.
+
+12
+00:01:13,626 --> 00:01:21,066
+Robot: ReLU of minus two... zero. ReLU of three... three. That's it?!
+
+13
+00:01:21,266 --> 00:01:24,097
+Robot: So the bend goes after every layer?
+
+14
+00:01:24,298 --> 00:01:29,578
+Teacher: Yes. Multiply, add, then bend. Every layer, every neuron.
+
+15
+00:01:29,878 --> 00:01:38,301
+That's it. That one bend lets each neuron fold the space. Many folds together can wrap around the ring.
+
+16
+00:01:38,501 --> 00:01:48,221
+In code, it's one word. Activation equals relu. Same network, same data. Ninety nine percent.
+
+17
+00:01:48,521 --> 00:01:54,737
+Teacher: Without a bend, any deep network is just one straight line. The bend is what makes deep learning deep.
+
+18
+00:01:54,937 --> 00:02:02,425
+Robot: One tiny bend. Ninety nine percent. I'm bending everything from now on.
+
+19
+00:02:02,625 --> 00:02:06,177
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

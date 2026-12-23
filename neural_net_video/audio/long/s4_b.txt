@@ -1,0 +1,1 @@
+For every point, take the gap between the guess and the truth, and square it. Then average them all. That number is the loss.

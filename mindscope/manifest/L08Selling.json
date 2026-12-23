@@ -1,0 +1,63 @@
+{
+  "scene": "L08Selling",
+  "fps": 30.0,
+  "duration": 85.2333,
+  "beats": [
+    {
+      "id": "i01",
+      "text": "Lesson eight. The power of selling.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "i02",
+      "text": "Here's a great product. A solar lamp. Cheap, bright, lasts for years. It sits on a stage under a spotlight. And people walk right past it.",
+      "start": 3.3667,
+      "end": 14.0,
+      "planned": 10.646
+    },
+    {
+      "id": "i03",
+      "text": "Then someone does something simple. She stops a customer and asks a question first.",
+      "start": 14.0,
+      "end": 19.9333,
+      "planned": 5.94
+    },
+    {
+      "id": "i04",
+      "text": "Turns out his power cuts out every evening and his kids study by candlelight.",
+      "start": 19.9333,
+      "end": 25.8667,
+      "planned": 5.94
+    },
+    {
+      "id": "i05",
+      "text": "So she doesn't list features. She switches the lamp on in a dark room. Sold.",
+      "start": 25.8667,
+      "end": 32.1667,
+      "planned": 6.332
+    },
+    {
+      "id": "i06",
+      "text": "Every business runs through the same funnel. Out of a thousand people who see the lamp, maybe three hundred get interested. Ninety seriously consider it. Twenty seven buy.",
+      "start": 32.1667,
+      "end": 43.8333,
+      "planned": 11.43
+    },
+    {
+      "id": "i07",
+      "text": "Now explain the value better at the top, and watch what happens at the bottom. Same product. Same price. A clearer message, and a third more customers. That's why Kiyosaki says the ability to sell is one of the most valuable skills you can have, whether you run a business, ask for a raise, or pitch an idea.",
+      "start": 43.8333,
+      "end": 67.0,
+      "planned": 23.195
+    },
+    {
+      "id": "i08",
+      "text": "One rule though. Selling is not tricking. Trick someone and you get one sale and a lot of bad reviews. Help someone and you get a customer who comes back and brings friends.",
+      "start": 67.0,
+      "end": 80.3667,
+      "planned": 13.391
+    }
+  ]
+}

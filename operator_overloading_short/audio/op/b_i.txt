@@ -1,0 +1,1 @@
+Java is different. Write a plus b on your own objects, and the compiler refuses. Bad operand types for binary operator plus.

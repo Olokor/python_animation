@@ -1,0 +1,1 @@
+A bigger context window changes the unit of work. Instead of a paragraph, a customer can hand over a whole contract, or a codebase.

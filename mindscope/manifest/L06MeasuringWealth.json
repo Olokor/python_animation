@@ -1,0 +1,70 @@
+{
+  "scene": "L06MeasuringWealth",
+  "fps": 30.0,
+  "duration": 91.3667,
+  "beats": [
+    {
+      "id": "g01",
+      "text": "Lesson six. Measuring wealth.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "g02",
+      "text": "Two people. One earns ten thousand a month. The other earns four. Who's wealthier? Most people answer in about half a second. Hold that thought.",
+      "start": 3.3667,
+      "end": 13.6,
+      "planned": 10.254
+    },
+    {
+      "id": "g03",
+      "text": "Now look at the rest of the dashboard.",
+      "start": 13.6,
+      "end": 20.0667,
+      "planned": 6.5
+    },
+    {
+      "id": "g04",
+      "text": "The first measure is runway. If your income stopped today, how many months could you cover your essentials?",
+      "start": 20.0667,
+      "end": 27.5667,
+      "planned": 7.509
+    },
+    {
+      "id": "g05",
+      "text": "Person A has twelve thousand and needs three thousand a month. Four months. Person B has thirty thousand and needs two. Fifteen months. The bigger salary has the shorter runway.",
+      "start": 27.5667,
+      "end": 40.2667,
+      "planned": 12.215
+    },
+    {
+      "id": "g06",
+      "text": "The second measure is different. How much of your monthly cost do your assets already pay, without you working?",
+      "start": 40.2667,
+      "end": 48.1667,
+      "planned": 7.901
+    },
+    {
+      "id": "g07",
+      "text": "Person A, zero. Person B, fourteen hundred out of two thousand. Seventy percent. Runway tells you how long you'd last. This one tells you how close you are to not needing the paycheck at all.",
+      "start": 48.1667,
+      "end": 62.3333,
+      "planned": 14.175
+    },
+    {
+      "id": "g08",
+      "text": "And both numbers move with two levers. Spend less, and runway stretches. Build income producing assets, and the gauge climbs.",
+      "start": 62.3333,
+      "end": 70.9667,
+      "planned": 8.293
+    },
+    {
+      "id": "g09",
+      "text": "So next time someone tells you how much they earn, remember this. Income is how much flows in. Wealth is how long you can stand still. Salary is one row on the dashboard. It was never the whole dashboard.",
+      "start": 70.9667,
+      "end": 86.7,
+      "planned": 15.744
+    }
+  ]
+}

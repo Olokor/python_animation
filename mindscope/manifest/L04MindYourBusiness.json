@@ -1,0 +1,56 @@
+{
+  "scene": "L04MindYourBusiness",
+  "fps": 30.0,
+  "duration": 88.4,
+  "beats": [
+    {
+      "id": "e01",
+      "text": "Lesson four. Mind your own business.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "e02",
+      "text": "Kiyosaki asks a sharp question. Whose business are you minding? All day, Alex builds his employer's business.",
+      "start": 3.3667,
+      "end": 10.4667,
+      "planned": 7.117
+    },
+    {
+      "id": "e03",
+      "text": "That's not a bad thing. It pays the rent. But at the end of the day, what has Alex built for Alex?",
+      "start": 10.4667,
+      "end": 19.5333,
+      "planned": 9.077
+    },
+    {
+      "id": "e04",
+      "text": "So Alex tries something. Two wallets. The first one is for survival. Rent, food, transport. The second is for freedom.",
+      "start": 19.5333,
+      "end": 27.8,
+      "planned": 8.293
+    },
+    {
+      "id": "e05",
+      "text": "Every payday, before anything else, a slice goes into wallet two. Not what's left over at the end of the month, because there's never anything left over. It comes out first. Emergency savings first, so one bad month doesn't wreck everything. Then investments. Then skills, and maybe a small business. It looks tiny at the start. Two hundred and fifty dollars. But watch it after three years.",
+      "start": 27.8,
+      "end": 58.5,
+      "planned": 26.725
+    },
+    {
+      "id": "e06",
+      "text": "This is how plenty of people actually do it. A nurse who buys shares every month. A teacher with a weekend bakery. An engineer who owns one rental flat. They kept the job. They just built something next to it.",
+      "start": 58.5,
+      "end": 74.6667,
+      "planned": 16.136
+    },
+    {
+      "id": "e07",
+      "text": "Nobody here is telling you to quit tomorrow. Keep the job. Just stop letting it be the only thing you build.",
+      "start": 74.6667,
+      "end": 83.3333,
+      "planned": 8.685
+    }
+  ]
+}

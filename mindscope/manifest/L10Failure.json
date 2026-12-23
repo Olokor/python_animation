@@ -1,0 +1,56 @@
+{
+  "scene": "L10Failure",
+  "fps": 30.0,
+  "duration": 69.4667,
+  "beats": [
+    {
+      "id": "k01",
+      "text": "Lesson ten. Embrace failure.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "k02",
+      "text": "Alex finally tries. A small stall selling phone accessories. He picks a spot, buys stock, opens up. And nobody comes.",
+      "start": 3.3667,
+      "end": 11.6333,
+      "planned": 8.293
+    },
+    {
+      "id": "k03",
+      "text": "Here's how Kiyosaki wants you to see this moment. Not as a dead end. As a GPS that just hit a wrong turn.",
+      "start": 11.6333,
+      "end": 21.5,
+      "planned": 9.47
+    },
+    {
+      "id": "k04",
+      "text": "So he writes down what went wrong. Wrong location. Wrong price. No marketing. That page in the notebook is worth more than the stock he lost.",
+      "start": 21.5,
+      "end": 32.1333,
+      "planned": 10.646
+    },
+    {
+      "id": "k05",
+      "text": "And he tries again. A product nobody wanted. A marketing push that flopped. A pricing mistake that cost him three hundred dollars.",
+      "start": 32.1333,
+      "end": 41.7333,
+      "planned": 9.077
+    },
+    {
+      "id": "k06",
+      "text": "Each one hurt. None of them was big enough to sink him. And each one taught him something. Then an improvement. Then a customer who comes back.",
+      "start": 41.7333,
+      "end": 52.8,
+      "planned": 11.038
+    },
+    {
+      "id": "k07",
+      "text": "Failure is only useful if you study it, and if you survive it. So keep your bets small enough that a mistake teaches you instead of finishing you.",
+      "start": 52.8,
+      "end": 64.2,
+      "planned": 11.43
+    }
+  ]
+}

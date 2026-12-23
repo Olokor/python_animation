@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:07,864
+Robot: Four rooms, eight kilometres out. Seven hundred a month. I never saw the flat!
+
+2
+00:00:08,064 --> 00:00:11,592
+Teacher: And he used two multiplications. Here's the trick.
+
+3
+00:00:11,791 --> 00:00:21,055
+Rent depends on more than rooms. Distance from the centre matters too. So the model takes two clues, and gives each one a weight.
+
+4
+00:00:21,256 --> 00:00:29,439
+Teacher: From four real examples, it learned these. Two for rooms. Minus zero point five for distance. And a starting price of three.
+
+5
+00:00:29,640 --> 00:00:32,304
+Robot: Why is one of them negative?
+
+6
+00:00:32,503 --> 00:00:36,175
+Teacher: You tell me. What happens to rent when you move further out?
+
+7
+00:00:36,375 --> 00:00:41,391
+Robot: It drops! Every extra kilometre takes fifty off.
+
+8
+00:00:41,591 --> 00:00:44,927
+Teacher: Now price it. Four rooms, eight kilometres.
+
+9
+00:00:45,128 --> 00:00:54,631
+Robot: Two times four is eight. Minus zero point five times eight is minus four. Plus three. Seven!
+
+10
+00:00:54,832 --> 00:01:04,960
+Multiply the matching pairs, then add. That's called a dot product. The same move runs inside every chatbot, only with billions of weights.
+
+11
+00:01:05,159 --> 00:01:11,591
+In Python, it's the same model as before. You just give the table one more column.
+
+12
+00:01:11,792 --> 00:01:16,975
+Teacher: One trap. The weight for rooms means one more room, while everything else stays the same.
+
+13
+00:01:17,176 --> 00:01:20,704
+Robot: So I can't swap the city and blame the kitchen.
+
+14
+00:01:20,903 --> 00:01:24,384
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

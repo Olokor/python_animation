@@ -1,0 +1,70 @@
+{
+  "scene": "L07GoWide",
+  "fps": 30.0,
+  "duration": 84.2,
+  "beats": [
+    {
+      "id": "h01",
+      "text": "Lesson seven. Go wide, not just deep.",
+      "start": 0.0,
+      "end": 3.3667,
+      "planned": 3.4
+    },
+    {
+      "id": "h02",
+      "text": "School and work train us to go deep. Get really good at one thing. Alex is great at his job.",
+      "start": 3.3667,
+      "end": 11.6333,
+      "planned": 8.293
+    },
+    {
+      "id": "h03",
+      "text": "But running money, or a business, is a different game. And Alex only knows one piece on the board.",
+      "start": 11.6333,
+      "end": 19.5333,
+      "planned": 7.901
+    },
+    {
+      "id": "h04",
+      "text": "Look at two shops. Tola bakes the best cakes in the city. But nobody knows the shop exists, and the cakes go stale on the shelf.",
+      "start": 19.5333,
+      "end": 30.1667,
+      "planned": 10.646
+    },
+    {
+      "id": "h05",
+      "text": "Next door, Femi is a marketing genius. Queues around the block. But Femi never checked the numbers, and every sale costs more than it earns.",
+      "start": 30.1667,
+      "end": 40.4,
+      "planned": 10.254
+    },
+    {
+      "id": "h06",
+      "text": "Two talented people. Two closed shops.",
+      "start": 40.4,
+      "end": 44.4,
+      "planned": 4.0
+    },
+    {
+      "id": "h07",
+      "text": "You don't need to master all eight. You need to know enough to ask good questions, read the numbers, and hire people who know more than you.",
+      "start": 44.4,
+      "end": 55.5,
+      "planned": 11.038
+    },
+    {
+      "id": "h08",
+      "text": "Each skill feeds the next. Marketing brings customers. Sales converts them. Finance funds growth. Accounting tells you if any of it actually works.",
+      "start": 55.5,
+      "end": 64.9667,
+      "planned": 9.47
+    },
+    {
+      "id": "h09",
+      "text": "Tola didn't need to become a marketer. Femi didn't need to become an accountant. They each needed to know enough to see the gap. That's what a business owner really does. Not every job. Every connection.",
+      "start": 64.9667,
+      "end": 79.5333,
+      "planned": 14.568
+    }
+  ]
+}

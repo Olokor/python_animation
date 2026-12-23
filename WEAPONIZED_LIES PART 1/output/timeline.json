@@ -1,0 +1,1531 @@
+{
+ "episode": "MindScope E01 \u00b7 The Age of Weaponized Lies",
+ "fps": 30,
+ "duration": 757.6333,
+ "voice": {
+  "name": "en-US-GuyNeural",
+  "rate": "+5%",
+  "volume": "+0%"
+ },
+ "scenes": [
+  {
+   "scene": "Scene01_InformationWorld",
+   "offset": 0.0,
+   "duration": 61.2667,
+   "mood": "dark",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:dark",
+     "gain_db": 0
+    },
+    {
+     "t": 1.0,
+     "name": "notify",
+     "gain_db": -6
+    },
+    {
+     "t": 3.0,
+     "name": "buzz",
+     "gain_db": -10
+    },
+    {
+     "t": 3.0,
+     "name": "notify",
+     "gain_db": -12
+    },
+    {
+     "t": 4.4333,
+     "name": "buzz",
+     "gain_db": -10
+    },
+    {
+     "t": 4.4333,
+     "name": "notify",
+     "gain_db": -12
+    },
+    {
+     "t": 5.8667,
+     "name": "buzz",
+     "gain_db": -10
+    },
+    {
+     "t": 5.8667,
+     "name": "notify",
+     "gain_db": -12
+    },
+    {
+     "t": 7.3,
+     "name": "buzz",
+     "gain_db": -10
+    },
+    {
+     "t": 7.3,
+     "name": "notify",
+     "gain_db": -12
+    },
+    {
+     "t": 8.7333,
+     "name": "buzz",
+     "gain_db": -10
+    },
+    {
+     "t": 8.7333,
+     "name": "notify",
+     "gain_db": -12
+    },
+    {
+     "t": 10.9,
+     "name": "stamp",
+     "gain_db": -6
+    },
+    {
+     "t": 13.8667,
+     "name": "stamp",
+     "gain_db": -6
+    },
+    {
+     "t": 16.8333,
+     "name": "stamp",
+     "gain_db": -6
+    },
+    {
+     "t": 26.1667,
+     "name": "whoosh",
+     "gain_db": -10
+    },
+    {
+     "t": 29.7667,
+     "name": "swell",
+     "gain_db": -4
+    },
+    {
+     "t": 39.7667,
+     "name": "pop",
+     "gain_db": -8
+    },
+    {
+     "t": 40.3667,
+     "name": "pop",
+     "gain_db": -8
+    },
+    {
+     "t": 44.1667,
+     "name": "freeze",
+     "gain_db": -4
+    },
+    {
+     "t": 45.7667,
+     "name": "impact",
+     "gain_db": -2
+    },
+    {
+     "t": 53.6667,
+     "name": "impact",
+     "gain_db": 0
+    }
+   ]
+  },
+  {
+   "scene": "Scene02_PostTruth",
+   "offset": 61.2667,
+   "duration": 82.4333,
+   "mood": "dark",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:dark",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 4.2,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 4.9667,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 5.6333,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 6.1667,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 6.6,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 20.8,
+     "name": "pop",
+     "gain_db": -8
+    },
+    {
+     "t": 25.9667,
+     "name": "pop",
+     "gain_db": -8
+    },
+    {
+     "t": 32.9333,
+     "name": "pop",
+     "gain_db": -6
+    },
+    {
+     "t": 40.4,
+     "name": "thud",
+     "gain_db": -8
+    },
+    {
+     "t": 67.2333,
+     "name": "whoosh",
+     "gain_db": -10
+    },
+    {
+     "t": 75.0333,
+     "name": "impact",
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "scene": "Scene03_WeaponizedLies",
+   "offset": 143.7,
+   "duration": 113.6667,
+   "mood": "pulse",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:pulse",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 22.7667,
+     "name": "thud",
+     "gain_db": -6
+    },
+    {
+     "t": 41.5,
+     "name": "stamp",
+     "gain_db": -3
+    },
+    {
+     "t": 45.5333,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 46.1,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 46.6667,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 47.2333,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 50.2,
+     "name": "pulse_hit",
+     "gain_db": -6
+    },
+    {
+     "t": 72.1,
+     "name": "low_hit",
+     "gain_db": -6
+    },
+    {
+     "t": 99.4,
+     "name": "lock",
+     "gain_db": -6
+    },
+    {
+     "t": 106.2667,
+     "name": "impact",
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "scene": "Scene04_InternetCredibility",
+   "offset": 257.3667,
+   "duration": 78.8333,
+   "mood": "dark",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:dark",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 22.4,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 23.6,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 24.8,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 26.0,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 42.5333,
+     "name": "whoosh",
+     "gain_db": -8
+    },
+    {
+     "t": 46.4,
+     "name": "scan",
+     "gain_db": -6
+    },
+    {
+     "t": 52.9667,
+     "name": "swell",
+     "gain_db": -10
+    },
+    {
+     "t": 57.7,
+     "name": "stamp",
+     "gain_db": -6
+    },
+    {
+     "t": 63.4333,
+     "name": "stamp",
+     "gain_db": -4
+    },
+    {
+     "t": 66.1333,
+     "name": "impact",
+     "gain_db": -10
+    },
+    {
+     "t": 68.5,
+     "name": "impact",
+     "gain_db": -10
+    },
+    {
+     "t": 70.8667,
+     "name": "impact",
+     "gain_db": -10
+    }
+   ]
+  },
+  {
+   "scene": "Scene05_MisinformationNetwork",
+   "offset": 336.2,
+   "duration": 81.4667,
+   "mood": "pulse",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:pulse",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 11.9667,
+     "name": "whoosh",
+     "gain_db": -8
+    },
+    {
+     "t": 56.8,
+     "name": "coins",
+     "gain_db": -10
+    },
+    {
+     "t": 64.9333,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 66.6,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 68.2667,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 74.3,
+     "name": "glitch",
+     "gain_db": -4
+    },
+    {
+     "t": 74.7667,
+     "name": "impact",
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "scene": "Scene06_HumanPsychology",
+   "offset": 417.6667,
+   "duration": 91.4,
+   "mood": "soft",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:soft",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 40.5333,
+     "name": "pulse_hit",
+     "gain_db": -8
+    },
+    {
+     "t": 69.9333,
+     "name": "click",
+     "gain_db": -6
+    },
+    {
+     "t": 75.8,
+     "name": "impact",
+     "gain_db": -3
+    },
+    {
+     "t": 85.6,
+     "name": "tick",
+     "gain_db": -10
+    }
+   ]
+  },
+  {
+   "scene": "Scene07_FactsAndOpinions",
+   "offset": 509.0667,
+   "duration": 74.2667,
+   "mood": "soft",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:soft",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 43.0667,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 44.4667,
+     "name": "tick",
+     "gain_db": -10
+    },
+    {
+     "t": 45.8667,
+     "name": "tick",
+     "gain_db": -8
+    },
+    {
+     "t": 47.2667,
+     "name": "tick",
+     "gain_db": -6
+    },
+    {
+     "t": 67.0667,
+     "name": "impact",
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "scene": "Scene08_CriticalThinking",
+   "offset": 583.3333,
+   "duration": 97.8667,
+   "mood": "hopeful",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:hopeful",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "whoosh",
+     "gain_db": -4
+    },
+    {
+     "t": 30.9333,
+     "name": "pop",
+     "gain_db": -8
+    },
+    {
+     "t": 65.9333,
+     "name": "swell",
+     "gain_db": -6
+    },
+    {
+     "t": 83.2667,
+     "name": "shimmer",
+     "gain_db": -6
+    },
+    {
+     "t": 90.4667,
+     "name": "impact",
+     "gain_db": -3
+    }
+   ]
+  },
+  {
+   "scene": "Scene09_Conclusion",
+   "offset": 681.2,
+   "duration": 76.4333,
+   "mood": "resolve",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:resolve",
+     "gain_db": 0
+    },
+    {
+     "t": 27.4,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 30.5,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 33.6,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 36.7,
+     "name": "tick",
+     "gain_db": -12
+    },
+    {
+     "t": 60.4,
+     "name": "impact",
+     "gain_db": -4
+    },
+    {
+     "t": 68.7667,
+     "name": "click",
+     "gain_db": -4
+    },
+    {
+     "t": 70.0333,
+     "name": "notify",
+     "gain_db": -8
+    }
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1_01",
+   "text": "Imagine waking up tomorrow morning and discovering that something you have believed for years was never actually true.",
+   "start": 3.0,
+   "slot": 7.22,
+   "scene": "Scene01_InformationWorld",
+   "window": 7.78
+  },
+  {
+   "id": "s1_02",
+   "text": "The news you trusted was misleading.",
+   "start": 10.9,
+   "slot": 2.64,
+   "scene": "Scene01_InformationWorld",
+   "window": 2.8467
+  },
+  {
+   "id": "s1_03",
+   "text": "The statistics you shared were manipulated.",
+   "start": 13.8667,
+   "slot": 2.64,
+   "scene": "Scene01_InformationWorld",
+   "window": 2.8466
+  },
+  {
+   "id": "s1_04",
+   "text": "The expert you listened to was not really an expert.",
+   "start": 16.8333,
+   "slot": 4.17,
+   "scene": "Scene01_InformationWorld",
+   "window": 4.8467
+  },
+  {
+   "id": "s1_05",
+   "text": "And the most frightening part?",
+   "start": 21.8,
+   "slot": 2.26,
+   "scene": "Scene01_InformationWorld",
+   "window": 3.1467
+  },
+  {
+   "id": "s1_06",
+   "text": "You helped spread the information.",
+   "start": 25.0667,
+   "slot": 2.26,
+   "scene": "Scene01_InformationWorld",
+   "window": 6.78
+  },
+  {
+   "id": "s1_07",
+   "text": "Welcome to a world where information is everywhere, but knowing what is true has become increasingly difficult.",
+   "start": 31.9667,
+   "slot": 6.98,
+   "scene": "Scene01_InformationWorld",
+   "window": 32.58
+  },
+  {
+   "id": "s2_01",
+   "text": "We have more access to information than any generation before us.",
+   "start": 64.6667,
+   "slot": 4.55,
+   "scene": "Scene02_PostTruth",
+   "window": 4.8133
+  },
+  {
+   "id": "s2_02",
+   "text": "A question that once required hours in a library can now be answered in seconds.",
+   "start": 69.6,
+   "slot": 6.08,
+   "scene": "Scene02_PostTruth",
+   "window": 6.6467
+  },
+  {
+   "id": "s2_03",
+   "text": "But something interesting has happened.",
+   "start": 76.3667,
+   "slot": 2.26,
+   "scene": "Scene02_PostTruth",
+   "window": 2.7467
+  },
+  {
+   "id": "s2_04",
+   "text": "Having access to information does not automatically make us informed.",
+   "start": 79.2334,
+   "slot": 4.17,
+   "scene": "Scene02_PostTruth",
+   "window": 4.5466
+  },
+  {
+   "id": "s2_05",
+   "text": "And being informed does not necessarily mean we understand what we are looking at.",
+   "start": 83.9,
+   "slot": 5.69,
+   "scene": "Scene02_PostTruth",
+   "window": 7.1467
+  },
+  {
+   "id": "s2_06",
+   "text": "In 2016, Oxford Dictionaries selected the expression 'post-truth' as its Word of the Year.",
+   "start": 91.1667,
+   "slot": 5.83,
+   "scene": "Scene02_PostTruth",
+   "window": 6.18
+  },
+  {
+   "id": "s2_07",
+   "text": "It describes circumstances in which objective facts become less influential in shaping public opinion than appeals to emotions and personal beliefs.",
+   "start": 97.4667,
+   "slot": 8.37,
+   "scene": "Scene02_PostTruth",
+   "window": 9.0467
+  },
+  {
+   "id": "s2_08",
+   "text": "Think about that for a moment.",
+   "start": 106.6334,
+   "slot": 2.64,
+   "scene": "Scene02_PostTruth",
+   "window": 5.5466
+  },
+  {
+   "id": "s2_09",
+   "text": "What happens when someone believes a claim not because the evidence supports it, but because the claim makes them feel something?",
+   "start": 112.3,
+   "slot": 8.51,
+   "scene": "Scene02_PostTruth",
+   "window": 9.1134
+  },
+  {
+   "id": "s2_10",
+   "text": "What happens when a person's preferred explanation becomes more important than what actually happened?",
+   "start": 121.5334,
+   "slot": 5.69,
+   "scene": "Scene02_PostTruth",
+   "window": 6.8466
+  },
+  {
+   "id": "s2_11",
+   "text": "That is the problem at the heart of the post-truth era.",
+   "start": 128.5,
+   "slot": 4.55,
+   "scene": "Scene02_PostTruth",
+   "window": 18.48
+  },
+  {
+   "id": "s3_01",
+   "text": "Not every false belief is dangerous.",
+   "start": 147.1,
+   "slot": 2.64,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 3.0133
+  },
+  {
+   "id": "s3_02",
+   "text": "A child might believe that a fictional character is real. Someone might believe that a particular lucky shirt helps them win.",
+   "start": 150.2333,
+   "slot": 8.69,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 9.7467
+  },
+  {
+   "id": "s3_03",
+   "text": "But a false belief becomes much more dangerous when it influences real decisions, especially when it is held with unquestioning confidence.",
+   "start": 160.1,
+   "slot": 8.51,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 9.88
+  },
+  {
+   "id": "s3_04",
+   "text": "Daniel Levitin discusses an alarming example in his introduction.",
+   "start": 170.1,
+   "slot": 3.79,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 4.8467
+  },
+  {
+   "id": "s3_05",
+   "text": "In 2016, a false conspiracy story claimed that a Washington, DC, pizzeria was operating a child sex-trafficking operation connected to prominent political figures.",
+   "start": 175.0667,
+   "slot": 9.55,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 10.0133
+  },
+  {
+   "id": "s3_06",
+   "text": "The story was completely unsupported.",
+   "start": 185.2,
+   "slot": 2.26,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 2.7133
+  },
+  {
+   "id": "s3_07",
+   "text": "But it spread online.",
+   "start": 188.0333,
+   "slot": 1.88,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 17.4467
+  },
+  {
+   "id": "s3_08",
+   "text": "A man named Edgar Welch travelled hundreds of miles to investigate the allegation himself.",
+   "start": 205.6,
+   "slot": 5.69,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 6.0467
+  },
+  {
+   "id": "s3_09",
+   "text": "On December 4, 2016, he entered the restaurant and fired a weapon.",
+   "start": 211.7667,
+   "slot": 5.21,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 6.08
+  },
+  {
+   "id": "s3_10",
+   "text": "Fortunately, nobody was injured.",
+   "start": 217.9667,
+   "slot": 2.02,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 3.78
+  },
+  {
+   "id": "s3_11",
+   "text": "Consider what happened.",
+   "start": 221.8667,
+   "slot": 1.5,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 1.98
+  },
+  {
+   "id": "s3_12",
+   "text": "A fabricated story moved from an online claim to a person's belief, and from that belief to a real-world act of violence.",
+   "start": 223.9667,
+   "slot": 8.89,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 9.5466
+  },
+  {
+   "id": "s3_13",
+   "text": "This is what makes weaponized lies so frightening.",
+   "start": 233.6333,
+   "slot": 3.4,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 3.88
+  },
+  {
+   "id": "s3_14",
+   "text": "The danger is not simply that someone reads something false.",
+   "start": 237.6333,
+   "slot": 4.17,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 4.4467
+  },
+  {
+   "id": "s3_15",
+   "text": "The danger is what happens when they become absolutely convinced that it must be true.",
+   "start": 242.2,
+   "slot": 6.08,
+   "scene": "Scene03_WeaponizedLies",
+   "window": 18.4467
+  },
+  {
+   "id": "s4_01",
+   "text": "Imagine seeing two websites.",
+   "start": 260.7667,
+   "slot": 1.88,
+   "scene": "Scene04_InternetCredibility",
+   "window": 2.1467
+  },
+  {
+   "id": "s4_02",
+   "text": "The first belongs to a professional research organization. It has carefully documented sources and a transparent methodology.",
+   "start": 263.0334,
+   "slot": 7.16,
+   "scene": "Scene04_InternetCredibility",
+   "window": 7.4133
+  },
+  {
+   "id": "s4_03",
+   "text": "The second was created by someone who wants you to believe a fabricated story.",
+   "start": 270.5667,
+   "slot": 5.69,
+   "scene": "Scene04_InternetCredibility",
+   "window": 6.0467
+  },
+  {
+   "id": "s4_04",
+   "text": "But both websites look almost identical.",
+   "start": 276.7334,
+   "slot": 2.64,
+   "scene": "Scene04_InternetCredibility",
+   "window": 2.9133
+  },
+  {
+   "id": "s4_05",
+   "text": "They have professional designs, attractive graphics, official-looking logos and convincing headlines.",
+   "start": 279.7667,
+   "slot": 4.83,
+   "scene": "Scene04_InternetCredibility",
+   "window": 5.2133
+  },
+  {
+   "id": "s4_06",
+   "text": "Which one would you trust?",
+   "start": 285.1,
+   "slot": 2.26,
+   "scene": "Scene04_InternetCredibility",
+   "window": 3.5134
+  },
+  {
+   "id": "s4_07",
+   "text": "This is one of the problems Levitin highlights.",
+   "start": 288.7334,
+   "slot": 3.4,
+   "scene": "Scene04_InternetCredibility",
+   "window": 3.68
+  },
+  {
+   "id": "s4_08",
+   "text": "In the past, unreliable information might have looked obviously different from a professionally produced newspaper or book.",
+   "start": 292.5334,
+   "slot": 6.98,
+   "scene": "Scene04_InternetCredibility",
+   "window": 7.2466
+  },
+  {
+   "id": "s4_09",
+   "text": "The Internet changed that.",
+   "start": 299.9,
+   "slot": 1.88,
+   "scene": "Scene04_InternetCredibility",
+   "window": 3.7467
+  },
+  {
+   "id": "s4_10",
+   "text": "A website can look authoritative without being authoritative.",
+   "start": 303.7667,
+   "slot": 3.4,
+   "scene": "Scene04_InternetCredibility",
+   "window": 4.48
+  },
+  {
+   "id": "s4_11",
+   "text": "A beautifully designed chart can contain misleading information.",
+   "start": 308.3667,
+   "slot": 3.4,
+   "scene": "Scene04_InternetCredibility",
+   "window": 4.98
+  },
+  {
+   "id": "s4_12",
+   "text": "A confident speaker can be completely wrong.",
+   "start": 313.4667,
+   "slot": 3.02,
+   "scene": "Scene04_InternetCredibility",
+   "window": 3.98
+  },
+  {
+   "id": "s4_13",
+   "text": "And a post shared thousands of times can still be false.",
+   "start": 317.5667,
+   "slot": 4.55,
+   "scene": "Scene04_InternetCredibility",
+   "window": 5.8133
+  },
+  {
+   "id": "s4_14",
+   "text": "Appearance is not evidence.",
+   "start": 323.5,
+   "slot": 1.88,
+   "scene": "Scene04_InternetCredibility",
+   "window": 2.2467
+  },
+  {
+   "id": "s4_15",
+   "text": "Popularity is not proof.",
+   "start": 325.8667,
+   "slot": 1.88,
+   "scene": "Scene04_InternetCredibility",
+   "window": 2.2467
+  },
+  {
+   "id": "s4_16",
+   "text": "Confidence is not expertise.",
+   "start": 328.2334,
+   "slot": 1.88,
+   "scene": "Scene04_InternetCredibility",
+   "window": 11.2466
+  },
+  {
+   "id": "s5_01",
+   "text": "Why do false stories spread so easily?",
+   "start": 339.6,
+   "slot": 3.02,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 3.48
+  },
+  {
+   "id": "s5_02",
+   "text": "One reason is that information no longer needs to pass through a small number of traditional gatekeepers before reaching millions of people.",
+   "start": 343.2,
+   "slot": 8.75,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 10.0133
+  },
+  {
+   "id": "s5_03",
+   "text": "Anyone can publish.",
+   "start": 353.3333,
+   "slot": 1.5,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 1.58
+  },
+  {
+   "id": "s5_04",
+   "text": "Anyone can share.",
+   "start": 355.0333,
+   "slot": 1.5,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 1.58
+  },
+  {
+   "id": "s5_05",
+   "text": "Anyone can make an ordinary-looking website or video.",
+   "start": 356.7333,
+   "slot": 3.4,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 4.5467
+  },
+  {
+   "id": "s5_06",
+   "text": "Levitin describes how misinformation can become intertwined with genuine information online.",
+   "start": 361.4,
+   "slot": 4.55,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 4.9467
+  },
+  {
+   "id": "s5_07",
+   "text": "It can move from one person to another, across different platforms and communities.",
+   "start": 366.4667,
+   "slot": 5.45,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 5.8466
+  },
+  {
+   "id": "s5_08",
+   "text": "And sometimes, the people spreading it do not even know it is false.",
+   "start": 372.4333,
+   "slot": 5.45,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 6.9467
+  },
+  {
+   "id": "s5_09",
+   "text": "His introduction also discusses the economic incentives behind fabricated online stories.",
+   "start": 379.5,
+   "slot": 4.55,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 4.9133
+  },
+  {
+   "id": "s5_10",
+   "text": "In the example of fake-news websites operating from Veles, Macedonia, publishers could generate advertising revenue from attention and clicks.",
+   "start": 384.5333,
+   "slot": 7.88,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 8.3467
+  },
+  {
+   "id": "s5_11",
+   "text": "In other words, a misleading story could become financially rewarding.",
+   "start": 393.0,
+   "slot": 4.31,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 5.38
+  },
+  {
+   "id": "s5_12",
+   "text": "This creates a troubling incentive.",
+   "start": 398.5,
+   "slot": 2.26,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 2.5133
+  },
+  {
+   "id": "s5_13",
+   "text": "The more attention a story attracts, the more profitable it may become.",
+   "start": 401.1333,
+   "slot": 5.07,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 5.4467
+  },
+  {
+   "id": "s5_14",
+   "text": "And attention does not always reward accuracy.",
+   "start": 406.7,
+   "slot": 3.02,
+   "scene": "Scene05_MisinformationNetwork",
+   "window": 14.2467
+  },
+  {
+   "id": "s6_01",
+   "text": "But why are human beings so vulnerable to misinformation in the first place?",
+   "start": 421.0667,
+   "slot": 5.31,
+   "scene": "Scene06_HumanPsychology",
+   "window": 5.68
+  },
+  {
+   "id": "s6_02",
+   "text": "The answer is partly connected to the way we think.",
+   "start": 426.8667,
+   "slot": 4.17,
+   "scene": "Scene06_HumanPsychology",
+   "window": 4.5467
+  },
+  {
+   "id": "s6_03",
+   "text": "Humans are social creatures.",
+   "start": 431.5334,
+   "slot": 1.88,
+   "scene": "Scene06_HumanPsychology",
+   "window": 2.0466
+  },
+  {
+   "id": "s6_04",
+   "text": "We learn from other people.",
+   "start": 433.7,
+   "slot": 2.26,
+   "scene": "Scene06_HumanPsychology",
+   "window": 2.4134
+  },
+  {
+   "id": "s6_05",
+   "text": "We rely on recommendations, shared experiences, trusted voices and the knowledge of those around us.",
+   "start": 436.2334,
+   "slot": 6.36,
+   "scene": "Scene06_HumanPsychology",
+   "window": 6.7133
+  },
+  {
+   "id": "s6_06",
+   "text": "This is incredibly useful.",
+   "start": 443.0667,
+   "slot": 1.88,
+   "scene": "Scene06_HumanPsychology",
+   "window": 3.0467
+  },
+  {
+   "id": "s6_07",
+   "text": "Imagine having to independently verify every single thing you encounter in life.",
+   "start": 446.2334,
+   "slot": 4.93,
+   "scene": "Scene06_HumanPsychology",
+   "window": 5.18
+  },
+  {
+   "id": "s6_08",
+   "text": "It would be exhausting.",
+   "start": 451.5334,
+   "slot": 1.88,
+   "scene": "Scene06_HumanPsychology",
+   "window": 3.4466
+  },
+  {
+   "id": "s6_09",
+   "text": "But the same tendency that helps us learn from others can also make us vulnerable to false information.",
+   "start": 455.1,
+   "slot": 7.22,
+   "scene": "Scene06_HumanPsychology",
+   "window": 7.78
+  },
+  {
+   "id": "s6_10",
+   "text": "Levitin also points out that our brains are excellent storytelling machines.",
+   "start": 463.0,
+   "slot": 4.55,
+   "scene": "Scene06_HumanPsychology",
+   "window": 4.8134
+  },
+  {
+   "id": "s6_11",
+   "text": "Give someone an unusual claim, and the human mind can begin constructing explanations for how it might be true.",
+   "start": 467.9334,
+   "slot": 7.74,
+   "scene": "Scene06_HumanPsychology",
+   "window": 8.1133
+  },
+  {
+   "id": "s6_12",
+   "text": "But an explanation is not the same thing as evidence.",
+   "start": 476.1667,
+   "slot": 4.17,
+   "scene": "Scene06_HumanPsychology",
+   "window": 5.5467
+  },
+  {
+   "id": "s6_13",
+   "text": "Something can sound convincing without being supported by facts.",
+   "start": 481.8334,
+   "slot": 3.79,
+   "scene": "Scene06_HumanPsychology",
+   "window": 4.1466
+  },
+  {
+   "id": "s6_14",
+   "text": "And something can fit beautifully into our existing beliefs while still being completely wrong.",
+   "start": 486.1,
+   "slot": 5.69,
+   "scene": "Scene06_HumanPsychology",
+   "window": 26.2467
+  },
+  {
+   "id": "s7_01",
+   "text": "Let's consider an important distinction.",
+   "start": 512.4667,
+   "slot": 2.26,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 2.6133
+  },
+  {
+   "id": "s7_02",
+   "text": "Everyone is entitled to an opinion.",
+   "start": 515.2,
+   "slot": 2.64,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 2.9134
+  },
+  {
+   "id": "s7_03",
+   "text": "You can prefer one political candidate over another.",
+   "start": 518.2334,
+   "slot": 3.4,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 3.58
+  },
+  {
+   "id": "s7_04",
+   "text": "You can believe one business strategy is better than another.",
+   "start": 521.9334,
+   "slot": 4.17,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 4.3466
+  },
+  {
+   "id": "s7_05",
+   "text": "You can have your own interpretation of a particular event.",
+   "start": 526.4,
+   "slot": 4.17,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 7.3467
+  },
+  {
+   "id": "s7_06",
+   "text": "But facts are different.",
+   "start": 533.8667,
+   "slot": 1.88,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 2.5467
+  },
+  {
+   "id": "s7_07",
+   "text": "A fact is not made true simply because someone believes it.",
+   "start": 536.5334,
+   "slot": 4.55,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 5.5133
+  },
+  {
+   "id": "s7_08",
+   "text": "Two people can interpret the same evidence differently.",
+   "start": 542.1667,
+   "slot": 3.4,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 3.68
+  },
+  {
+   "id": "s7_09",
+   "text": "Reasonable people can disagree about the meaning of that evidence.",
+   "start": 545.9667,
+   "slot": 4.17,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 5.2467
+  },
+  {
+   "id": "s7_10",
+   "text": "But when a claim has no factual support, repeating it more confidently does not make it true.",
+   "start": 551.3334,
+   "slot": 6.98,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 8.3466
+  },
+  {
+   "id": "s7_11",
+   "text": "This is why critical thinking matters.",
+   "start": 559.8,
+   "slot": 2.64,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 3.0134
+  },
+  {
+   "id": "s7_12",
+   "text": "It teaches us to separate what we know from what we assume.",
+   "start": 562.9334,
+   "slot": 4.93,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 5.78
+  },
+  {
+   "id": "s7_13",
+   "text": "It encourages us to examine the evidence rather than simply accepting the conclusion.",
+   "start": 568.8334,
+   "slot": 5.31,
+   "scene": "Scene07_FactsAndOpinions",
+   "window": 17.7799
+  },
+  {
+   "id": "s8_01",
+   "text": "So, how do we defend ourselves?",
+   "start": 586.7333,
+   "slot": 2.78,
+   "scene": "Scene08_CriticalThinking",
+   "window": 3.8467
+  },
+  {
+   "id": "s8_02",
+   "text": "The first step is not to believe everything.",
+   "start": 590.7,
+   "slot": 3.4,
+   "scene": "Scene08_CriticalThinking",
+   "window": 3.58
+  },
+  {
+   "id": "s8_03",
+   "text": "But it is also not to disbelieve everything.",
+   "start": 594.4,
+   "slot": 3.4,
+   "scene": "Scene08_CriticalThinking",
+   "window": 3.88
+  },
+  {
+   "id": "s8_04",
+   "text": "Critical thinking does not mean becoming suspicious of every statement or rejecting every expert.",
+   "start": 598.4,
+   "slot": 5.69,
+   "scene": "Scene08_CriticalThinking",
+   "window": 6.5466
+  },
+  {
+   "id": "s8_05",
+   "text": "It means learning to distinguish between claims that have evidence and claims that do not.",
+   "start": 605.0666,
+   "slot": 6.08,
+   "scene": "Scene08_CriticalThinking",
+   "window": 7.0467
+  },
+  {
+   "id": "s8_06",
+   "text": "When you encounter an interesting claim, pause.",
+   "start": 612.2333,
+   "slot": 3.16,
+   "scene": "Scene08_CriticalThinking",
+   "window": 3.8133
+  },
+  {
+   "id": "s8_07",
+   "text": "Ask yourself:",
+   "start": 616.1666,
+   "slot": 1.3,
+   "scene": "Scene08_CriticalThinking",
+   "window": 1.78
+  },
+  {
+   "id": "s8_08",
+   "text": "Who is making this claim?",
+   "start": 618.0666,
+   "slot": 2.26,
+   "scene": "Scene08_CriticalThinking",
+   "window": 2.8134
+  },
+  {
+   "id": "s8_09",
+   "text": "What evidence supports it?",
+   "start": 621.0,
+   "slot": 1.88,
+   "scene": "Scene08_CriticalThinking",
+   "window": 3.08
+  },
+  {
+   "id": "s8_10",
+   "text": "Where did the information come from?",
+   "start": 624.2,
+   "slot": 2.64,
+   "scene": "Scene08_CriticalThinking",
+   "window": 3.1133
+  },
+  {
+   "id": "s8_11",
+   "text": "Can I independently verify it?",
+   "start": 627.4333,
+   "slot": 2.26,
+   "scene": "Scene08_CriticalThinking",
+   "window": 2.7133
+  },
+  {
+   "id": "s8_12",
+   "text": "Are there alternative explanations?",
+   "start": 630.2666,
+   "slot": 1.88,
+   "scene": "Scene08_CriticalThinking",
+   "window": 2.78
+  },
+  {
+   "id": "s8_13",
+   "text": "What information might be missing?",
+   "start": 633.1666,
+   "slot": 2.26,
+   "scene": "Scene08_CriticalThinking",
+   "window": 2.7134
+  },
+  {
+   "id": "s8_14",
+   "text": "And perhaps most importantly:",
+   "start": 636.0,
+   "slot": 1.88,
+   "scene": "Scene08_CriticalThinking",
+   "window": 2.2466
+  },
+  {
+   "id": "s8_15",
+   "text": "What if I am wrong?",
+   "start": 638.3666,
+   "slot": 2.26,
+   "scene": "Scene08_CriticalThinking",
+   "window": 7.28
+  },
+  {
+   "id": "s8_16",
+   "text": "That last question introduces one of the most important ideas in Levitin's introduction: intellectual humility.",
+   "start": 645.7666,
+   "slot": 6.4,
+   "scene": "Scene08_CriticalThinking",
+   "window": 6.78
+  },
+  {
+   "id": "s8_17",
+   "text": "The willingness to admit that you do not know everything.",
+   "start": 652.6666,
+   "slot": 4.17,
+   "scene": "Scene08_CriticalThinking",
+   "window": 5.2467
+  },
+  {
+   "id": "s8_18",
+   "text": "Because if you believe you already know everything, there is very little left for you to learn.",
+   "start": 658.0333,
+   "slot": 6.98,
+   "scene": "Scene08_CriticalThinking",
+   "window": 7.3467
+  },
+  {
+   "id": "s8_19",
+   "text": "But when you recognize the limits of your knowledge, you create room for discovery.",
+   "start": 665.5,
+   "slot": 5.83,
+   "scene": "Scene08_CriticalThinking",
+   "window": 15.58
+  },
+  {
+   "id": "s9_01",
+   "text": "We live in an extraordinary age.",
+   "start": 681.2,
+   "slot": 2.64,
+   "scene": "Scene09_Conclusion",
+   "window": 2.9467
+  },
+  {
+   "id": "s9_02",
+   "text": "We can access more knowledge than ever before.",
+   "start": 684.2667,
+   "slot": 3.4,
+   "scene": "Scene09_Conclusion",
+   "window": 3.78
+  },
+  {
+   "id": "s9_03",
+   "text": "But the ability to find information is not the same as the ability to evaluate it.",
+   "start": 688.1667,
+   "slot": 6.46,
+   "scene": "Scene09_Conclusion",
+   "window": 7.0466
+  },
+  {
+   "id": "s9_04",
+   "text": "The future will not simply belong to those who know the most.",
+   "start": 695.3333,
+   "slot": 4.93,
+   "scene": "Scene09_Conclusion",
+   "window": 5.18
+  },
+  {
+   "id": "s9_05",
+   "text": "It will belong to those who know how to question, investigate, evaluate and learn.",
+   "start": 700.6333,
+   "slot": 5.97,
+   "scene": "Scene09_Conclusion",
+   "window": 7.2467
+  },
+  {
+   "id": "s9_06",
+   "text": "Over the coming episodes, we will explore how numbers can mislead us, how arguments can manipulate us, how scientific reasoning helps us understand the world, and how we can become better thinkers.",
+   "start": 708.0,
+   "slot": 13.12,
+   "scene": "Scene09_Conclusion",
+   "window": 14.28
+  },
+  {
+   "id": "s9_07",
+   "text": "Because in a world full of information, the ability to recognize the truth is one of the most valuable skills you can develop.",
+   "start": 722.4,
+   "slot": 9.27,
+   "scene": "Scene09_Conclusion",
+   "window": 10.6467
+  },
+  {
+   "id": "s9_08",
+   "text": "Don't just believe what you see.",
+   "start": 733.1667,
+   "slot": 2.64,
+   "scene": "Scene09_Conclusion",
+   "window": 3.0133
+  },
+  {
+   "id": "s9_09",
+   "text": "Learn how to think about what you see.",
+   "start": 736.3,
+   "slot": 3.4,
+   "scene": "Scene09_Conclusion",
+   "window": 5.18
+  },
+  {
+   "id": "s9_10",
+   "text": "This is MindScope.",
+   "start": 741.6,
+   "slot": 1.5,
+   "scene": "Scene09_Conclusion",
+   "window": 2.28
+  },
+  {
+   "id": "s9_11",
+   "text": "Explore Ideas. Understand the World.",
+   "start": 744.0,
+   "slot": 2.58,
+   "scene": "Scene09_Conclusion",
+   "window": 13.5133
+  }
+ ]
+}

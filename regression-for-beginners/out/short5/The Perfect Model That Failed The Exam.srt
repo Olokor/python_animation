@@ -1,0 +1,75 @@
+1
+00:00:00,400 --> 00:00:05,008
+Robot: Zero mistakes! My model is perfect!
+
+2
+00:00:05,258 --> 00:00:08,257
+Teacher: Then why did it just say minus ten, out of five?
+
+3
+00:00:08,507 --> 00:00:14,987
+Teacher: We want to guess how focused people are, from how many coffees they had. Focus goes from zero to five.
+
+4
+00:00:15,237 --> 00:00:23,373
+Teacher: All right. Here are ten people. They told us how much coffee they had, and how focused they were. And here's your bendy curve.
+
+5
+00:00:23,653 --> 00:00:30,469
+Robot: It touches every single dot! Zero mistakes! I'm a genius!
+
+6
+00:00:30,749 --> 00:00:33,797
+Teacher: And here's the simple curve, with only one bend.
+
+7
+00:00:34,077 --> 00:00:38,877
+Robot: It misses nearly everybody by a little bit. Loser.
+
+8
+00:00:39,427 --> 00:00:45,451
+Teacher: Then let's ask both of them something new. Somebody drinks four cups. How focused are they?
+
+9
+00:00:45,731 --> 00:00:51,467
+Robot: The simple curve says about one. And mine says... minus ten.
+
+10
+00:00:51,747 --> 00:00:54,435
+Teacher: Minus ten. Out of five.
+
+11
+00:00:54,715 --> 00:00:57,811
+Robot: I would like to be retrained, please.
+
+12
+00:00:58,361 --> 00:01:16,937
+What went wrong? Picture two students before an exam. The first one understands the lesson. The second one memorises the answers from last year. On last year's questions, the second student is perfect. But then the questions change.
+
+13
+00:01:17,217 --> 00:01:20,097
+Robot: And the second student cries.
+
+14
+00:01:20,377 --> 00:01:31,489
+Your bendy curve is the second student. It didn't learn how coffee works. It memorised ten people. This is called overfitting.
+
+15
+00:01:32,039 --> 00:01:40,103
+Teacher: So never judge a model on the examples it learned from. Hide some examples, and test it on those. Here are thirty new people.
+
+16
+00:01:40,383 --> 00:01:51,351
+Robot: On average, the simple curve misses by zero point four. The bendy one misses by one point four. That's more than three times worse!
+
+17
+00:01:51,631 --> 00:01:57,223
+Teacher: Perfect on the old questions. Terrible on the new ones. That's how you catch it.
+
+18
+00:01:57,773 --> 00:02:03,485
+Robot: Note to self. Understand. Don't memorise.
+
+19
+00:02:03,735 --> 00:02:08,079
+Teacher: And there's a way to cure it. Watch the full lesson on The Code Artist!

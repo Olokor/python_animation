@@ -1,0 +1,444 @@
+1
+00:00:00,500 --> 00:00:03,736
+The bank was crowded because people needed money.
+
+2
+00:00:03,833 --> 00:00:07,085
+Send this sentence to ChatGPT, and it does not see words
+
+3
+00:00:07,185 --> 00:00:09,958
+the way you do. So how can a computer turn these
+
+4
+00:00:10,058 --> 00:00:14,149
+words into mathematical operations, and still work out what they mean?
+
+5
+00:00:14,733 --> 00:00:18,504
+Is this bank a building full of money, or the side of a river?
+
+6
+00:00:18,604 --> 00:00:22,625
+By the end of this video, you will know how a Transformer decides.
+
+7
+00:00:23,233 --> 00:00:27,453
+Welcome to Transformers and Attention, explained with animations.
+
+8
+00:00:33,800 --> 00:00:36,849
+A language model does not read like a person.
+
+9
+00:00:36,949 --> 00:00:40,348
+It pushes text through a pipeline of computations.
+
+10
+00:00:40,433 --> 00:00:44,800
+Step one is tokenization. A tokenizer cuts the cat sat on the mat
+
+11
+00:00:44,900 --> 00:00:50,230
+into tokens. Real tokenizers depend on their vocabulary, so one word may become
+
+12
+00:00:50,330 --> 00:00:53,941
+several tokens, or a token may be only part of a word.
+
+13
+00:00:54,033 --> 00:00:58,777
+Each token then gets an ID. These example numbers are not real ChatGPT
+
+14
+00:00:58,877 --> 00:01:03,414
+vocabulary IDs. An ID is only a lookup index, not a measurement, so
+
+15
+00:01:03,514 --> 00:01:08,189
+ID two thousand forty three is not more meaningful than ID seventeen.
+
+16
+00:01:13,800 --> 00:01:16,640
+Token IDs are not enough for a neural network, so
+
+17
+00:01:16,740 --> 00:01:19,460
+the model looks up an embedding for each token.
+
+18
+00:01:19,566 --> 00:01:23,667
+An embedding is a vector, a list of numbers. In this simplified
+
+19
+00:01:23,767 --> 00:01:28,202
+example, cat becomes four numbers, and mat becomes a different four.
+
+20
+00:01:28,800 --> 00:01:32,332
+Real models use hundreds or thousands of numbers per token, and
+
+21
+00:01:32,432 --> 00:01:35,906
+no single number has a simple human meaning. The meaning lives
+
+22
+00:01:36,006 --> 00:01:39,308
+in the pattern across all of them, learned during training.
+
+23
+00:01:39,900 --> 00:01:42,419
+Note that the embedding for bank is the same
+
+24
+00:01:42,519 --> 00:01:45,277
+in every sentence. Attention will turn it into a
+
+25
+00:01:45,377 --> 00:01:49,088
+contextual representation that depends on the surrounding words.
+
+26
+00:01:53,800 --> 00:01:57,418
+Order matters. The dog chased the boy, and the boy chased
+
+27
+00:01:57,518 --> 00:02:01,332
+the dog, use the same words, but they mean different things.
+
+28
+00:02:01,433 --> 00:02:03,658
+A Transformer looks at all tokens at
+
+29
+00:02:03,758 --> 00:02:06,565
+once, so it needs position information added.
+
+30
+00:02:07,166 --> 00:02:11,238
+Different Transformers encode position in different ways. Some add
+
+31
+00:02:11,338 --> 00:02:14,904
+position vectors, and some rotate vectors by position. The
+
+32
+00:02:15,004 --> 00:02:17,812
+idea is the same: each token vector receives a
+
+33
+00:02:17,912 --> 00:02:20,530
+signal about where it sits in the sequence.
+
+34
+00:02:25,800 --> 00:02:30,738
+Now the centerpiece: self-attention. In the sentence, the animal did not cross
+
+35
+00:02:30,838 --> 00:02:34,292
+the street because it was tired, what does it refer to?
+
+36
+00:02:34,400 --> 00:02:37,491
+You know it means the animal. A model has no
+
+37
+00:02:37,591 --> 00:02:44,020
+hand-written pronoun rule. Attention computes data-dependent relationships between tokens.
+
+38
+00:02:44,633 --> 00:02:48,730
+Every token produces three vectors. A query: what this
+
+39
+00:02:48,830 --> 00:02:52,073
+token is looking for. A key: what it offers
+
+40
+00:02:52,173 --> 00:02:56,581
+for matching. And a value: the information it contributes.
+
+41
+00:02:57,166 --> 00:03:01,556
+Compare the query for it with every key. Each dot product gives
+
+42
+00:03:01,656 --> 00:03:06,474
+a score. Bigger scores mean stronger matches, shown as thicker lines.
+
+43
+00:03:07,066 --> 00:03:11,166
+Here is the formula: attention of Q, K, V equals softmax
+
+44
+00:03:11,266 --> 00:03:14,166
+of Q K transpose over root d k, times V.
+
+45
+00:03:14,266 --> 00:03:18,116
+Step one, compare queries with keys. Step two, divide by the
+
+46
+00:03:18,216 --> 00:03:22,395
+square root of the key dimension, which keeps scores from growing
+
+47
+00:03:22,495 --> 00:03:26,674
+too large. Step three, softmax turns scores into weights that sum
+
+48
+00:03:26,774 --> 00:03:30,294
+to one. Step four, the weights blend the value vectors.
+
+49
+00:03:31,200 --> 00:03:34,976
+Here, scores of two, one, and point one become weights of about
+
+50
+00:03:35,076 --> 00:03:38,913
+point six six, point two four, and point one. Weight each value,
+
+51
+00:03:39,013 --> 00:03:42,236
+add them up, and you get the new representation of it.
+
+52
+00:03:47,800 --> 00:03:51,082
+Now let's see attention as a heatmap. For the cat chased
+
+53
+00:03:51,182 --> 00:03:54,283
+the ball, each row is a token deciding where to look,
+
+54
+00:03:54,383 --> 00:03:56,820
+and each column is a token it can look at.
+
+55
+00:03:56,933 --> 00:03:59,610
+Brighter cells mean larger attention weights,
+
+56
+00:03:59,710 --> 00:04:01,153
+and each row sums to one.
+
+57
+00:04:01,266 --> 00:04:05,478
+This one is causal, like a decoder-only language model. A token
+
+58
+00:04:05,578 --> 00:04:09,926
+cannot look at future positions, so the upper triangle is masked.
+
+59
+00:04:10,033 --> 00:04:13,584
+Remember, this is one head in one layer, an illustration.
+
+60
+00:04:13,684 --> 00:04:16,146
+It is not a complete map of what a model
+
+61
+00:04:16,246 --> 00:04:20,181
+understands, and real patterns vary by head, layer, and prompt.
+
+62
+00:04:27,800 --> 00:04:29,952
+One head is not enough, so multi-head
+
+63
+00:04:30,052 --> 00:04:33,484
+attention runs several attention computations in parallel.
+
+64
+00:04:33,600 --> 00:04:37,308
+In this illustration, one head favors nearby tokens, one links
+
+65
+00:04:37,408 --> 00:04:41,424
+a repeated word, and one follows a longer-range relationship. These
+
+66
+00:04:41,524 --> 00:04:45,356
+are illustrative behaviors, not guaranteed roles for real heads.
+
+67
+00:04:45,966 --> 00:04:48,031
+The head outputs are concatenated and
+
+68
+00:04:48,131 --> 00:04:50,138
+passed through an output projection.
+
+69
+00:04:50,733 --> 00:04:54,115
+That attention sublayer sits inside a Transformer block. A
+
+70
+00:04:54,215 --> 00:04:57,357
+residual connection adds the input back to the output,
+
+71
+00:04:57,457 --> 00:05:01,200
+and layer normalization steadies the values. Then a feed-forward
+
+72
+00:05:01,300 --> 00:05:05,223
+network transforms each token's representation on its own, followed
+
+73
+00:05:05,323 --> 00:05:08,225
+by a second residual connection and normalization.
+
+74
+00:05:08,833 --> 00:05:13,773
+Real implementations may arrange normalization differently. Stack many blocks,
+
+75
+00:05:13,873 --> 00:05:17,133
+and the representations are refined again and again.
+
+76
+00:05:21,800 --> 00:05:25,062
+Now, how does the model choose the next token?
+
+77
+00:05:25,162 --> 00:05:28,132
+Take the prompt, the capital of France is.
+
+78
+00:05:28,233 --> 00:05:31,505
+The representation at the final position goes through an
+
+79
+00:05:31,605 --> 00:05:34,938
+output projection that produces one score for every token
+
+80
+00:05:35,038 --> 00:05:37,949
+in the vocabulary. These scores are called logits.
+
+81
+00:05:38,533 --> 00:05:43,324
+Here are four illustrative candidates. Paris gets a high score, London and
+
+82
+00:05:43,424 --> 00:05:47,025
+Berlin get lower scores, and banana gets a very low one.
+
+83
+00:05:47,133 --> 00:05:52,075
+Softmax turns logits into probabilities. Generation can add decoding
+
+84
+00:05:52,175 --> 00:05:56,153
+choices, such as temperature, top-k, or top-p sampling.
+
+85
+00:05:56,266 --> 00:05:59,672
+Suppose we pick Paris. It is appended to the prompt,
+
+86
+00:05:59,772 --> 00:06:03,246
+and the longer sequence runs through the model again.
+
+87
+00:06:03,833 --> 00:06:07,501
+Note that a language model predicts tokens. A product
+
+88
+00:06:07,601 --> 00:06:11,341
+like ChatGPT adds more systems around the Transformer.
+
+89
+00:06:16,800 --> 00:06:19,194
+Let's put everything together, following one
+
+90
+00:06:19,294 --> 00:06:21,236
+sentence through the whole pipeline.
+
+91
+00:06:21,333 --> 00:06:25,299
+Text is split into tokens. Tokens become embeddings, with
+
+92
+00:06:25,399 --> 00:06:31,361
+positional information added. Self-attention and multi-head attention mix information
+
+93
+00:06:31,461 --> 00:06:36,568
+between positions. Feed-forward layers refine each position. Finally, the
+
+94
+00:06:36,668 --> 00:06:39,065
+output layer scores the next token.
+
+95
+00:06:39,666 --> 00:06:43,569
+Keep five things apart. Token IDs are lookup indices.
+
+96
+00:06:43,669 --> 00:06:47,950
+Embeddings are vectors. Attention weights say how much one
+
+97
+00:06:48,050 --> 00:06:53,085
+token draws from another. Contextual representations are the refined
+
+98
+00:06:53,185 --> 00:06:58,070
+vectors. Output probabilities are a distribution over next tokens.
+
+99
+00:06:58,666 --> 00:07:01,758
+Tokens give the model pieces to process.
+
+100
+00:07:01,866 --> 00:07:04,934
+Embeddings turn those pieces into vectors.
+
+101
+00:07:05,033 --> 00:07:09,421
+Attention lets each position combine information from other positions.
+
+102
+00:07:09,533 --> 00:07:13,657
+Transformer layers repeatedly refine those representations.
+
+103
+00:07:13,766 --> 00:07:18,010
+And the output layer produces scores used to predict the next token.
+
+104
+00:07:24,800 --> 00:07:26,740
+Back to where we started: the bank
+
+105
+00:07:26,840 --> 00:07:29,140
+was crowded because people needed money.
+
+106
+00:07:29,233 --> 00:07:31,949
+ChatGPT does not read text the way you do. It
+
+107
+00:07:32,049 --> 00:07:36,767
+transforms text into numbers, uses learned neural-network operations to build
+
+108
+00:07:36,867 --> 00:07:41,085
+contextual representations, and predicts what token should come next.
+
+109
+00:07:41,200 --> 00:07:45,300
+Real models are far larger, but the core ideas are the same.
+
+110
+00:07:46,200 --> 00:07:49,940
+Now you know how Transformers process text. Subscribe
+
+111
+00:07:50,040 --> 00:07:53,780
+for more AI, Python, and machine learning animations.
+

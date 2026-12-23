@@ -1,0 +1,1 @@
+Java's own big numbers show it. Big integer uses a dot add b, not plus. And equals compares references, so you override the equals method instead.

@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:05,392
+Seller: Please, take this car. I'll pay you a thousand pounds!
+
+2
+00:00:05,612 --> 00:00:08,971
+Robot: My A I says that's the right price!
+
+3
+00:00:09,192 --> 00:00:13,320
+Teacher: Your A I only knows straight lines. Let's look at what it did.
+
+4
+00:00:13,539 --> 00:00:22,923
+Teacher: Its rule is simple. A new car costs seventeen thousand. And every year takes away fifteen hundred. So, a car that's twelve years old?
+
+5
+00:00:23,173 --> 00:00:32,846
+Robot: Twelve times fifteen hundred is eighteen thousand. Seventeen, minus eighteen. Minus one thousand pounds!
+
+6
+00:00:33,346 --> 00:00:43,066
+Teacher: Our rule takes away the same money, every year. But real cars don't do that. In the first years, they lose a lot. Later, they lose only a little.
+
+7
+00:00:43,316 --> 00:00:50,060
+Robot: Like hot tea! First it cools down fast. And then slowly!
+
+8
+00:00:50,310 --> 00:01:00,701
+Teacher: Exactly! So our line has to bend. We take away money for every year. And then we give a little back. The age, times the age, times one hundred.
+
+9
+00:01:00,951 --> 00:01:09,207
+Teacher: Here's the new rule. Start at eighteen thousand eight hundred. Take away two thousand five hundred a year. Try five years.
+
+10
+00:01:09,457 --> 00:01:21,745
+Robot: Five years, minus twelve thousand five hundred. Five times five is twenty five, so I give back two thousand five hundred. That's eight thousand eight hundred!
+
+11
+00:01:21,995 --> 00:01:28,235
+Teacher: The real average is eight thousand, seven hundred and eighty six. You're wrong by fourteen pounds.
+
+12
+00:01:28,485 --> 00:01:31,341
+Seller: So... you don't want the car?
+
+13
+00:01:31,591 --> 00:01:34,519
+Robot: Not for minus one thousand.
+
+14
+00:01:34,769 --> 00:01:44,609
+Teacher: A clue, times itself, makes a line bend. That's polynomial regression. We build the whole machine, with real data, in the full video on The Code Artist!

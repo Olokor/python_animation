@@ -1,0 +1,7 @@
+# Python 3.10+ (built and rendered with Python 3.13)
+manim==0.22.1
+numpy
+# System packages (not pip): ffmpeg, cairo, pango, pkg-config, and the Inter font family.
+#   Ubuntu:  sudo apt install ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter
+#   Windows: choco install ffmpeg, then install Inter from https://rsms.me/inter/
+# LaTeX is NOT required: the film uses Pango text only.

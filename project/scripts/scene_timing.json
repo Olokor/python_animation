@@ -1,0 +1,1722 @@
+{
+  "title": "Why AI Needs GPUs",
+  "voice": "en-US-GuyNeural",
+  "rate": "+5%",
+  "volume": "+0%",
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "total_duration": 1080,
+  "total_words": 2291,
+  "estimate_words_per_second": 2.8,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "key": "ch01",
+      "class": "Ch01Intro",
+      "file": "scenes/introduction.py",
+      "title": "The AI Revolution",
+      "start": 0,
+      "end": 75,
+      "duration": 75,
+      "word_count": 155,
+      "cues": [
+        {
+          "index": 0,
+          "text": "How did a company that became famous for making graphics cards end up powering the artificial intelligence revolution?",
+          "rel_start": 1.5,
+          "rel_end": 8.13,
+          "start": 1.5,
+          "end": 8.13
+        },
+        {
+          "index": 1,
+          "text": "Think about what AI does for us today.",
+          "rel_start": 9.24,
+          "rel_end": 12.3,
+          "start": 9.24,
+          "end": 12.3
+        },
+        {
+          "index": 2,
+          "text": "A chatbot writes an answer in seconds.",
+          "rel_start": 13.41,
+          "rel_end": 16.11,
+          "start": 13.41,
+          "end": 16.11
+        },
+        {
+          "index": 3,
+          "text": "An image generator paints a scene that never existed.",
+          "rel_start": 17.22,
+          "rel_end": 20.64,
+          "start": 17.22,
+          "end": 20.64
+        },
+        {
+          "index": 4,
+          "text": "A self-driving car reads the road around it, many times every second.",
+          "rel_start": 21.75,
+          "rel_end": 26.24,
+          "start": 21.75,
+          "end": 26.24
+        },
+        {
+          "index": 5,
+          "text": "A medical system scans an X-ray and highlights something a doctor should check.",
+          "rel_start": 27.35,
+          "rel_end": 32.19,
+          "start": 27.35,
+          "end": 32.19
+        },
+        {
+          "index": 6,
+          "text": "Behind every one of these moments sits a vast data centre, humming day and night.",
+          "rel_start": 33.31,
+          "rel_end": 38.86,
+          "start": 33.31,
+          "end": 38.86
+        },
+        {
+          "index": 7,
+          "text": "All of this requires computing power.",
+          "rel_start": 39.98,
+          "rel_end": 42.32,
+          "start": 39.98,
+          "end": 42.32
+        },
+        {
+          "index": 8,
+          "text": "Modern AI systems perform an enormous number of mathematical operations, billions and even trillions of them, just to produce a single answer.",
+          "rel_start": 43.43,
+          "rel_end": 51.49,
+          "start": 43.43,
+          "end": 51.49
+        },
+        {
+          "index": 9,
+          "text": "So here is the question that drives this entire video.",
+          "rel_start": 52.6,
+          "rel_end": 56.37,
+          "start": 52.6,
+          "end": 56.37
+        },
+        {
+          "index": 10,
+          "text": "Why do companies building AI systems need GPUs, instead of relying only on traditional CPUs?",
+          "rel_start": 57.49,
+          "rel_end": 63.04,
+          "start": 57.49,
+          "end": 63.04
+        },
+        {
+          "index": 11,
+          "text": "To find out, we have to meet both processors, starting with the one inside every computer you have ever used.",
+          "rel_start": 64.16,
+          "rel_end": 71.5,
+          "start": 64.16,
+          "end": 71.5
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "key": "ch02",
+      "class": "Ch02CPU",
+      "file": "scenes/cpu_architecture.py",
+      "title": "Understanding the CPU",
+      "start": 75,
+      "end": 180,
+      "duration": 105,
+      "word_count": 243,
+      "cues": [
+        {
+          "index": 0,
+          "text": "Let us begin with the Central Processing Unit, the CPU.",
+          "rel_start": 1.5,
+          "rel_end": 5.27,
+          "start": 76.5,
+          "end": 80.27
+        },
+        {
+          "index": 1,
+          "text": "The CPU is the general-purpose brain of a computer.",
+          "rel_start": 5.84,
+          "rel_end": 9.25,
+          "start": 80.84,
+          "end": 84.25
+        },
+        {
+          "index": 2,
+          "text": "It runs your apps and decides what happens next.",
+          "rel_start": 9.82,
+          "rel_end": 13.23,
+          "start": 84.82,
+          "end": 88.23
+        },
+        {
+          "index": 3,
+          "text": "Inside a CPU core you will find a few key parts.",
+          "rel_start": 13.8,
+          "rel_end": 17.93,
+          "start": 88.8,
+          "end": 92.93
+        },
+        {
+          "index": 4,
+          "text": "The control unit reads each instruction and directs the work.",
+          "rel_start": 18.49,
+          "rel_end": 22.26,
+          "start": 93.49,
+          "end": 97.26
+        },
+        {
+          "index": 5,
+          "text": "The Arithmetic Logic Unit, or ALU, does the actual maths and logic.",
+          "rel_start": 22.83,
+          "rel_end": 27.31,
+          "start": 97.83,
+          "end": 102.31
+        },
+        {
+          "index": 6,
+          "text": "Registers are tiny, extremely fast storage slots that hold the numbers being used right now.",
+          "rel_start": 27.88,
+          "rel_end": 33.44,
+          "start": 102.88,
+          "end": 108.44
+        },
+        {
+          "index": 7,
+          "text": "And the cache is a small pool of fast memory that keeps frequently used data close, so the core does not waste time waiting.",
+          "rel_start": 34.0,
+          "rel_end": 42.77,
+          "start": 109.0,
+          "end": 117.77
+        },
+        {
+          "index": 8,
+          "text": "A CPU is like a small team of highly skilled workers.",
+          "rel_start": 43.34,
+          "rel_end": 47.47,
+          "start": 118.34,
+          "end": 122.47
+        },
+        {
+          "index": 9,
+          "text": "Each worker can handle many different, sophisticated jobs, from filing taxes to fixing a pipe.",
+          "rel_start": 48.03,
+          "rel_end": 53.59,
+          "start": 123.03,
+          "end": 128.59
+        },
+        {
+          "index": 10,
+          "text": "Give a CPU a chain of tasks, task one, then two, then three, then four, and it works through them quickly and efficiently.",
+          "rel_start": 54.16,
+          "rel_end": 62.57,
+          "start": 129.16,
+          "end": 137.57
+        },
+        {
+          "index": 11,
+          "text": "Now, a common myth says a CPU can only do one thing at a time.",
+          "rel_start": 63.14,
+          "rel_end": 68.69,
+          "start": 138.14,
+          "end": 143.69
+        },
+        {
+          "index": 12,
+          "text": "That is not true.",
+          "rel_start": 69.26,
+          "rel_end": 70.89,
+          "start": 144.26,
+          "end": 145.89
+        },
+        {
+          "index": 13,
+          "text": "Modern CPUs have multiple cores, and each core can work on its own task at the same time.",
+          "rel_start": 71.45,
+          "rel_end": 78.08,
+          "start": 146.45,
+          "end": 153.08
+        },
+        {
+          "index": 14,
+          "text": "A workload can be divided across them, so four cores can share the load.",
+          "rel_start": 78.65,
+          "rel_end": 83.85,
+          "start": 153.65,
+          "end": 158.85
+        },
+        {
+          "index": 15,
+          "text": "CPU performance is not simply a matter of clock speed, or of counting cores.",
+          "rel_start": 84.41,
+          "rel_end": 89.61,
+          "start": 159.41,
+          "end": 164.61
+        },
+        {
+          "index": 16,
+          "text": "Cache size, memory access, and how well the software uses the hardware all matter just as much.",
+          "rel_start": 90.18,
+          "rel_end": 96.45,
+          "start": 165.18,
+          "end": 171.45
+        },
+        {
+          "index": 17,
+          "text": "But what if the job is not complicated at all, just enormous?",
+          "rel_start": 97.01,
+          "rel_end": 101.5,
+          "start": 172.01,
+          "end": 176.5
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "key": "ch03",
+      "class": "Ch03GPU",
+      "file": "scenes/gpu_architecture.py",
+      "title": "Understanding the GPU",
+      "start": 180,
+      "end": 300,
+      "duration": 120,
+      "word_count": 268,
+      "cues": [
+        {
+          "index": 0,
+          "text": "That is where the Graphics Processing Unit, the GPU, comes in.",
+          "rel_start": 1.5,
+          "rel_end": 5.63,
+          "start": 181.5,
+          "end": 185.63
+        },
+        {
+          "index": 1,
+          "text": "GPUs were originally created to accelerate graphics, the images and animations you see in video games.",
+          "rel_start": 6.38,
+          "rel_end": 12.3,
+          "start": 186.38,
+          "end": 192.3
+        },
+        {
+          "index": 2,
+          "text": "Think about what it takes to draw one frame of a game.",
+          "rel_start": 13.05,
+          "rel_end": 17.54,
+          "start": 193.05,
+          "end": 197.54
+        },
+        {
+          "index": 3,
+          "text": "Your screen has millions of pixels, and each pixel needs its colour and brightness calculated.",
+          "rel_start": 18.29,
+          "rel_end": 23.85,
+          "start": 198.29,
+          "end": 203.85
+        },
+        {
+          "index": 4,
+          "text": "Those calculations are small and very similar to each other, and most of them do not depend on their neighbours.",
+          "rel_start": 24.6,
+          "rel_end": 31.95,
+          "start": 204.6,
+          "end": 211.95
+        },
+        {
+          "index": 5,
+          "text": "So they can all be done in parallel.",
+          "rel_start": 32.7,
+          "rel_end": 35.76,
+          "start": 212.7,
+          "end": 215.76
+        },
+        {
+          "index": 6,
+          "text": "Instead of a few powerful cores, a GPU contains thousands of smaller execution units, built to repeat simple operations again and again.",
+          "rel_start": 36.51,
+          "rel_end": 44.57,
+          "start": 216.51,
+          "end": 224.57
+        },
+        {
+          "index": 7,
+          "text": "If a CPU is a small team of highly skilled workers, a GPU is a huge workforce of workers performing many similar tasks simultaneously.",
+          "rel_start": 45.32,
+          "rel_end": 54.09,
+          "start": 225.32,
+          "end": 234.09
+        },
+        {
+          "index": 8,
+          "text": "Imagine one hundred small maths tasks.",
+          "rel_start": 54.85,
+          "rel_end": 57.19,
+          "start": 234.85,
+          "end": 237.19
+        },
+        {
+          "index": 9,
+          "text": "A CPU, with a handful of workers, processes them in batches, a few at a time.",
+          "rel_start": 57.95,
+          "rel_end": 63.86,
+          "start": 237.95,
+          "end": 243.86
+        },
+        {
+          "index": 10,
+          "text": "A GPU, with a vast number of units, takes on huge batches in one sweep.",
+          "rel_start": 64.61,
+          "rel_end": 70.17,
+          "start": 244.61,
+          "end": 250.17
+        },
+        {
+          "index": 11,
+          "text": "Watch how quickly the progress bar fills.",
+          "rel_start": 70.93,
+          "rel_end": 73.63,
+          "start": 250.93,
+          "end": 253.63
+        },
+        {
+          "index": 12,
+          "text": "This idea is called massively parallel computing.",
+          "rel_start": 74.38,
+          "rel_end": 77.08,
+          "start": 254.38,
+          "end": 257.08
+        },
+        {
+          "index": 13,
+          "text": "But we need to be careful and accurate here.",
+          "rel_start": 77.83,
+          "rel_end": 81.25,
+          "start": 257.83,
+          "end": 261.25
+        },
+        {
+          "index": 14,
+          "text": "A GPU core is not the same thing as a CPU core.",
+          "rel_start": 82.0,
+          "rel_end": 86.49,
+          "start": 262.0,
+          "end": 266.49
+        },
+        {
+          "index": 15,
+          "text": "GPU units are simpler, and GPUs have their own architectures and memory systems.",
+          "rel_start": 87.24,
+          "rel_end": 92.09,
+          "start": 267.24,
+          "end": 272.09
+        },
+        {
+          "index": 16,
+          "text": "Parallelism only helps when a task can be divided up efficiently.",
+          "rel_start": 92.84,
+          "rel_end": 96.97,
+          "start": 272.84,
+          "end": 276.97
+        },
+        {
+          "index": 17,
+          "text": "A GPU is not automatically faster for every kind of computing task.",
+          "rel_start": 97.72,
+          "rel_end": 102.21,
+          "start": 277.72,
+          "end": 282.21
+        },
+        {
+          "index": 18,
+          "text": "So the real question is this.",
+          "rel_start": 102.96,
+          "rel_end": 105.31,
+          "start": 282.96,
+          "end": 285.31
+        },
+        {
+          "index": 19,
+          "text": "Does the maths behind AI split into thousands of small, similar pieces?",
+          "rel_start": 106.06,
+          "rel_end": 110.55,
+          "start": 286.06,
+          "end": 290.55
+        },
+        {
+          "index": 20,
+          "text": "It does, and the proof is hiding inside a very simple grid of numbers.",
+          "rel_start": 111.3,
+          "rel_end": 116.5,
+          "start": 291.3,
+          "end": 296.5
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "key": "ch04",
+      "class": "Ch04Matrix",
+      "file": "scenes/cpu_vs_gpu.py",
+      "title": "CPU vs GPU: The Mathematical Proof",
+      "start": 300,
+      "end": 435,
+      "duration": 135,
+      "word_count": 316,
+      "cues": [
+        {
+          "index": 0,
+          "text": "Meet the matrix.",
+          "rel_start": 1.5,
+          "rel_end": 2.77,
+          "start": 301.5,
+          "end": 302.77
+        },
+        {
+          "index": 1,
+          "text": "A matrix is just a grid of numbers arranged in rows and columns.",
+          "rel_start": 3.25,
+          "rel_end": 8.09,
+          "start": 303.25,
+          "end": 308.09
+        },
+        {
+          "index": 2,
+          "text": "Here is matrix A, with the numbers one, two, three and four.",
+          "rel_start": 8.57,
+          "rel_end": 13.06,
+          "start": 308.57,
+          "end": 313.06
+        },
+        {
+          "index": 3,
+          "text": "And here is matrix B, with five, six, seven and eight.",
+          "rel_start": 13.53,
+          "rel_end": 17.66,
+          "start": 313.53,
+          "end": 317.66
+        },
+        {
+          "index": 4,
+          "text": "Multiplying them gives a new matrix, C.",
+          "rel_start": 18.14,
+          "rel_end": 20.84,
+          "start": 318.14,
+          "end": 320.84
+        },
+        {
+          "index": 5,
+          "text": "Let us build the top-left number.",
+          "rel_start": 21.32,
+          "rel_end": 23.66,
+          "start": 321.32,
+          "end": 323.66
+        },
+        {
+          "index": 6,
+          "text": "Take the first row of A and the first column of B.",
+          "rel_start": 24.14,
+          "rel_end": 28.62,
+          "start": 324.14,
+          "end": 328.62
+        },
+        {
+          "index": 7,
+          "text": "Multiply one by five, multiply two by seven, then add the results.",
+          "rel_start": 29.1,
+          "rel_end": 33.59,
+          "start": 329.1,
+          "end": 333.59
+        },
+        {
+          "index": 8,
+          "text": "Five plus fourteen gives nineteen.",
+          "rel_start": 34.06,
+          "rel_end": 36.05,
+          "start": 334.06,
+          "end": 336.05
+        },
+        {
+          "index": 9,
+          "text": "Now look at the other three entries.",
+          "rel_start": 36.53,
+          "rel_end": 39.23,
+          "start": 336.53,
+          "end": 339.23
+        },
+        {
+          "index": 10,
+          "text": "Each one is its own small calculation, a few multiplications and an addition.",
+          "rel_start": 39.71,
+          "rel_end": 44.55,
+          "start": 339.71,
+          "end": 344.55
+        },
+        {
+          "index": 11,
+          "text": "And none of them needs to wait for the others.",
+          "rel_start": 45.03,
+          "rel_end": 48.8,
+          "start": 345.03,
+          "end": 348.8
+        },
+        {
+          "index": 12,
+          "text": "A GPU can hand each of these calculations to a different unit and run them side by side.",
+          "rel_start": 49.28,
+          "rel_end": 55.9,
+          "start": 349.28,
+          "end": 355.9
+        },
+        {
+          "index": 13,
+          "text": "A CPU can still do this, and do it well, but it has far fewer units to spread the work across.",
+          "rel_start": 56.38,
+          "rel_end": 64.08,
+          "start": 356.38,
+          "end": 364.08
+        },
+        {
+          "index": 14,
+          "text": "Now scale this up.",
+          "rel_start": 64.56,
+          "rel_end": 66.19,
+          "start": 364.56,
+          "end": 366.19
+        },
+        {
+          "index": 15,
+          "text": "A neural network does not multiply two tiny grids.",
+          "rel_start": 66.67,
+          "rel_end": 70.08,
+          "start": 366.67,
+          "end": 370.08
+        },
+        {
+          "index": 16,
+          "text": "It multiplies grids with thousands or millions of entries, over and over, and the same pattern extends to tensors, which are matrices with extra dimensions.",
+          "rel_start": 70.56,
+          "rel_end": 79.69,
+          "start": 370.56,
+          "end": 379.69
+        },
+        {
+          "index": 17,
+          "text": "That is why matrix multiplication sits at the heart of deep learning.",
+          "rel_start": 80.16,
+          "rel_end": 84.65,
+          "start": 380.16,
+          "end": 384.65
+        },
+        {
+          "index": 18,
+          "text": "Again, let us stay accurate.",
+          "rel_start": 85.13,
+          "rel_end": 87.11,
+          "start": 385.13,
+          "end": 387.11
+        },
+        {
+          "index": 19,
+          "text": "We are not saying a whole matrix multiplication happens in one single step.",
+          "rel_start": 87.59,
+          "rel_end": 92.43,
+          "start": 387.59,
+          "end": 392.43
+        },
+        {
+          "index": 20,
+          "text": "Real performance depends on matrix dimensions, memory bandwidth, numerical precision, hardware architecture, software optimization, and the overhead of moving data around.",
+          "rel_start": 92.91,
+          "rel_end": 100.61,
+          "start": 392.91,
+          "end": 400.61
+        },
+        {
+          "index": 21,
+          "text": "Because this maths is so central, NVIDIA added specialized hardware called Tensor Cores.",
+          "rel_start": 101.09,
+          "rel_end": 105.93,
+          "start": 401.09,
+          "end": 405.93
+        },
+        {
+          "index": 22,
+          "text": "A Tensor Core is built to accelerate small matrix operations used in deep learning, doing a block of multiply-and-add work in a single hardware step.",
+          "rel_start": 106.41,
+          "rel_end": 115.54,
+          "start": 406.41,
+          "end": 415.54
+        },
+        {
+          "index": 23,
+          "text": "So the match is almost perfect.",
+          "rel_start": 116.02,
+          "rel_end": 118.36,
+          "start": 416.02,
+          "end": 418.36
+        },
+        {
+          "index": 24,
+          "text": "AI needs huge amounts of matrix maths, and GPUs are built to run huge amounts of similar maths in parallel.",
+          "rel_start": 118.84,
+          "rel_end": 126.18,
+          "start": 418.84,
+          "end": 426.18
+        },
+        {
+          "index": 25,
+          "text": "Next, let us see exactly where that maths lives inside a neural network.",
+          "rel_start": 126.66,
+          "rel_end": 131.5,
+          "start": 426.66,
+          "end": 431.5
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "key": "ch05",
+      "class": "Ch05AI",
+      "file": "scenes/neural_networks.py",
+      "title": "How AI Uses GPUs",
+      "start": 435,
+      "end": 555,
+      "duration": 120,
+      "word_count": 275,
+      "cues": [
+        {
+          "index": 0,
+          "text": "A neural network is a stack of layers.",
+          "rel_start": 1.5,
+          "rel_end": 4.56,
+          "start": 436.5,
+          "end": 439.56
+        },
+        {
+          "index": 1,
+          "text": "An input layer receives data, such as the pixels of a photo or the words of a sentence.",
+          "rel_start": 5.05,
+          "rel_end": 11.68,
+          "start": 440.05,
+          "end": 446.68
+        },
+        {
+          "index": 2,
+          "text": "Hidden layers transform that data step by step.",
+          "rel_start": 12.17,
+          "rel_end": 15.22,
+          "start": 447.17,
+          "end": 450.23
+        },
+        {
+          "index": 3,
+          "text": "And an output layer gives the result, such as a label or the next word.",
+          "rel_start": 15.72,
+          "rel_end": 21.27,
+          "start": 450.72,
+          "end": 456.27
+        },
+        {
+          "index": 4,
+          "text": "The data itself is stored as tensors, which are simply multidimensional arrays of numbers.",
+          "rel_start": 21.76,
+          "rel_end": 26.96,
+          "start": 456.76,
+          "end": 461.96
+        },
+        {
+          "index": 5,
+          "text": "As information flows forward through the layers, each layer multiplies its input by a matrix of learned weights.",
+          "rel_start": 27.46,
+          "rel_end": 34.08,
+          "start": 462.46,
+          "end": 469.08
+        },
+        {
+          "index": 6,
+          "text": "This is called forward propagation, and it is matrix multiplication again and again.",
+          "rel_start": 34.57,
+          "rel_end": 39.42,
+          "start": 469.57,
+          "end": 474.42
+        },
+        {
+          "index": 7,
+          "text": "But how does a network learn those weights?",
+          "rel_start": 39.91,
+          "rel_end": 42.97,
+          "start": 474.91,
+          "end": 477.97
+        },
+        {
+          "index": 8,
+          "text": "Through training, which follows a loop.",
+          "rel_start": 43.46,
+          "rel_end": 45.8,
+          "start": 478.46,
+          "end": 480.8
+        },
+        {
+          "index": 9,
+          "text": "First, the network receives input data.",
+          "rel_start": 46.29,
+          "rel_end": 48.63,
+          "start": 481.29,
+          "end": 483.63
+        },
+        {
+          "index": 10,
+          "text": "Second, it makes a prediction.",
+          "rel_start": 49.12,
+          "rel_end": 51.11,
+          "start": 484.12,
+          "end": 486.11
+        },
+        {
+          "index": 11,
+          "text": "Third, the prediction is compared with the correct answer.",
+          "rel_start": 51.6,
+          "rel_end": 55.02,
+          "start": 486.6,
+          "end": 490.02
+        },
+        {
+          "index": 12,
+          "text": "Fourth, a loss function measures how wrong it was.",
+          "rel_start": 55.51,
+          "rel_end": 58.92,
+          "start": 490.51,
+          "end": 493.92
+        },
+        {
+          "index": 13,
+          "text": "Fifth, backpropagation works backwards through the network and calculates gradients, which show how each weight should change.",
+          "rel_start": 59.41,
+          "rel_end": 65.68,
+          "start": 494.41,
+          "end": 500.68
+        },
+        {
+          "index": 14,
+          "text": "Sixth, the model parameters are updated.",
+          "rel_start": 66.17,
+          "rel_end": 68.52,
+          "start": 501.18,
+          "end": 503.52
+        },
+        {
+          "index": 15,
+          "text": "And seventh, the process repeats, thousands or millions of times.",
+          "rel_start": 69.01,
+          "rel_end": 72.78,
+          "start": 504.01,
+          "end": 507.78
+        },
+        {
+          "index": 16,
+          "text": "Watch the loss fall as the network improves.",
+          "rel_start": 73.27,
+          "rel_end": 76.33,
+          "start": 508.27,
+          "end": 511.33
+        },
+        {
+          "index": 17,
+          "text": "Every pass is more matrix maths, which is why training is so demanding.",
+          "rel_start": 76.82,
+          "rel_end": 81.66,
+          "start": 511.82,
+          "end": 516.66
+        },
+        {
+          "index": 18,
+          "text": "Once training is finished, we use the model, and that is called inference.",
+          "rel_start": 82.15,
+          "rel_end": 87.0,
+          "start": 517.15,
+          "end": 522.0
+        },
+        {
+          "index": 19,
+          "text": "When a chatbot writes a reply, it is running inference, producing one piece of text after another.",
+          "rel_start": 87.49,
+          "rel_end": 93.76,
+          "start": 522.49,
+          "end": 528.76
+        },
+        {
+          "index": 20,
+          "text": "GPUs help with both training and inference.",
+          "rel_start": 94.25,
+          "rel_end": 96.95,
+          "start": 529.25,
+          "end": 531.95
+        },
+        {
+          "index": 21,
+          "text": "One more thing matters a great deal.",
+          "rel_start": 97.44,
+          "rel_end": 100.14,
+          "start": 532.44,
+          "end": 535.14
+        },
+        {
+          "index": 22,
+          "text": "Large models contain billions of parameters, so memory capacity and memory bandwidth are crucial.",
+          "rel_start": 100.63,
+          "rel_end": 105.83,
+          "start": 535.63,
+          "end": 540.83
+        },
+        {
+          "index": 23,
+          "text": "The chip must store and move enormous amounts of data, not just calculate.",
+          "rel_start": 106.32,
+          "rel_end": 111.17,
+          "start": 541.32,
+          "end": 546.17
+        },
+        {
+          "index": 24,
+          "text": "So who built the hardware, and the software, that made all this practical?",
+          "rel_start": 111.66,
+          "rel_end": 116.5,
+          "start": 546.66,
+          "end": 551.5
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "key": "ch06",
+      "class": "Ch06Nvidia",
+      "file": "scenes/nvidia_history.py",
+      "title": "The NVIDIA Story",
+      "start": 555,
+      "end": 660,
+      "duration": 105,
+      "word_count": 214,
+      "cues": [
+        {
+          "index": 0,
+          "text": "The company is NVIDIA.",
+          "rel_start": 1.5,
+          "rel_end": 3.13,
+          "start": 556.5,
+          "end": 558.13
+        },
+        {
+          "index": 1,
+          "text": "It was founded in 1993, with a focus on graphics computing.",
+          "rel_start": 4.3,
+          "rel_end": 8.43,
+          "start": 559.3,
+          "end": 563.43
+        },
+        {
+          "index": 2,
+          "text": "In 1999 it introduced the GeForce 256, which it marketed as the first GPU.",
+          "rel_start": 9.61,
+          "rel_end": 14.81,
+          "start": 564.61,
+          "end": 569.81
+        },
+        {
+          "index": 3,
+          "text": "Then came a turning point in 2006, when NVIDIA introduced CUDA.",
+          "rel_start": 15.98,
+          "rel_end": 20.11,
+          "start": 570.98,
+          "end": 575.11
+        },
+        {
+          "index": 4,
+          "text": "CUDA is a software platform for running general-purpose code on NVIDIA GPUs.",
+          "rel_start": 21.28,
+          "rel_end": 25.77,
+          "start": 576.28,
+          "end": 580.77
+        },
+        {
+          "index": 5,
+          "text": "Before CUDA, using a graphics chip for anything else was awkward.",
+          "rel_start": 26.95,
+          "rel_end": 31.07,
+          "start": 581.95,
+          "end": 586.07
+        },
+        {
+          "index": 6,
+          "text": "With CUDA, a developer could send a task to thousands of GPU threads.",
+          "rel_start": 32.25,
+          "rel_end": 37.09,
+          "start": 587.25,
+          "end": 592.09
+        },
+        {
+          "index": 7,
+          "text": "Suddenly the same chip that drew game worlds could also run scientific simulations.",
+          "rel_start": 38.27,
+          "rel_end": 43.11,
+          "start": 593.27,
+          "end": 598.11
+        },
+        {
+          "index": 8,
+          "text": "Then, in 2012, a neural network called AlexNet won a major image competition, trained on GPUs.",
+          "rel_start": 44.28,
+          "rel_end": 50.2,
+          "start": 599.28,
+          "end": 605.2
+        },
+        {
+          "index": 9,
+          "text": "It showed the world that GPU-accelerated deep learning really worked.",
+          "rel_start": 51.37,
+          "rel_end": 55.14,
+          "start": 606.37,
+          "end": 610.14
+        },
+        {
+          "index": 10,
+          "text": "A GPU for graphics, then for science, then for machine learning, and now for generative AI.",
+          "rel_start": 56.32,
+          "rel_end": 62.23,
+          "start": 611.32,
+          "end": 617.23
+        },
+        {
+          "index": 11,
+          "text": "From 2022 onwards, the rise of generative AI sent demand for computing infrastructure soaring.",
+          "rel_start": 63.41,
+          "rel_end": 68.61,
+          "start": 618.41,
+          "end": 623.61
+        },
+        {
+          "index": 12,
+          "text": "From 2024, the Blackwell architecture became a major part of NVIDIA's business.",
+          "rel_start": 69.78,
+          "rel_end": 74.27,
+          "start": 624.78,
+          "end": 629.27
+        },
+        {
+          "index": 13,
+          "text": "And in 2026, the Vera Rubin platform began shipping.",
+          "rel_start": 75.44,
+          "rel_end": 78.86,
+          "start": 630.44,
+          "end": 633.86
+        },
+        {
+          "index": 14,
+          "text": "But NVIDIA's position is not only about powerful chips.",
+          "rel_start": 80.03,
+          "rel_end": 83.45,
+          "start": 635.03,
+          "end": 638.45
+        },
+        {
+          "index": 15,
+          "text": "CUDA, developer tools, networking, and memory all play a part.",
+          "rel_start": 84.62,
+          "rel_end": 88.39,
+          "start": 639.62,
+          "end": 643.39
+        },
+        {
+          "index": 16,
+          "text": "And to be clear, NVIDIA did not invent AI, or the GPU concept.",
+          "rel_start": 89.57,
+          "rel_end": 94.41,
+          "start": 644.57,
+          "end": 649.41
+        },
+        {
+          "index": 17,
+          "text": "It built a platform at the right moment, and the world built on top of it.",
+          "rel_start": 95.59,
+          "rel_end": 101.5,
+          "start": 650.59,
+          "end": 656.5
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "key": "ch07",
+      "class": "Ch07Business",
+      "file": "scenes/nvidia_business.py",
+      "title": "NVIDIA's Business Explosion",
+      "start": 660,
+      "end": 810,
+      "duration": 150,
+      "word_count": 314,
+      "cues": [
+        {
+          "index": 0,
+          "text": "Now let us follow the money, and see how all this technology becomes a business.",
+          "rel_start": 1.5,
+          "rel_end": 7.06,
+          "start": 661.5,
+          "end": 667.06
+        },
+        {
+          "index": 1,
+          "text": "Here is the chain.",
+          "rel_start": 8.02,
+          "rel_end": 9.65,
+          "start": 668.02,
+          "end": 669.65
+        },
+        {
+          "index": 2,
+          "text": "AI companies need computing capacity to train and run their models.",
+          "rel_start": 10.62,
+          "rel_end": 14.75,
+          "start": 670.62,
+          "end": 674.75
+        },
+        {
+          "index": 3,
+          "text": "Cloud providers build data centres to supply that capacity.",
+          "rel_start": 15.71,
+          "rel_end": 19.13,
+          "start": 675.71,
+          "end": 679.13
+        },
+        {
+          "index": 4,
+          "text": "Those data centres purchase GPUs, networking equipment, and other infrastructure.",
+          "rel_start": 20.09,
+          "rel_end": 23.87,
+          "start": 680.09,
+          "end": 683.87
+        },
+        {
+          "index": 5,
+          "text": "And NVIDIA sells products and complete computing platforms that support this demand.",
+          "rel_start": 24.83,
+          "rel_end": 29.32,
+          "start": 684.83,
+          "end": 689.32
+        },
+        {
+          "index": 6,
+          "text": "What does that look like in numbers?",
+          "rel_start": 30.28,
+          "rel_end": 32.98,
+          "start": 690.28,
+          "end": 692.98
+        },
+        {
+          "index": 7,
+          "text": "On November 17, 2026, NVIDIA reported results for the third quarter of its fiscal year 2027.",
+          "rel_start": 33.95,
+          "rel_end": 39.86,
+          "start": 693.95,
+          "end": 699.86
+        },
+        {
+          "index": 8,
+          "text": "Total revenue for the quarter was 115.8 billion dollars.",
+          "rel_start": 40.83,
+          "rel_end": 44.24,
+          "start": 700.83,
+          "end": 704.24
+        },
+        {
+          "index": 9,
+          "text": "A year earlier, in the same quarter, it was 57.0 billion dollars.",
+          "rel_start": 45.21,
+          "rel_end": 49.7,
+          "start": 705.21,
+          "end": 709.7
+        },
+        {
+          "index": 10,
+          "text": "That is growth of 103 percent.",
+          "rel_start": 50.66,
+          "rel_end": 53.01,
+          "start": 710.66,
+          "end": 713.01
+        },
+        {
+          "index": 11,
+          "text": "Now look at the Data Center segment.",
+          "rel_start": 53.97,
+          "rel_end": 56.67,
+          "start": 713.97,
+          "end": 716.67
+        },
+        {
+          "index": 12,
+          "text": "Data Center revenue reached 107.6 billion dollars this quarter, compared with 51.2 billion dollars in the same quarter a year before.",
+          "rel_start": 57.64,
+          "rel_end": 65.34,
+          "start": 717.64,
+          "end": 725.34
+        },
+        {
+          "index": 13,
+          "text": "That is growth of 110 percent.",
+          "rel_start": 66.31,
+          "rel_end": 68.65,
+          "start": 726.31,
+          "end": 728.65
+        },
+        {
+          "index": 14,
+          "text": "Notice how much of the total comes from Data Center.",
+          "rel_start": 69.61,
+          "rel_end": 73.39,
+          "start": 729.61,
+          "end": 733.39
+        },
+        {
+          "index": 15,
+          "text": "It is now the main driver of NVIDIA's business.",
+          "rel_start": 74.35,
+          "rel_end": 77.77,
+          "start": 734.35,
+          "end": 737.77
+        },
+        {
+          "index": 16,
+          "text": "Quick note, so we stay precise.",
+          "rel_start": 78.73,
+          "rel_end": 81.08,
+          "start": 738.73,
+          "end": 741.08
+        },
+        {
+          "index": 17,
+          "text": "Revenue is the money a company brings in from sales.",
+          "rel_start": 82.04,
+          "rel_end": 85.81,
+          "start": 742.04,
+          "end": 745.81
+        },
+        {
+          "index": 18,
+          "text": "It is not profit, it is not market value, and it says nothing about stock returns.",
+          "rel_start": 86.78,
+          "rel_end": 92.69,
+          "start": 746.78,
+          "end": 752.69
+        },
+        {
+          "index": 19,
+          "text": "And nothing in this video is investment advice.",
+          "rel_start": 93.66,
+          "rel_end": 96.72,
+          "start": 753.66,
+          "end": 756.72
+        },
+        {
+          "index": 20,
+          "text": "So why is demand growing so fast?",
+          "rel_start": 97.68,
+          "rel_end": 100.38,
+          "start": 757.68,
+          "end": 760.38
+        },
+        {
+          "index": 21,
+          "text": "Large language models and generative AI need huge amounts of compute.",
+          "rel_start": 101.35,
+          "rel_end": 105.48,
+          "start": 761.35,
+          "end": 765.48
+        },
+        {
+          "index": 22,
+          "text": "AI assistants and agents run constantly, serving millions of people.",
+          "rel_start": 106.44,
+          "rel_end": 110.22,
+          "start": 766.44,
+          "end": 770.22
+        },
+        {
+          "index": 23,
+          "text": "Cloud computing providers keep expanding, and enterprises are adopting AI in their daily work.",
+          "rel_start": 111.18,
+          "rel_end": 116.38,
+          "start": 771.18,
+          "end": 776.38
+        },
+        {
+          "index": 24,
+          "text": "Scientists use accelerated computing for research, and robotics and autonomous systems rely on it too.",
+          "rel_start": 117.35,
+          "rel_end": 122.91,
+          "start": 777.35,
+          "end": 782.91
+        },
+        {
+          "index": 25,
+          "text": "This has given rise to a new idea, the AI factory.",
+          "rel_start": 123.87,
+          "rel_end": 128.0,
+          "start": 783.87,
+          "end": 788.0
+        },
+        {
+          "index": 26,
+          "text": "An AI factory is a data centre designed to turn energy, computing hardware, and data into AI outputs.",
+          "rel_start": 128.97,
+          "rel_end": 135.6,
+          "start": 788.97,
+          "end": 795.6
+        },
+        {
+          "index": 27,
+          "text": "In that sense, GPUs are increasingly becoming critical infrastructure.",
+          "rel_start": 136.56,
+          "rel_end": 139.98,
+          "start": 796.56,
+          "end": 799.98
+        },
+        {
+          "index": 28,
+          "text": "But a single chip is no longer the whole story, as the next generation shows.",
+          "rel_start": 140.94,
+          "rel_end": 146.5,
+          "start": 800.94,
+          "end": 806.5
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "key": "ch08",
+      "class": "Ch08NextGen",
+      "file": "scenes/nvidia_nextgen.py",
+      "title": "The Next Generation: Blackwell and Vera Rubin",
+      "start": 810,
+      "end": 930,
+      "duration": 120,
+      "word_count": 239,
+      "cues": [
+        {
+          "index": 0,
+          "text": "Let us look at the platform NVIDIA built for the current era, called Blackwell.",
+          "rel_start": 1.5,
+          "rel_end": 6.7,
+          "start": 811.5,
+          "end": 816.7
+        },
+        {
+          "index": 1,
+          "text": "Blackwell is not just a faster chip.",
+          "rel_start": 7.97,
+          "rel_end": 10.67,
+          "start": 817.97,
+          "end": 820.67
+        },
+        {
+          "index": 2,
+          "text": "It combines several ideas that all matter for modern AI.",
+          "rel_start": 11.94,
+          "rel_end": 15.72,
+          "start": 821.94,
+          "end": 825.72
+        },
+        {
+          "index": 3,
+          "text": "An advanced GPU architecture, packed with Tensor Cores for matrix maths.",
+          "rel_start": 16.99,
+          "rel_end": 21.12,
+          "start": 826.99,
+          "end": 831.12
+        },
+        {
+          "index": 4,
+          "text": "High-bandwidth memory, to feed those cores with data fast enough.",
+          "rel_start": 22.39,
+          "rel_end": 26.16,
+          "start": 832.39,
+          "end": 836.16
+        },
+        {
+          "index": 5,
+          "text": "NVLink, a high-speed connection that lets GPUs talk to each other directly.",
+          "rel_start": 27.43,
+          "rel_end": 31.92,
+          "start": 837.43,
+          "end": 841.92
+        },
+        {
+          "index": 6,
+          "text": "And high-speed networking, so that many machines can act together.",
+          "rel_start": 33.19,
+          "rel_end": 36.96,
+          "start": 843.19,
+          "end": 846.96
+        },
+        {
+          "index": 7,
+          "text": "Why does this matter?",
+          "rel_start": 38.23,
+          "rel_end": 39.86,
+          "start": 848.23,
+          "end": 849.86
+        },
+        {
+          "index": 8,
+          "text": "Because the biggest AI models no longer fit on one chip.",
+          "rel_start": 41.13,
+          "rel_end": 45.26,
+          "start": 851.13,
+          "end": 855.26
+        },
+        {
+          "index": 9,
+          "text": "Their work is split across multiple GPUs, and across whole server racks.",
+          "rel_start": 46.53,
+          "rel_end": 51.02,
+          "start": 856.53,
+          "end": 861.02
+        },
+        {
+          "index": 10,
+          "text": "The next step is Vera Rubin.",
+          "rel_start": 52.29,
+          "rel_end": 54.64,
+          "start": 862.29,
+          "end": 864.64
+        },
+        {
+          "index": 11,
+          "text": "On November 17, 2026, NVIDIA reported that Vera Rubin NVL72 systems had begun shipping.",
+          "rel_start": 55.91,
+          "rel_end": 61.11,
+          "start": 865.91,
+          "end": 871.11
+        },
+        {
+          "index": 12,
+          "text": "It helps to understand that Vera Rubin is a platform, not simply one standalone graphics card.",
+          "rel_start": 62.38,
+          "rel_end": 68.29,
+          "start": 872.38,
+          "end": 878.29
+        },
+        {
+          "index": 13,
+          "text": "It brings together GPU compute, CPU coordination, memory, networking, power efficiency, and rack-scale architecture.",
+          "rel_start": 69.57,
+          "rel_end": 74.77,
+          "start": 879.57,
+          "end": 884.77
+        },
+        {
+          "index": 14,
+          "text": "Picture a rack as one giant computer.",
+          "rel_start": 76.04,
+          "rel_end": 78.74,
+          "start": 886.04,
+          "end": 888.74
+        },
+        {
+          "index": 15,
+          "text": "Dozens of GPUs, paired with CPUs, are wired together so closely that they behave like a single machine.",
+          "rel_start": 80.01,
+          "rel_end": 86.64,
+          "start": 890.01,
+          "end": 896.64
+        },
+        {
+          "index": 16,
+          "text": "When a very large model needs to answer a question, the work is shared across them, and results flow back together.",
+          "rel_start": 87.91,
+          "rel_end": 95.61,
+          "start": 897.91,
+          "end": 905.61
+        },
+        {
+          "index": 17,
+          "text": "Of course, not every AI application needs this enormous infrastructure.",
+          "rel_start": 96.88,
+          "rel_end": 100.65,
+          "start": 906.88,
+          "end": 910.65
+        },
+        {
+          "index": 18,
+          "text": "Many useful models run on a laptop, a phone, or a single GPU.",
+          "rel_start": 101.93,
+          "rel_end": 106.77,
+          "start": 911.93,
+          "end": 916.77
+        },
+        {
+          "index": 19,
+          "text": "Rack-scale systems are built for the largest training jobs and the busiest services.",
+          "rel_start": 108.04,
+          "rel_end": 112.88,
+          "start": 918.04,
+          "end": 922.88
+        },
+        {
+          "index": 20,
+          "text": "Bigger machines bring bigger challenges, though.",
+          "rel_start": 114.16,
+          "rel_end": 116.5,
+          "start": 924.16,
+          "end": 926.5
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "key": "ch09",
+      "class": "Ch09Future",
+      "file": "scenes/future_computing.py",
+      "title": "The Challenges and the Future",
+      "start": 930,
+      "end": 1020,
+      "duration": 90,
+      "word_count": 162,
+      "cues": [
+        {
+          "index": 0,
+          "text": "It would be easy to make this story sound like a straight line upward.",
+          "rel_start": 1.5,
+          "rel_end": 6.7,
+          "start": 931.5,
+          "end": 936.7
+        },
+        {
+          "index": 1,
+          "text": "It is not, so let us look at the challenges.",
+          "rel_start": 7.92,
+          "rel_end": 11.69,
+          "start": 937.92,
+          "end": 941.69
+        },
+        {
+          "index": 2,
+          "text": "First, energy.",
+          "rel_start": 12.91,
+          "rel_end": 13.82,
+          "start": 942.91,
+          "end": 943.82
+        },
+        {
+          "index": 3,
+          "text": "AI data centres need enormous amounts of electricity.",
+          "rel_start": 15.04,
+          "rel_end": 18.1,
+          "start": 945.04,
+          "end": 948.1
+        },
+        {
+          "index": 4,
+          "text": "Second, cooling.",
+          "rel_start": 19.32,
+          "rel_end": 20.23,
+          "start": 949.32,
+          "end": 950.23
+        },
+        {
+          "index": 5,
+          "text": "High-performance processors generate heat, and that heat has to go somewhere.",
+          "rel_start": 21.45,
+          "rel_end": 25.58,
+          "start": 951.45,
+          "end": 955.58
+        },
+        {
+          "index": 6,
+          "text": "Third, cost.",
+          "rel_start": 26.79,
+          "rel_end": 27.71,
+          "start": 956.79,
+          "end": 957.71
+        },
+        {
+          "index": 7,
+          "text": "Building AI infrastructure is very expensive.",
+          "rel_start": 28.93,
+          "rel_end": 31.27,
+          "start": 958.93,
+          "end": 961.27
+        },
+        {
+          "index": 8,
+          "text": "Fourth, competition.",
+          "rel_start": 32.49,
+          "rel_end": 33.4,
+          "start": 962.49,
+          "end": 963.4
+        },
+        {
+          "index": 9,
+          "text": "AMD, Intel, Google, Amazon, and others are developing their own computing platforms and custom accelerators.",
+          "rel_start": 34.62,
+          "rel_end": 40.18,
+          "start": 964.62,
+          "end": 970.18
+        },
+        {
+          "index": 10,
+          "text": "Fifth, software.",
+          "rel_start": 41.39,
+          "rel_end": 42.31,
+          "start": 971.39,
+          "end": 972.31
+        },
+        {
+          "index": 11,
+          "text": "Hardware is only as fast as the software that uses it, so optimization matters a great deal.",
+          "rel_start": 43.53,
+          "rel_end": 49.8,
+          "start": 973.53,
+          "end": 979.8
+        },
+        {
+          "index": 12,
+          "text": "And sixth, supply chains.",
+          "rel_start": 51.02,
+          "rel_end": 52.65,
+          "start": 981.02,
+          "end": 982.65
+        },
+        {
+          "index": 13,
+          "text": "Advanced chips depend on complex global networks of manufacturing and materials.",
+          "rel_start": 53.86,
+          "rel_end": 57.99,
+          "start": 983.86,
+          "end": 987.99
+        },
+        {
+          "index": 14,
+          "text": "And what about the CPU?",
+          "rel_start": 59.21,
+          "rel_end": 61.2,
+          "start": 989.21,
+          "end": 991.2
+        },
+        {
+          "index": 15,
+          "text": "It is not disappearing.",
+          "rel_start": 62.41,
+          "rel_end": 64.04,
+          "start": 992.41,
+          "end": 994.04
+        },
+        {
+          "index": 16,
+          "text": "Modern AI infrastructure uses CPUs and GPUs together.",
+          "rel_start": 65.26,
+          "rel_end": 68.32,
+          "start": 995.26,
+          "end": 998.32
+        },
+        {
+          "index": 17,
+          "text": "CPUs manage general-purpose operations, system tasks, and coordination, while GPUs accelerate the highly parallel maths.",
+          "rel_start": 69.54,
+          "rel_end": 75.09,
+          "start": 999.54,
+          "end": 1005.09
+        },
+        {
+          "index": 18,
+          "text": "In the future, we may also see more specialized AI chips joining the mix.",
+          "rel_start": 76.31,
+          "rel_end": 81.51,
+          "start": 1006.31,
+          "end": 1011.51
+        },
+        {
+          "index": 19,
+          "text": "CPUs, GPUs, and accelerators, each doing what it does best.",
+          "rel_start": 82.73,
+          "rel_end": 86.5,
+          "start": 1012.73,
+          "end": 1016.5
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "key": "ch10",
+      "class": "Ch10Finale",
+      "file": "scenes/conclusion.py",
+      "title": "The Big Picture",
+      "start": 1020,
+      "end": 1080,
+      "duration": 60,
+      "word_count": 105,
+      "cues": [
+        {
+          "index": 0,
+          "text": "Let us return to where we started.",
+          "rel_start": 1.5,
+          "rel_end": 4.2,
+          "start": 1021.5,
+          "end": 1024.2
+        },
+        {
+          "index": 1,
+          "text": "Artificial intelligence may look like software, but behind every intelligent model is a massive amount of computation.",
+          "rel_start": 6.25,
+          "rel_end": 12.52,
+          "start": 1026.25,
+          "end": 1032.52
+        },
+        {
+          "index": 2,
+          "text": "CPUs remain essential, but GPUs have become incredibly important because they can accelerate the parallel mathematical operations that modern AI depends on.",
+          "rel_start": 14.57,
+          "rel_end": 22.63,
+          "start": 1034.57,
+          "end": 1042.63
+        },
+        {
+          "index": 3,
+          "text": "NVIDIA understood this opportunity early, invested in its GPU ecosystem, and helped turn accelerated computing into one of the most important industries of our time.",
+          "rel_start": 24.68,
+          "rel_end": 33.81,
+          "start": 1044.68,
+          "end": 1053.81
+        },
+        {
+          "index": 4,
+          "text": "And as AI continues to evolve, the race will not just be about building smarter models.",
+          "rel_start": 35.86,
+          "rel_end": 41.77,
+          "start": 1055.86,
+          "end": 1061.77
+        },
+        {
+          "index": 5,
+          "text": "It will also be about building the machines capable of running them.",
+          "rel_start": 43.82,
+          "rel_end": 48.31,
+          "start": 1063.82,
+          "end": 1068.31
+        },
+        {
+          "index": 6,
+          "text": "Understand the technology. Understand the future.",
+          "rel_start": 50.36,
+          "rel_end": 52.7,
+          "start": 1070.36,
+          "end": 1072.7
+        }
+      ]
+    }
+  ]
+}

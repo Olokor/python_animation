@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:06,856
+Robot: I got ten out of ten! Then they asked one more question, and I said minus ten.
+
+2
+00:00:07,056 --> 00:00:11,928
+Teacher: The scale goes from zero to five. This is the most famous mistake in A I.
+
+3
+00:00:12,128 --> 00:00:19,423
+Ten people drank coffee, and we measured their focus. It goes up, and then too much coffee brings it down.
+
+4
+00:00:19,624 --> 00:00:26,032
+Teacher: A straight line can't bend, so it misses. Let's add a squared column. Now the model can bend once.
+
+5
+00:00:26,232 --> 00:00:28,224
+Robot: That looks right!
+
+6
+00:00:28,424 --> 00:00:32,192
+Teacher: But you wanted a perfect score. So you used nine bends.
+
+7
+00:00:32,392 --> 00:00:37,144
+Robot: It touches every single dot. Zero mistakes!
+
+8
+00:00:37,344 --> 00:00:45,264
+Now ask for four cups. The simple curve says about one. The perfect curve says minus ten.
+
+9
+00:00:45,463 --> 00:00:52,591
+It didn't learn about coffee. It memorised ten people. That's called overfitting.
+
+10
+00:00:52,792 --> 00:01:00,640
+Teacher: So we test on thirty new people. The simple curve is off by about half a point. The perfect one is off by two point four.
+
+11
+00:01:00,840 --> 00:01:05,520
+Robot: Five times worse. With a perfect score!
+
+12
+00:01:05,719 --> 00:01:14,456
+Teacher: Look inside, and you'll see the warning sign. The simple model's weights are about four, and minus one. The perfect one's go up to fifteen hundred.
+
+13
+00:01:14,656 --> 00:01:19,576
+Robot: I wasn't smart. I was just very, very tense.
+
+14
+00:01:19,776 --> 00:01:23,256
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

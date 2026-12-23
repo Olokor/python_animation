@@ -1,0 +1,1 @@
+Here is the rule. Spend C dollars on equipment that lasts L years, with a cost of money of r, and the yearly charge is C times r, divided by one minus the quantity one plus r, to the power of minus L.

@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:07,360
+Boss: How many bikes do we need today? Four thousand six hundred! Like every day!
+
+2
+00:00:07,580 --> 00:00:12,524
+Robot: Boss, it's raining. I have an A I that can guess it.
+
+3
+00:00:12,743 --> 00:00:17,567
+Boss: Four thousand six hundred! I don't need your A I!
+
+4
+00:00:17,788 --> 00:00:27,243
+Teacher: Then let's have a contest. But first, how do we give marks? You guess five thousand rides, and the real number is four thousand. How far off are you?
+
+5
+00:00:27,493 --> 00:00:30,013
+Robot: One thousand rides!
+
+6
+00:00:30,263 --> 00:00:32,304
+Teacher: And if you guess three thousand?
+
+7
+00:00:32,554 --> 00:00:38,481
+Robot: Also one thousand. Too high or too low, a miss is a miss!
+
+8
+00:00:38,731 --> 00:00:45,356
+Teacher: Right. And then we take the average of all the misses. That's our score. Smaller is better.
+
+9
+00:00:45,856 --> 00:00:58,024
+Teacher: Now the boss. On real days, he's wrong by one thousand five hundred and fifty three rides. And the robot's A I looks at the temperature. It's wrong by one thousand two hundred and forty one.
+
+10
+00:00:58,274 --> 00:01:02,210
+Robot: I win! But... not by much.
+
+11
+00:01:02,460 --> 00:01:07,236
+Teacher: And that's why we need the boss. Without him, you'd think that your A I is great.
+
+12
+00:01:07,486 --> 00:01:09,478
+Boss: So I'm useful?
+
+13
+00:01:09,728 --> 00:01:12,512
+Robot: You're the number to beat, boss.
+
+14
+00:01:12,762 --> 00:01:21,474
+Teacher: The lazy guess always comes first. It's called a baseline. To build this machine with us, watch the full project on The Code Artist!

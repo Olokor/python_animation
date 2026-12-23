@@ -1,0 +1,71 @@
+1
+00:00:00,400 --> 00:00:07,120
+Robot: One hundred percent on every practice question! And on the real exam... eighty one?!
+
+2
+00:00:07,270 --> 00:00:12,525
+Teacher: Because you didn't learn. You memorised. And every A I can make this mistake.
+
+3
+00:00:12,826 --> 00:00:23,865
+This model is a decision tree. It sorts fruits with yes or no questions. Is the colour below this line? Is the softness past that one?
+
+4
+00:00:24,065 --> 00:00:29,993
+Teacher: With no limit, it keeps asking questions until every single practice fruit sits in its own little box.
+
+5
+00:00:30,193 --> 00:00:36,554
+Eleven levels of questions. Even the weird, noisy fruits get a box of their own.
+
+6
+00:00:36,753 --> 00:00:41,433
+Teacher: Now grade it. On the two hundred and ten practice fruits, how many are right?
+
+7
+00:00:41,634 --> 00:00:47,225
+Robot: Two hundred and ten out of two hundred and ten. One hundred percent!
+
+8
+00:00:47,426 --> 00:00:50,090
+Teacher: And on ninety new fruits it has never seen?
+
+9
+00:00:50,289 --> 00:00:55,689
+Robot: Seventy three out of ninety. That's... eighty one percent.
+
+10
+00:00:55,990 --> 00:01:00,814
+Teacher: That gap is overfitting. Like a tailor who measures you while you hold your breath.
+
+11
+00:01:01,014 --> 00:01:07,134
+Robot: Perfect fit! Now breathe out... I can't breathe!
+
+12
+00:01:07,534 --> 00:01:17,278
+Watch both scores as we allow more questions. The practice score keeps climbing. The new fruit score peaks at four levels, then falls.
+
+13
+00:01:17,478 --> 00:01:27,990
+In code, one setting fixes it. Max depth equals four. Eighty two percent on new fruit. Better than the know it all tree.
+
+14
+00:01:28,290 --> 00:01:33,954
+Teacher: So never trust a score on data the model has already seen. Always test on data it hasn't.
+
+15
+00:01:34,154 --> 00:01:38,258
+Robot: But how do I pick the depth, without peeking at the test?
+
+16
+00:01:38,458 --> 00:01:44,794
+Teacher: Keep a third pile, the validation set. Tune on that, and use the test only once, at the very end.
+
+17
+00:01:45,094 --> 00:01:51,526
+Robot: Note to self. Stop memorising. Start understanding.
+
+18
+00:01:51,726 --> 00:01:55,278
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

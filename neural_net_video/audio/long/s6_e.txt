@@ -1,0 +1,1 @@
+And this is not a bug. No single straight line can separate these points. Try any line you like. One point is always on the wrong side.

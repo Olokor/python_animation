@@ -1,0 +1,395 @@
+1
+00:00:02,000 --> 00:00:13,208
+A neural network is built from one simple part, copied thousands of times: an artificial neuron. Today, our teacher shows the robot how it works, one small step at a time.
+
+2
+00:00:13,508 --> 00:00:17,876
+Robot: Small steps. I like small steps.
+
+3
+00:00:18,176 --> 00:00:24,800
+Teacher: A neuron is a tiny decision maker. Let's make it decide something. Should you go to a party tonight?
+
+4
+00:00:25,000 --> 00:00:27,064
+Robot: Always yes!
+
+5
+00:00:27,263 --> 00:00:37,247
+Teacher: Not so fast. First it needs facts, written as numbers. Is your best friend going? Yes, so we write one. Is it raining? Yes, also one.
+
+6
+00:00:37,548 --> 00:00:47,844
+Teacher: Next, each fact gets a weight. A weight says how much that fact matters. Your friend going matters a lot, so plus three. Rain is bad news, so minus two.
+
+7
+00:00:48,043 --> 00:00:54,475
+Robot: So a big weight means I care a lot. And a minus weight pushes me to stay home?
+
+8
+00:00:54,675 --> 00:00:59,907
+Teacher: Exactly! Now multiply each fact by its weight. One times three?
+
+9
+00:01:00,107 --> 00:01:01,979
+Robot: Three.
+
+10
+00:01:02,179 --> 00:01:04,052
+Teacher: One times minus two?
+
+11
+00:01:04,251 --> 00:01:06,171
+Robot: Minus two.
+
+12
+00:01:06,371 --> 00:01:08,243
+Teacher: Now add them up.
+
+13
+00:01:08,444 --> 00:01:12,596
+Robot: Three plus minus two. That's one!
+
+14
+00:01:12,796 --> 00:01:19,348
+Teacher: Last, add the bias. That's your mood about parties, before any facts. Yours is minus a half.
+
+15
+00:01:19,548 --> 00:01:24,323
+Robot: One minus a half. Zero point five.
+
+16
+00:01:24,524 --> 00:01:26,396
+Teacher: Is it above zero?
+
+17
+00:01:26,596 --> 00:01:29,956
+Robot: Yes! So I go!
+
+18
+00:01:30,356 --> 00:01:41,324
+That's all a neuron does. Multiply each input by its weight. Add everything up. Add the bias. Then decide.
+
+19
+00:01:43,524 --> 00:01:52,355
+In Python, the NumPy library does that whole multiply and add with one symbol: the at sign. Here is the same neuron in code.
+
+20
+00:01:52,656 --> 00:02:04,320
+Teacher: x is the list of facts. w is the list of weights, in the same order. The at sign pairs them up, first with first, second with second. It multiplies each pair, then adds the results.
+
+21
+00:02:04,520 --> 00:02:14,816
+Robot: One times three, plus one times minus two. One. Then plus the bias. Zero point five!
+
+22
+00:02:15,116 --> 00:02:25,580
+This pair up, multiply and add move is called a dot product. It is the most common operation in deep learning. Every neuron does it, every time.
+
+23
+00:02:25,780 --> 00:02:30,364
+Robot: Wait. Do the two lists have to be the same length?
+
+24
+00:02:30,563 --> 00:02:35,723
+Teacher: Yes! Every fact needs exactly one weight. Two facts, two weights.
+
+25
+00:02:37,923 --> 00:02:43,155
+Teacher: Now, four different people want to use the same neuron. Each person has their own facts.
+
+26
+00:02:43,355 --> 00:02:54,635
+Stack their facts into a table, one row per person. Each row has two numbers: friend going, and raining. In maths, a table of numbers is called a matrix.
+
+27
+00:02:54,935 --> 00:02:59,207
+Teacher: Now do the same dot product with each row. Start with row one.
+
+28
+00:02:59,407 --> 00:03:06,775
+Robot: Row one. One times three, plus zero times minus two. Three!
+
+29
+00:03:06,975 --> 00:03:08,848
+Teacher: Row two.
+
+30
+00:03:09,048 --> 00:03:15,240
+Robot: Zero times three, plus one times minus two. Minus two.
+
+31
+00:03:15,439 --> 00:03:25,615
+Row three gives one. Row four, no friend and no rain, gives zero. Add the bias to each, and you get four answers, one per person.
+
+32
+00:03:25,915 --> 00:03:42,596
+In code, that is one line: capital X, at, small w. The at sign slides the weights down the table, row by row. That is why we use matrices. One instruction handles every example at once, and computers are very fast at it.
+
+33
+00:03:42,795 --> 00:03:47,955
+Robot: Four parties decided in one go. I'm very efficient.
+
+34
+00:03:50,155 --> 00:03:58,915
+Teacher: One neuron makes one decision. A layer has many neurons, each with its own weights. Let's add a second neuron that cares about different things.
+
+35
+00:03:59,115 --> 00:04:14,187
+Neuron one has weights three and minus two. Neuron two has weights minus one and four. Write each neuron's weights as a column, and put the columns side by side. Now the weights are a matrix too: two rows, two columns.
+
+36
+00:04:14,487 --> 00:04:21,903
+Teacher: Same move as before. The facts go across. Each column goes down. Multiply the pairs and add.
+
+37
+00:04:22,103 --> 00:04:33,551
+Robot: Facts with column one: three, minus two. That's one. Facts with column two: minus one, plus four. That's three!
+
+38
+00:04:33,752 --> 00:04:41,864
+One person in, two neurons, two answers. Each column is one neuron, and each answer is that neuron's score.
+
+39
+00:04:42,163 --> 00:04:48,259
+Teacher: Here is the rule that keeps it working. The number of facts in a row must match the number of weights in each column.
+
+40
+00:04:48,459 --> 00:04:53,835
+Robot: Two facts, two weights. The shapes have to match!
+
+41
+00:04:54,036 --> 00:05:13,451
+Four people with two facts each is a four by two matrix. Times a two by two weight matrix, and the inside twos match. You get four by two: four people, two neuron scores each. If the inside numbers don't match, NumPy stops with an error, so checking shapes is the first thing to do when your code breaks.
+
+42
+00:05:15,652 --> 00:05:21,868
+Teacher: So far, every neuron only multiplies and adds. On a graph, that always makes a straight line.
+
+43
+00:05:22,068 --> 00:05:32,700
+Here is data where a straight line is useless. Blue dots in the middle, orange dots in a ring around them. Real data is often curved and messy like this.
+
+44
+00:05:32,900 --> 00:05:42,140
+Robot: I'll draw a line. Hmm. This way? That way? No line works!
+
+45
+00:05:42,340 --> 00:05:52,852
+We trained a straight line model on it anyway. It got only a third of the test points right. Worse than guessing, because no straight line can cut a circle.
+
+46
+00:05:53,152 --> 00:05:55,768
+Robot: Then I'll stack more layers!
+
+47
+00:05:55,968 --> 00:05:59,160
+Teacher: Try it. But with only multiply and add.
+
+48
+00:05:59,360 --> 00:06:21,223
+A network with eight hidden neurons and no bend scored twenty nine percent. Still a straight line. Here's why. Multiply by one weight matrix, then by another, and it gives exactly the same answer as multiplying by one combined matrix. Fourteen, and fourteen. Stacking straight lines just makes another straight line.
+
+49
+00:06:21,424 --> 00:06:24,304
+Robot: So all those layers were useless?
+
+50
+00:06:24,504 --> 00:06:30,432
+Teacher: Not once every neuron gets a bend. A bend makes the network nonlinear, and that's what lets it curve.
+
+51
+00:06:32,632 --> 00:06:40,480
+Teacher: The most popular bend is called ReLU. If a number is negative, turn it into zero. If it is positive, leave it alone.
+
+52
+00:06:40,680 --> 00:06:46,152
+Robot: Like a nightclub bouncer! Negative numbers stay outside.
+
+53
+00:06:46,352 --> 00:06:51,752
+Teacher: Ha! Exactly. In code, it's just the maximum of zero and the score.
+
+54
+00:06:52,052 --> 00:07:09,236
+Watch what bends can do. One ReLU is a flat line with one corner. Add a few of them, each with a corner in a different place, and you can build a curve. Many neurons, many corners, any shape you need. That is nonlinearity.
+
+55
+00:07:09,536 --> 00:07:20,456
+Same network, same ring data, now with a ReLU on every hidden neuron. One hundred percent of the test points right. The boundary wraps around the middle.
+
+56
+00:07:20,656 --> 00:07:25,552
+Robot: From a third to a hundred percent. Just by bending!
+
+57
+00:07:25,752 --> 00:07:29,592
+Teacher: That's the secret ingredient. No bend, no curves.
+
+58
+00:07:31,792 --> 00:07:38,800
+Teacher: Let's run a whole tiny network by hand. New party rule: you go only if exactly one of your two friends goes.
+
+59
+00:07:39,000 --> 00:07:41,064
+Robot: Why not both?
+
+60
+00:07:41,264 --> 00:07:43,136
+Teacher: They just broke up.
+
+61
+00:07:43,336 --> 00:07:46,264
+Robot: Oh. Awkward.
+
+62
+00:07:46,564 --> 00:08:00,820
+One neuron cannot learn this rule. It needs a hidden layer with two neurons. To keep the hand maths easy, we use the simplest bend: if the score is above zero, output one. Otherwise, zero.
+
+63
+00:08:01,020 --> 00:08:14,052
+Teacher: Hidden neuron one has weights one and one, and bias minus a half. It means at least one friend goes. Hidden neuron two has weights minus one and minus one, and bias one and a half. It means not both.
+
+64
+00:08:14,252 --> 00:08:18,644
+Teacher: Try friend A yes, friend B no. So the facts are one and zero.
+
+65
+00:08:18,844 --> 00:08:37,300
+Robot: Neuron one: one plus zero, minus a half. Zero point five, above zero, so one. Neuron two: minus one, minus zero, plus one and a half. Zero point five. Also one.
+
+66
+00:08:37,500 --> 00:08:45,204
+Teacher: The output neuron has weights one and one, and bias minus one and a half. It only fires when both hidden neurons are on.
+
+67
+00:08:45,404 --> 00:08:55,004
+Robot: One plus one, minus one and a half. Zero point five. It fires. I go!
+
+68
+00:08:55,204 --> 00:08:58,132
+Teacher: Now both friends go. One and one.
+
+69
+00:08:58,332 --> 00:09:18,108
+Robot: Neuron one: two minus a half, so one. Neuron two: minus two plus one and a half. Minus a half, so zero. Output: one plus zero, minus one and a half. Below zero. I stay home.
+
+70
+00:09:18,408 --> 00:09:36,720
+That's a forward pass. The facts flow forward, layer by layer, and each layer does the same three things: multiply, add, bend. In code, each layer is one line. Run all four cases, and out comes zero, one, one, zero. Exactly the rule.
+
+71
+00:09:38,920 --> 00:09:45,088
+Robot: But you chose all those weights. How does a network find them by itself?
+
+72
+00:09:45,288 --> 00:09:51,072
+Teacher: It guesses, checks how wrong it was, and nudges every weight a little. Then does it again, and again.
+
+73
+00:09:51,272 --> 00:10:08,024
+To nudge smoothly, training uses a soft squash called the sigmoid. It turns any score into a probability between zero and one. Take one neuron with every weight at zero. The facts are one and one. The right answer is yes, one.
+
+74
+00:10:08,224 --> 00:10:15,592
+Teacher: All weights are zero, so the score is zero. And the sigmoid of zero is zero point five. A fifty fifty guess.
+
+75
+00:10:15,792 --> 00:10:23,640
+Robot: Error is guess minus answer. Zero point five minus one. Minus a half.
+
+76
+00:10:23,840 --> 00:10:32,384
+Teacher: Now the nudge. Each weight changes by the learning rate, times the error, times its own input. And we subtract it, so we move against the error.
+
+77
+00:10:32,584 --> 00:10:45,544
+Robot: Weight one: zero, minus one times minus a half times one. Plus a half! Weight two, the same. And the bias goes up by a half too.
+
+78
+00:10:45,744 --> 00:10:59,592
+Now the next guess for one and one is higher. Repeat this for every example, a thousand times, and the weights settle. A neuron learning the AND rule ends with both weights at seven point four, and a bias of minus eleven.
+
+79
+00:10:59,892 --> 00:11:20,940
+In code, the nudge for every weight and every example is one line, using X dot T. T means transpose. It flips the table, so rows become columns. Now each row holds one fact, across all the examples. The at sign multiplies each fact by its example's error and adds them up. One total nudge per weight.
+
+80
+00:11:21,140 --> 00:11:27,236
+Robot: Flip the table, so each weight sees all of its own inputs. Got it!
+
+81
+00:11:29,436 --> 00:11:36,228
+Robot: With a hidden layer, how do the hidden neurons know their error? They never see the answer.
+
+82
+00:11:36,428 --> 00:11:43,772
+Teacher: Like a football coach after a goal. Rewind the video, and share the blame backwards, along the same passes that led to the goal.
+
+83
+00:11:44,072 --> 00:11:46,808
+Robot: Why am I always the goalkeeper?
+
+84
+00:11:47,108 --> 00:12:01,748
+Here is a real untrained network. The facts are yes and no. The answer is one. It guesses fifty eight percent. The blame at the output is the guess minus the answer: minus zero point four two.
+
+85
+00:12:01,948 --> 00:12:08,764
+Teacher: Now send that blame back down each wire. Each hidden neuron gets the output's blame, times the weight on its wire.
+
+86
+00:12:08,964 --> 00:12:19,020
+Robot: Wire one is one point eight. Minus zero point four two times one point eight. Minus zero point seven five!
+
+87
+00:12:19,220 --> 00:12:25,076
+Teacher: And neuron two? Check its ReLU. Its score was negative, so it was switched off.
+
+88
+00:12:25,276 --> 00:12:30,988
+Robot: Switched off means it didn't affect the guess. So zero blame!
+
+89
+00:12:31,188 --> 00:12:46,308
+That's backpropagation. In code, the blame comes back through W2 dot T: the same weights, transposed, so the blame flows from the output back to each hidden neuron. Then the ReLU check zeroes the blame for any neuron that was off.
+
+90
+00:12:46,508 --> 00:12:54,908
+Robot: Forward uses the weights. Backward uses them flipped. Same wires, opposite direction.
+
+91
+00:12:57,108 --> 00:13:14,724
+Here is the full training loop, and now you know every line. Forward through the hidden layer with a bend. Forward through the output. Measure the blame. Send it back. Nudge the weights. Repeat three thousand times.
+
+92
+00:13:14,924 --> 00:13:29,372
+On the ring data, watch the boundary. Round zero, a random guess. Round fifty, a blob. Round three hundred, a circle forms. By three thousand, every test point is right.
+
+93
+00:13:29,572 --> 00:13:31,900
+Robot: I learned a circle!
+
+94
+00:13:32,100 --> 00:13:34,836
+Teacher: And nobody ever told you the word circle.
+
+95
+00:13:37,036 --> 00:13:45,820
+So here is a question. If stacking straight lines only gives a straight line, is the real hero of deep learning the layers, or the bends?
+
+96
+00:13:46,120 --> 00:13:51,976
+In part four, we teach networks to see pictures, with sliding filters called convolutions.
+
+97
+00:13:52,276 --> 00:13:54,532
+Robot: Am I conscious yet?
+
+98
+00:13:54,732 --> 00:13:58,116
+Teacher: No. But you can do a forward pass by hand!
+
+99
+00:13:58,316 --> 00:14:00,188
+Robot: I'll take it.

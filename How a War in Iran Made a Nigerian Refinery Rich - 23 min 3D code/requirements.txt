@@ -1,0 +1,4 @@
+numpy
+pycairo
+opencv-python-headless
+edge-tts

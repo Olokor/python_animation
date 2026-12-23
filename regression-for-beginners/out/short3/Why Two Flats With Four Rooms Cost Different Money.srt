@@ -1,0 +1,67 @@
+1
+00:00:00,400 --> 00:00:10,432
+Robot: Two flats. Both have four rooms. One costs seven hundred, the other costs one thousand. Why?
+
+2
+00:00:10,682 --> 00:00:14,522
+Teacher: Because a price is really a bill. Let me show you.
+
+3
+00:00:14,772 --> 00:00:22,140
+Teacher: Because rooms are not the only thing that matters. One flat is close to the city centre. The other is far away.
+
+4
+00:00:22,420 --> 00:00:29,476
+Teacher: So we give the machine two clues. The rooms, and the distance. And every clue gets its own price tag.
+
+5
+00:00:29,756 --> 00:00:42,067
+Think of a restaurant bill. Every item has a price. You multiply the price by how many you had, and then you add it all up. This model does the same thing.
+
+6
+00:00:42,618 --> 00:00:52,218
+Teacher: Here's what the machine learned. Every flat starts at three hundred. Every room adds two hundred. And every kilometre from the centre takes away fifty.
+
+7
+00:00:52,498 --> 00:00:57,394
+Robot: Takes away? So the price tag is minus fifty?
+
+8
+00:00:57,674 --> 00:01:04,898
+Teacher: Yes. A minus only means this. More kilometres, less rent. Living far away is cheaper.
+
+9
+00:01:05,178 --> 00:01:09,858
+Teacher: Now you write the bill. Four rooms, and eight kilometres from the centre.
+
+10
+00:01:10,138 --> 00:01:14,914
+Robot: Four rooms, at two hundred each. Eight hundred.
+
+11
+00:01:15,194 --> 00:01:20,834
+Robot: Eight kilometres, at minus fifty each. Minus four hundred.
+
+12
+00:01:21,114 --> 00:01:27,594
+Robot: Three hundred, plus eight hundred, minus four hundred. Seven hundred dollars!
+
+13
+00:01:27,874 --> 00:01:32,674
+Teacher: And the other flat? Four rooms as well, but only two kilometres away.
+
+14
+00:01:32,954 --> 00:01:41,138
+Robot: This time I only lose one hundred. So it costs one thousand dollars. Mystery solved!
+
+15
+00:01:41,688 --> 00:01:57,528
+This is multiple linear regression. Multiple just means more than one clue. Ten clues, ten price tags. And the machine finds them the same way as before. Guess, measure the miss, and adjust.
+
+16
+00:01:57,808 --> 00:02:01,528
+Robot: So the A I is just a very fast waiter.
+
+17
+00:02:01,778 --> 00:02:06,457
+Teacher: For the Python code and the other models, watch the full lesson on The Code Artist!

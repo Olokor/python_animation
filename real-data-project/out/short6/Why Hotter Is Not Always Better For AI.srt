@@ -1,0 +1,59 @@
+1
+00:00:00,400 --> 00:00:05,488
+Robot: My A I says that at sixty degrees, the whole city goes cycling!
+
+2
+00:00:05,738 --> 00:00:10,442
+Teacher: Because it only thinks in straight lines. One small trick fixes that.
+
+3
+00:00:10,692 --> 00:00:19,451
+Teacher: Every dot here is one real day. Further right is warmer. Higher up means more bike rides. The dots climb, and then they stop.
+
+4
+00:00:19,701 --> 00:00:29,326
+Teacher: But a straight line can't know that. A line that climbs, climbs forever. Thirty five degrees, more rides. Forty five degrees, even more.
+
+5
+00:00:29,605 --> 00:00:35,317
+Teacher: So we need a bend. One force that lifts you up, and one force that pulls you down later.
+
+6
+00:00:35,597 --> 00:00:50,717
+Teacher: The lift is easy. Every degree adds rides. For the pull, we take the degrees, and multiply them by themselves. Ten times ten is one hundred. Twenty times twenty is four hundred. Thirty times thirty is nine hundred.
+
+7
+00:00:50,997 --> 00:00:54,669
+Robot: It starts small, and then it gets huge!
+
+8
+00:00:54,949 --> 00:01:06,349
+Teacher: And that's what we want from a pull. Here are the machine's tags, rounded. The lift is two hundred and ninety for every degree. And the pull takes away six, times degrees times degrees.
+
+9
+00:01:06,949 --> 00:01:17,341
+Robot: Ten degrees. The lift is two thousand nine hundred. The pull is six hundred. That leaves two thousand three hundred.
+
+10
+00:01:17,621 --> 00:01:31,013
+Robot: Twenty degrees. The lift is five thousand eight hundred. The pull is two thousand four hundred. That leaves three thousand four hundred. Still climbing!
+
+11
+00:01:31,293 --> 00:01:44,733
+Robot: Thirty degrees. The lift is eight thousand seven hundred. The pull is five thousand four hundred. That leaves three thousand three hundred. It went down!
+
+12
+00:01:45,333 --> 00:02:00,093
+So the hill has a top. The machine puts it between twenty three and twenty four degrees. That's T-shirt weather, but you don't melt. Nobody told the machine. It found that in the data.
+
+13
+00:02:00,373 --> 00:02:07,981
+Teacher: This is polynomial regression. It's a big name for a small trick. A clue times itself becomes an extra clue.
+
+14
+00:02:08,581 --> 00:02:12,973
+Robot: A big scary name, and it's just degrees times degrees.
+
+15
+00:02:13,223 --> 00:02:17,831
+Teacher: To build the whole project with us, watch the full video on The Code Artist!

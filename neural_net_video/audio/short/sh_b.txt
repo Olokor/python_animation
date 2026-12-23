@@ -1,0 +1,1 @@
+Two inputs. The dot is red when exactly one is on, and blue when both match.

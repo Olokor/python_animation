@@ -1,0 +1,1 @@
+The math of that loop is quietly powerful. Say one attempt succeeds forty percent of the time. With tests to check each try, five attempts succeed about ninety two percent of the time.

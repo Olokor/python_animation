@@ -1,0 +1,79 @@
+1
+00:00:00,400 --> 00:00:10,216
+Robot: I was wrong by two hundred. Then by one hundred. Then by sixty seven. And nobody told me the answer!
+
+2
+00:00:10,466 --> 00:00:13,994
+Teacher: That is machine learning. Let's do it by hand.
+
+3
+00:00:14,244 --> 00:00:24,060
+Teacher: Here are three flats. One room costs two hundred. Two rooms, four hundred. Three rooms, five hundred. We want a line that guesses the rent.
+
+4
+00:00:24,310 --> 00:00:31,678
+Teacher: A line needs two numbers. A start, and a step for every room you add. But which start, and which step?
+
+5
+00:00:31,928 --> 00:00:38,720
+Teacher: Nobody tells the machine. So it does what you would do. It tries something, and checks how wrong it was.
+
+6
+00:00:39,000 --> 00:00:46,008
+Teacher: First try. Start at one hundred, with steps of one hundred. Now compare your guesses with the real rents.
+
+7
+00:00:46,288 --> 00:00:54,424
+Robot: One room. I guess two hundred. The real rent is two hundred. Perfect!
+
+8
+00:00:54,704 --> 00:01:02,648
+Robot: Two rooms. I guess three hundred, but it's really four hundred. I missed by one hundred.
+
+9
+00:01:02,928 --> 00:01:11,328
+Robot: Three rooms. I guess four hundred, but it's really five hundred. I missed by one hundred again.
+
+10
+00:01:11,608 --> 00:01:13,480
+Teacher: Add up your misses.
+
+11
+00:01:13,760 --> 00:01:17,335
+Robot: Two hundred. Is that bad?
+
+12
+00:01:17,615 --> 00:01:27,215
+Teacher: It's a score, like in golf. Lower is better. So let's beat it. Your guesses were too low, so take bigger steps. One hundred and fifty.
+
+13
+00:01:27,495 --> 00:01:36,351
+Robot: Now I guess two hundred and fifty, four hundred, and five hundred and fifty. I miss by fifty, zero, and fifty.
+
+14
+00:01:36,631 --> 00:01:38,503
+Teacher: So the total is?
+
+15
+00:01:38,783 --> 00:01:45,023
+Robot: One hundred! It was two hundred before. I'm getting better!
+
+16
+00:01:45,303 --> 00:01:54,495
+Teacher: You are. But look. Now the line is too high at both ends. So keep the steps, and lower the start, from one hundred to sixty seven.
+
+17
+00:01:54,775 --> 00:02:03,631
+Robot: I miss by seventeen, thirty three, and seventeen. That's sixty seven in total. My best score!
+
+18
+00:02:04,181 --> 00:02:19,949
+Right. And that's all learning is. Guess. Measure the miss. Change the numbers a little. Keep what helps. The machine repeats this until nothing helps any more.
+
+19
+00:02:20,500 --> 00:02:24,867
+Robot: So learning is just being wrong, a little less each time.
+
+20
+00:02:25,117 --> 00:02:31,045
+Teacher: Exactly. For the Python code and the other models, watch the full lesson on The Code Artist!

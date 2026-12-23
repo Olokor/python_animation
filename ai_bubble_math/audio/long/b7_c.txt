@@ -1,0 +1,1 @@
+And losses are not symmetric. To recover from a loss, you need a gain of one divided by one minus the loss, minus one. A ten percent loss needs eleven percent back. A fifty percent loss needs one hundred.

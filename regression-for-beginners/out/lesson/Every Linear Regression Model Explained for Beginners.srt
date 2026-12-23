@@ -1,0 +1,723 @@
+1
+00:00:00,400 --> 00:00:04,000
+Robot: I can guess the rent of a flat I have never seen!
+
+2
+00:00:04,420 --> 00:00:06,964
+Teacher: Wonderful. How does it work?
+
+3
+00:00:07,384 --> 00:00:11,320
+Robot: No idea. I just press the button.
+
+4
+00:00:12,339 --> 00:00:20,019
+Teacher: Then today we open the box. You don't need any maths background. If you can add and multiply, you can follow all of this.
+
+5
+00:00:20,439 --> 00:00:37,719
+You'll meet six models. Simple, multiple and polynomial regression learn a pattern. Ridge, Lasso and Elastic Net keep that pattern under control. Don't worry about the names. Each one is a small step from the one before.
+
+6
+00:00:40,339 --> 00:00:50,539
+Teacher: You're looking for a flat. So you ask three neighbours what they pay. One room, two hundred dollars. Two rooms, four hundred. Three rooms, five hundred.
+
+7
+00:00:50,959 --> 00:00:56,455
+Robot: But I want four rooms. Nobody here has four rooms!
+
+8
+00:00:56,875 --> 00:01:04,843
+Teacher: So you have to guess. Let's put the neighbours on a chart. Further right means more rooms. Higher up means more rent.
+
+9
+00:01:05,263 --> 00:01:08,335
+Robot: The dots climb, like stairs.
+
+10
+00:01:08,756 --> 00:01:15,331
+Teacher: Good eye. So draw one straight line through them, and keep going. Now read the line at four rooms.
+
+11
+00:01:15,751 --> 00:01:19,039
+Robot: About six hundred and seventy dollars!
+
+12
+00:01:19,459 --> 00:01:29,419
+That is regression. The word sounds scary, but it only means this. Use the examples you have, to guess a number you don't have.
+
+13
+00:01:30,439 --> 00:01:40,759
+Teacher: Now, how do you describe a line to a computer? You only need two numbers. The first is the start. That's the height where the line begins, before you add any rooms.
+
+14
+00:01:41,179 --> 00:01:45,955
+Teacher: The second is the step. That's how much the rent goes up when you add one room.
+
+15
+00:01:46,375 --> 00:01:50,647
+Robot: So my guess is the start, plus one step for every room?
+
+16
+00:01:51,067 --> 00:01:59,683
+Teacher: Exactly. In our line, the start is sixty seven, and every step is one hundred and fifty. So what do you guess for four rooms?
+
+17
+00:02:00,103 --> 00:02:10,711
+Robot: Sixty seven to start. Then four steps of one hundred and fifty. Six hundred and sixty seven! The same as on the chart!
+
+18
+00:02:11,131 --> 00:02:18,907
+In books, the step is called the weight, and the start is called the bias. Same things, fancier names.
+
+19
+00:02:21,527 --> 00:02:31,007
+Teacher: But where did those two numbers come from? Nobody gave them to the machine. So it does what you would do. It tries something, and checks how wrong it was.
+
+20
+00:02:31,427 --> 00:02:38,435
+Teacher: First try. Start at one hundred, with steps of one hundred. Now compare your guesses with the real rents.
+
+21
+00:02:38,855 --> 00:02:46,991
+Robot: One room. I guess two hundred. The real rent is two hundred. Perfect!
+
+22
+00:02:47,411 --> 00:02:55,355
+Robot: Two rooms. I guess three hundred, but it's really four hundred. I missed by one hundred.
+
+23
+00:02:55,775 --> 00:03:04,175
+Robot: Three rooms. I guess four hundred, but it's really five hundred. I missed by one hundred again.
+
+24
+00:03:04,595 --> 00:03:06,467
+Teacher: Add up your misses.
+
+25
+00:03:06,887 --> 00:03:10,463
+Robot: Two hundred. Is that bad?
+
+26
+00:03:10,883 --> 00:03:20,483
+Teacher: It's a score, like in golf. Lower is better. So let's beat it. Your guesses were too low, so take bigger steps. One hundred and fifty.
+
+27
+00:03:20,903 --> 00:03:29,759
+Robot: Now I guess two hundred and fifty, four hundred, and five hundred and fifty. I miss by fifty, zero, and fifty.
+
+28
+00:03:30,180 --> 00:03:32,052
+Teacher: So the total is?
+
+29
+00:03:32,472 --> 00:03:38,712
+Robot: One hundred! It was two hundred before. I'm getting better!
+
+30
+00:03:39,132 --> 00:03:48,324
+Teacher: You are. But look. Now the line is too high at both ends. So keep the steps, and lower the start, from one hundred to sixty seven.
+
+31
+00:03:48,743 --> 00:03:57,599
+Robot: I miss by seventeen, thirty three, and seventeen. That's sixty seven in total. My best score!
+
+32
+00:03:58,620 --> 00:04:09,587
+Teacher: One small detail. The machine multiplies each miss by itself before it adds them up. So a miss of two counts as four. But a miss of ten counts as one hundred.
+
+33
+00:04:10,008 --> 00:04:14,400
+Robot: So one big mistake is much worse than a few small ones.
+
+34
+00:04:14,820 --> 00:04:30,588
+Right. And that's all learning is. Guess. Measure the miss. Change the numbers a little. Keep what helps. The machine repeats this until nothing helps any more.
+
+35
+00:04:31,608 --> 00:04:53,160
+In Python, it's only a few lines. Here are the rooms. Here are the rents. Then we make a model, and tell it to fit. Fit means, go and learn. It prints the step, one hundred and fifty, and the start, about sixty seven. Then we ask about four rooms.
+
+36
+00:04:53,579 --> 00:04:59,603
+Robot: Six hundred and sixty seven dollars. For a flat nobody told me about!
+
+37
+00:05:00,024 --> 00:05:06,096
+One clue, and one straight line. That's called simple linear regression.
+
+38
+00:05:08,716 --> 00:05:14,379
+Robot: My line misses by sixty seven dollars in total. Is that good?
+
+39
+00:05:14,800 --> 00:05:22,120
+Teacher: Compare it with somebody lazy. Somebody who never looks at the rooms. Whatever you ask, they say the average rent.
+
+40
+00:05:22,540 --> 00:05:31,036
+Robot: One room? Three hundred and sixty seven. A castle? Three hundred and sixty seven.
+
+41
+00:05:31,456 --> 00:05:42,616
+The lazy guesser misses by three hundred and thirty three in total. Our line misses by sixty seven. So looking at the rooms removed most of the mistake.
+
+42
+00:05:43,036 --> 00:05:54,148
+Teacher: People turn this comparison into one score, called R squared. One means perfect. Zero means you're no better than the lazy guesser. Our line gets zero point nine six.
+
+43
+00:05:54,567 --> 00:05:58,839
+Robot: Almost one! That goes on my fridge.
+
+44
+00:05:59,859 --> 00:06:09,291
+Teacher: One warning. Always look at your data first. Imagine a fourth neighbour. Three rooms, but the rent is two thousand, because the taps are made of gold.
+
+45
+00:06:09,711 --> 00:06:15,399
+Robot: My line jumped! Now it thinks every big flat has gold taps!
+
+46
+00:06:15,819 --> 00:06:34,587
+Remember, the machine hates one big miss more than many small ones. So it moves the whole line, just to please one strange flat. A point like that is called an outlier. If it's a typing mistake, fix it. If it's real, ask yourself if it belongs with the others.
+
+47
+00:06:37,207 --> 00:06:49,375
+Robot: I have a problem. Two flats, both with four rooms. One costs seven hundred, and the other costs one thousand. My line can't explain that!
+
+48
+00:06:49,795 --> 00:06:57,163
+Teacher: Because rooms are not the only thing that matters. One flat is close to the city centre. The other is far away.
+
+49
+00:06:57,584 --> 00:07:04,639
+Teacher: So we give the machine two clues. The rooms, and the distance. And every clue gets its own price tag.
+
+50
+00:07:05,060 --> 00:07:17,372
+Think of a restaurant bill. Every item has a price. You multiply the price by how many you had, and then you add it all up. This model does the same thing.
+
+51
+00:07:18,391 --> 00:07:27,992
+Teacher: Here's what the machine learned. Every flat starts at three hundred. Every room adds two hundred. And every kilometre from the centre takes away fifty.
+
+52
+00:07:28,411 --> 00:07:33,307
+Robot: Takes away? So the price tag is minus fifty?
+
+53
+00:07:33,727 --> 00:07:40,951
+Teacher: Yes. A minus only means this. More kilometres, less rent. Living far away is cheaper.
+
+54
+00:07:41,371 --> 00:07:46,051
+Teacher: Now you write the bill. Four rooms, and eight kilometres from the centre.
+
+55
+00:07:46,471 --> 00:07:51,247
+Robot: Four rooms, at two hundred each. Eight hundred.
+
+56
+00:07:51,668 --> 00:07:57,307
+Robot: Eight kilometres, at minus fifty each. Minus four hundred.
+
+57
+00:07:57,728 --> 00:08:04,208
+Robot: Three hundred, plus eight hundred, minus four hundred. Seven hundred dollars!
+
+58
+00:08:04,627 --> 00:08:09,427
+Teacher: And the other flat? Four rooms as well, but only two kilometres away.
+
+59
+00:08:09,848 --> 00:08:18,032
+Robot: This time I only lose one hundred. So it costs one thousand dollars. Mystery solved!
+
+60
+00:08:19,052 --> 00:08:34,892
+This is multiple linear regression. Multiple just means more than one clue. Ten clues, ten price tags. And the machine finds them the same way as before. Guess, measure the miss, and adjust.
+
+61
+00:08:35,312 --> 00:08:45,584
+Teacher: Careful with one thing. A price tag tells you what happens when you change one clue, and keep the others the same. One more room, at the same distance, is two hundred more.
+
+62
+00:08:46,604 --> 00:09:01,772
+In Python, one thing changes. Every flat now has two numbers, the rooms and the distance. The machine prints two price tags, and the start. And for four rooms at eight kilometres, it says seven hundred.
+
+63
+00:09:04,392 --> 00:09:12,552
+Teacher: Not everything climbs in a straight line. Robot, let's measure your focus, from zero to five. You've had no coffee yet.
+
+64
+00:09:12,972 --> 00:09:17,172
+Robot: One out of five. What is a word?
+
+65
+00:09:17,592 --> 00:09:19,464
+Teacher: Two cups.
+
+66
+00:09:19,884 --> 00:09:24,708
+Robot: Five out of five! I can see through time!
+
+67
+00:09:25,128 --> 00:09:27,000
+Teacher: And four cups?
+
+68
+00:09:27,420 --> 00:09:34,020
+Robot: One out of five. I can hear colours. Who is shaking the room?
+
+69
+00:09:35,040 --> 00:09:45,288
+Teacher: Let's put you on a chart. No coffee, one. One cup, four. Two cups, five. Three cups, four again. Four cups, back down to one.
+
+70
+00:09:45,708 --> 00:09:50,148
+Robot: It goes up, and then down. Like a hill.
+
+71
+00:09:50,568 --> 00:09:53,256
+Teacher: Now try to draw a straight line through a hill.
+
+72
+00:09:53,676 --> 00:09:58,908
+Robot: The best I can do is flat. It says coffee does nothing!
+
+73
+00:09:59,328 --> 00:10:08,160
+Teacher: The line isn't stupid. It just can't bend. So we need two forces. One that lifts you up, and one that pulls you back down later.
+
+74
+00:10:08,580 --> 00:10:25,404
+Teacher: The lift is easy. Every cup gives you four points. For the pull, here's the trick. Take the cups, and multiply them by themselves. One times one is one. Two times two is four. Three times three is nine. Four times four is sixteen.
+
+75
+00:10:25,824 --> 00:10:29,568
+Robot: It starts tiny, and then it gets huge!
+
+76
+00:10:29,988 --> 00:10:38,964
+Teacher: And that's exactly what we want from a pull. Weak at first, strong later. So your focus starts at one, we add the lift, and we take away the pull.
+
+77
+00:10:39,984 --> 00:10:46,272
+Robot: One cup. One, plus four, minus one. Four!
+
+78
+00:10:46,692 --> 00:10:53,148
+Robot: Two cups. One, plus eight, minus four. Five!
+
+79
+00:10:53,568 --> 00:11:00,144
+Robot: Three cups. One, plus twelve, minus nine. Four!
+
+80
+00:11:00,564 --> 00:11:10,716
+Robot: Four cups. One, plus sixteen, minus sixteen. Back to one. The coffee took back everything it gave me!
+
+81
+00:11:11,736 --> 00:11:21,408
+So at first the lift wins, and the curve goes up. Later the pull wins, and the curve comes down. That's how you build a bend.
+
+82
+00:11:21,828 --> 00:11:34,212
+This is called polynomial regression. It's a big name for a small trick. Take a clue you already have, multiply it by itself, and use the answer as an extra clue.
+
+83
+00:11:35,232 --> 00:11:50,040
+In Python, polynomial features makes that extra clue for us. The two means, go up to cups times cups. After that, it's the same model as before. And for three cups, it says four.
+
+84
+00:11:52,660 --> 00:11:59,836
+Robot: If one bend is good, then more bends must be better! Give me the bendiest curve you have!
+
+85
+00:12:00,256 --> 00:12:08,392
+Teacher: All right. Here are ten people. They told us how much coffee they had, and how focused they were. And here's your bendy curve.
+
+86
+00:12:08,812 --> 00:12:15,628
+Robot: It touches every single dot! Zero mistakes! I'm a genius!
+
+87
+00:12:16,048 --> 00:12:19,096
+Teacher: And here's the simple curve, with only one bend.
+
+88
+00:12:19,516 --> 00:12:24,316
+Robot: It misses nearly everybody by a little bit. Loser.
+
+89
+00:12:25,336 --> 00:12:34,336
+Teacher: Then let's ask both of them something new. Somebody drinks four cups. How focused are they? Remember, the scale goes from zero to five.
+
+90
+00:12:34,756 --> 00:12:40,492
+Robot: The simple curve says about one. And mine says... minus ten.
+
+91
+00:12:40,912 --> 00:12:43,600
+Teacher: Minus ten. Out of five.
+
+92
+00:12:44,019 --> 00:12:47,115
+Robot: I would like to be retrained, please.
+
+93
+00:12:48,135 --> 00:13:06,711
+What went wrong? Picture two students before an exam. The first one understands the lesson. The second one memorises the answers from last year. On last year's questions, the second student is perfect. But then the questions change.
+
+94
+00:13:07,131 --> 00:13:10,011
+Robot: And the second student cries.
+
+95
+00:13:10,431 --> 00:13:21,543
+Your bendy curve is the second student. It didn't learn how coffee works. It memorised ten people. This is called overfitting.
+
+96
+00:13:22,563 --> 00:13:30,627
+Teacher: So never judge a model on the examples it learned from. Hide some examples, and test it on those. Here are thirty new people.
+
+97
+00:13:31,047 --> 00:13:42,015
+Robot: On average, the simple curve misses by zero point four. The bendy one misses by one point four. That's more than three times worse!
+
+98
+00:13:42,435 --> 00:13:48,027
+Teacher: Perfect on the old questions. Terrible on the new ones. That's how you catch it.
+
+99
+00:13:50,647 --> 00:13:57,583
+Teacher: So how do we stop a curve from going wild? Let's look inside. These are the numbers each curve uses.
+
+100
+00:13:58,003 --> 00:14:04,147
+Robot: The simple curve uses about four, and minus one. Nice and small.
+
+101
+00:14:04,567 --> 00:14:11,407
+Robot: And mine uses one thousand five hundred! And minus one thousand three hundred!
+
+102
+00:14:11,827 --> 00:14:21,835
+Teacher: There's our clue. To swing up and down through every dot, a curve needs huge numbers. Wild curve, huge numbers. Calm curve, small numbers.
+
+103
+00:14:22,255 --> 00:14:25,183
+Robot: So let's ban huge numbers!
+
+104
+00:14:25,603 --> 00:14:29,947
+Teacher: Almost. We don't ban them. We make them expensive.
+
+105
+00:14:30,967 --> 00:14:35,815
+Teacher: It's like walking a dog on a stretchy leash. The dog is allowed to run.
+
+106
+00:14:36,235 --> 00:14:43,027
+It can run towards the data. But the further it goes, the harder the leash pulls it back.
+
+107
+00:14:43,447 --> 00:14:45,703
+Robot: And the dog is the number?
+
+108
+00:14:46,123 --> 00:14:57,547
+Teacher: The dog is the number. Staying close to zero is almost free. A little stretch costs a little. But a long stretch costs a lot. And we decide how strong the leash is.
+
+109
+00:14:58,567 --> 00:15:05,791
+Teacher: So we change the score. Before, it was only the misses. Now it's the misses, plus a fee for big numbers.
+
+110
+00:15:06,211 --> 00:15:12,715
+Teacher: The fee is easy. Take each number, and multiply it by itself. What does the simple curve pay?
+
+111
+00:15:13,135 --> 00:15:20,863
+Robot: Four times four is sixteen. And one times one is one. So about seventeen.
+
+112
+00:15:21,283 --> 00:15:23,155
+Teacher: And the bendy curve?
+
+113
+00:15:23,575 --> 00:15:26,071
+Robot: More than five million!
+
+114
+00:15:26,491 --> 00:15:35,275
+Teacher: We don't need the whole fee. One hundredth of it is enough. So divide both fees by one hundred, and add the misses. Who wins now?
+
+115
+00:15:35,695 --> 00:15:46,447
+Robot: The simple curve pays zero point four. Mine pays fifty six thousand. I lose. I really, really lose.
+
+116
+00:15:47,467 --> 00:16:05,227
+Look at what just happened. Before the fee, the bendy curve won, because it had zero misses. With the fee, the simple curve wins easily. The machine can still use a big number, but only if it's worth the price. This is Ridge regression.
+
+117
+00:16:06,247 --> 00:16:20,527
+Teacher: And that one hundredth is a knob you can turn. At zero, there's no fee, and the curve goes wild. Turn it up a little, and the curve calms down. Turn it up much too far, and every number gets squashed, until the curve is nearly flat.
+
+118
+00:16:20,947 --> 00:16:24,860
+Robot: Not too loose. Not too tight.
+
+119
+00:16:25,879 --> 00:16:43,255
+In books, this knob is called lambda. In Python, it's called alpha. And in the code, Ridge is just one new word. We kept all nine bends. But now, for four cups, the answer is about zero point five, and not minus ten.
+
+120
+00:16:43,676 --> 00:16:49,028
+Robot: Tired and shaky. Finally, something I can believe!
+
+121
+00:16:51,648 --> 00:17:04,248
+Teacher: New problem. Here are ten clues about a flat. Rooms, distance and floor really matter. The other seven are junk. The owner's shoe size. A lucky number. The pigeons on the roof.
+
+122
+00:17:04,668 --> 00:17:08,028
+Robot: I counted those pigeons for three days.
+
+123
+00:17:08,448 --> 00:17:18,360
+Teacher: Let's see if the machine can tell. This is plain regression. Every bar is the price tag of one clue. Green clues matter. Red clues are junk.
+
+124
+00:17:18,780 --> 00:17:23,388
+Robot: It gave a price to everything! Even the pigeons!
+
+125
+00:17:23,808 --> 00:17:29,712
+Teacher: Now Ridge. It charges a fee for every price tag, and the fee is the number times itself.
+
+126
+00:17:30,132 --> 00:17:34,836
+Robot: Most bars got shorter. But the junk is still there.
+
+127
+00:17:35,256 --> 00:17:42,360
+Teacher: So we want a model that's brave enough to say, this clue is worth nothing. Throw it out. That's the Lasso.
+
+128
+00:17:43,380 --> 00:17:47,676
+Robot: Yee ha! Come here, lucky number!
+
+129
+00:17:48,096 --> 00:17:58,872
+Lasso ropes in the clues that don't help, and pulls them down to zero. Not small. Exactly zero. They leave the model.
+
+130
+00:17:59,292 --> 00:18:01,668
+Robot: Goodbye, pigeons.
+
+131
+00:18:02,688 --> 00:18:06,888
+Robot: But why can Lasso throw things out, when Ridge can't?
+
+132
+00:18:07,307 --> 00:18:18,731
+Teacher: Because of the fee. Say the shoe size gets a tiny price tag. Zero point one. And say that, by pure luck, it helps a little. It saves us two cents of mistakes.
+
+133
+00:18:19,152 --> 00:18:23,231
+Teacher: What does Ridge charge? Remember, the number times itself.
+
+134
+00:18:23,652 --> 00:18:29,963
+Robot: Zero point one, times zero point one. That's only one cent!
+
+135
+00:18:30,384 --> 00:18:34,319
+Teacher: It saves two cents, and costs one. Do you keep it?
+
+136
+00:18:34,740 --> 00:18:39,683
+Robot: Sure, I make a profit. The shoe size stays.
+
+137
+00:18:40,104 --> 00:18:48,048
+Teacher: Now Lasso. Its fee is even simpler. It charges the number itself. Zero point one costs ten cents.
+
+138
+00:18:48,468 --> 00:18:55,596
+Robot: Save two cents, and pay ten? No way. The shoe size is out!
+
+139
+00:18:56,016 --> 00:19:11,903
+That's the whole difference. For Ridge, a tiny number is almost free, so junk can hide. For Lasso, even a tiny number has to earn its place. If a clue doesn't help enough, its price tag becomes exactly zero.
+
+140
+00:19:12,923 --> 00:19:16,475
+Teacher: So here are our ten clues again, this time with Lasso.
+
+141
+00:19:16,895 --> 00:19:25,008
+Robot: Rooms, distance, floor. And seven zeros! It found the junk by itself!
+
+142
+00:19:25,427 --> 00:19:38,051
+It also misses by less than plain regression on four hundred new flats. Real data is rarely this tidy. But a model with three clues is much easier to explain than a model with ten.
+
+143
+00:19:39,071 --> 00:19:47,351
+In Python, we change one word again. Then we count the price tags that are not zero. Three.
+
+144
+00:19:49,971 --> 00:20:00,387
+Teacher: Lasso has one weakness. Twins. Imagine two clues that say almost the same thing. The size of a flat in square metres, and its size in square feet.
+
+145
+00:20:00,807 --> 00:20:04,239
+Robot: That's one clue, wearing two hats.
+
+146
+00:20:04,659 --> 00:20:14,427
+Teacher: Right. Together, they deserve a price tag of two. They could share it, one each. Or one twin could take it all. Let's see what Ridge charges.
+
+147
+00:20:14,847 --> 00:20:27,711
+Robot: If they share, one times one, plus one times one. Two. If one takes it all, two times two. Four! Sharing is cheaper!
+
+148
+00:20:28,132 --> 00:20:33,556
+Teacher: So with Ridge, the twins share. Now Lasso. It only adds the numbers.
+
+149
+00:20:33,976 --> 00:20:42,976
+Robot: If they share, one plus one. Two. If one takes it all, two. It's the same price!
+
+150
+00:20:43,396 --> 00:20:52,708
+Teacher: So Lasso doesn't care. It usually keeps one twin, and throws out the other. And if the data changes a little, it might throw out the other one instead.
+
+151
+00:20:53,128 --> 00:20:56,296
+Robot: That poor twin didn't do anything wrong!
+
+152
+00:20:56,716 --> 00:21:02,164
+Teacher: And that's the danger. You'd think that clue was useless. It was only unlucky.
+
+153
+00:21:03,184 --> 00:21:12,232
+Teacher: So let's charge both fees at once. The Lasso fee throws out the junk. The Ridge fee makes the twins share. And that's Elastic Net.
+
+154
+00:21:12,652 --> 00:21:26,044
+Here's the real result. With Lasso, the twins get one point seven, and zero. With Elastic Net, they get zero point eight six each. Nobody is thrown out by accident.
+
+155
+00:21:27,064 --> 00:21:42,808
+In Python, there are two knobs. Alpha says how big the fees are. And l one ratio is the mix. One is all Lasso. Zero is all Ridge. A half is half and half.
+
+156
+00:21:43,228 --> 00:21:49,276
+Robot: One fee to clean up. One fee to share. I like it.
+
+157
+00:21:51,896 --> 00:21:58,760
+Robot: Who decides how big the fee is? Can I pick seven? I like seven.
+
+158
+00:21:59,180 --> 00:22:09,140
+Teacher: Don't pick. Test. It's like a practice exam. Cut your examples into five piles. Learn from four of them, and check yourself on the fifth.
+
+159
+00:22:09,560 --> 00:22:17,480
+Teacher: Then swap, so another pile is the checker. Do it five times, until every pile had a turn. Then take the average miss.
+
+160
+00:22:17,900 --> 00:22:35,444
+Do that for every setting of the knob, and keep the one with the smallest miss. Here are our ten clues, with Lasso. Too low, and the junk gets in. Too high, and it throws out good clues. The best setting here is zero point three.
+
+161
+00:22:35,864 --> 00:22:43,184
+Teacher: This is called cross validation. And there's one more habit to learn. Put all your clues on the same scale first.
+
+162
+00:22:43,604 --> 00:22:45,476
+Robot: Why?
+
+163
+00:22:45,896 --> 00:22:59,144
+Teacher: Because the fee only looks at the size of the price tag. Fifty dollars less per kilometre is the same as five cents less per metre. Same city, same rent, but a much smaller number. So the fee wouldn't be fair.
+
+164
+00:22:59,564 --> 00:23:11,468
+Python can do both jobs. Standard scaler puts the clues on the same scale. LassoCV tries many knob settings, tests each one, and keeps the best.
+
+165
+00:23:14,087 --> 00:23:20,759
+Teacher: Let's see what you remember. Try to answer before the robot does. One clue, and the dots look straight.
+
+166
+00:23:21,180 --> 00:23:23,388
+Robot: Simple regression!
+
+167
+00:23:23,807 --> 00:23:25,680
+Teacher: Several clues.
+
+168
+00:23:26,099 --> 00:23:28,355
+Robot: Multiple regression!
+
+169
+00:23:28,775 --> 00:23:30,647
+Teacher: The dots make a hill.
+
+170
+00:23:31,067 --> 00:23:37,139
+Robot: Polynomial! But not too many bends. I've learned.
+
+171
+00:23:37,559 --> 00:23:40,991
+Teacher: All the clues are useful, but the numbers are going wild.
+
+172
+00:23:41,411 --> 00:23:44,675
+Robot: Ridge! Charge them!
+
+173
+00:23:45,095 --> 00:23:48,071
+Teacher: Lots of clues, and you think most of them are junk.
+
+174
+00:23:48,491 --> 00:23:51,611
+Robot: Lasso. Yee ha.
+
+175
+00:23:52,031 --> 00:23:54,407
+Teacher: Lots of junk, and some twins.
+
+176
+00:23:54,827 --> 00:23:56,915
+Robot: Elastic Net!
+
+177
+00:23:59,535 --> 00:24:23,391
+Here's everything on one board. Simple regression is one clue, and one line. Multiple gives every clue its own price tag. Polynomial multiplies a clue by itself, to make a bend. Ridge charges a fee for big numbers, to keep things calm. Lasso's fee throws out the junk. And Elastic Net uses both.
+
+178
+00:24:23,811 --> 00:24:29,739
+Teacher: And all six of them learn the same way. Guess. Measure the miss. Adjust.
+
+179
+00:24:30,159 --> 00:24:47,631
+Now it's your turn. A flat starts at three hundred. Every room adds two hundred. Every kilometre takes away fifty. What's the rent for three rooms, four kilometres from the centre? Write your answer in the comments.
+
+180
+00:24:48,051 --> 00:24:50,211
+Robot: Am I conscious yet?
+
+181
+00:24:50,631 --> 00:24:54,039
+Teacher: You asked good questions today. That's close.

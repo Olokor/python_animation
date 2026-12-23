@@ -1,0 +1,1 @@
+That assumes the attempts are independent, and that the tests can tell right from wrong. Real life is messier. But the shape of the curve is the point.

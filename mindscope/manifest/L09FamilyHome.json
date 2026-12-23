@@ -1,0 +1,63 @@
+{
+  "scene": "L09FamilyHome",
+  "fps": 30.0,
+  "duration": 90.1,
+  "beats": [
+    {
+      "id": "j01",
+      "text": "Lesson nine. The myth of the family home.",
+      "start": 0.0,
+      "end": 3.5667,
+      "planned": 3.587
+    },
+    {
+      "id": "j02",
+      "text": "Alex buys a house. Big moment. Biggest purchase of his life.",
+      "start": 3.5667,
+      "end": 8.3,
+      "planned": 4.764
+    },
+    {
+      "id": "j03",
+      "text": "And this is where Kiyosaki says something that made a lot of people angry. Your house, he says, is not an asset.",
+      "start": 8.3,
+      "end": 17.3667,
+      "planned": 9.077
+    },
+    {
+      "id": "j04",
+      "text": "By the pocket test, he has a point. Every month, the mortgage, property tax, insurance, repairs. Over sixteen hundred dollars out.",
+      "start": 17.3667,
+      "end": 26.8333,
+      "planned": 8.685
+    },
+    {
+      "id": "j05",
+      "text": "But that's not the whole picture. Alex would pay rent somewhere anyway. Part of each payment builds equity. And a home gives you something a spreadsheet can't measure. Stability.",
+      "start": 26.8333,
+      "end": 38.6333,
+      "planned": 11.823
+    },
+    {
+      "id": "j06",
+      "text": "Now the house next door, bought as an investment. A tenant pays sixteen fifty.",
+      "start": 38.6333,
+      "end": 44.5667,
+      "planned": 5.94
+    },
+    {
+      "id": "j07",
+      "text": "Take away the mortgage, tax, insurance, maintenance and a vacancy allowance. What's left is about a hundred and twenty a month. Not huge. But it pays its owner instead of the other way round.",
+      "start": 44.5667,
+      "end": 58.3333,
+      "planned": 13.783
+    },
+    {
+      "id": "j08",
+      "text": "So the honest answer isn't home good or home bad. A home is shelter first, and you judge it by stability and by what it costs compared to renting. An investment property is a business, and you judge it by cash flow, risk, and returns. And if a rental's numbers ever turn negative, it stops being an asset by this definition, no matter what anyone calls it.",
+      "start": 58.3333,
+      "end": 85.0333,
+      "planned": 26.725
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+scene,beat,start,beat_seconds,voice_seconds,hold_added,text
+ColdOpen,c02,7.5,14.6,15.1,0.933,"This is Alex. Alex does everything right. Wakes up early. Gets to work on time. Works hard, gets a decent salary, and does it again the next day. And the day after that. Every single day."
+ColdOpen,c03,23.033,4.367,3.659,0.0,Then comes the moment he waits for all month. Payday.
+ColdOpen,c04,27.4,5.933,10.276,4.767,"And then, just as fast, the bills arrive. Rent. Food. Transport. Electricity. The loan."
+ColdOpen,c05,38.1,11.033,12.217,1.6,"And at the end of the month? This. Forty one dollars. After thirty days of work. Sound familiar? Because for millions of people, this is every month."
+ColdOpen,c06,50.733,16.5,18.875,2.8,Now meet Jordan. Same city. Same six a.m. But Jordan is still asleep. And money is still arriving. Sales from a small shop. Rent from a tenant. A dividend from a few shares. None of it needed Jordan to be awake.
+ColdOpen,c07,70.033,9.833,7.172,0.0,"So here's the question this whole video is about. Why does one person work for money, while another person has money working for them?"
+ColdOpen,c08,79.867,10.633,8.135,0.0,The answer comes from a book that has sold tens of millions of copies. Some of its ideas are brilliant. A few need a warning label.
+ColdOpen,c09,90.5,4.367,2.541,0.0,"Let's walk through all ten lessons, and test each one."
+L01InventMoney,a01,94.867,3.367,2.514,0.0,Lesson one. Invent money.
+L01InventMoney,a02,98.233,6.7,7.226,0.933,"Alex and Jordan walk past the same shop. A delivery business, for sale. Fifteen thousand dollars."
+L01InventMoney,a03,105.867,4.2,1.785,0.0,Alex says what most of us say.
+L01InventMoney,a04,110.067,18.467,21.512,3.467,"Jordan asks something different. How could I afford it? Notice what happens. One sentence closes the door and the brain stops working. The other one opens it, and suddenly there are options. A partner. Starting smaller. Selling to customers before buying anything. Saving for six months."
+L01InventMoney,a05,132.0,9.833,8.889,0.0,"Here's where money actually gets invented. Look at this market at lunchtime. Forty traders, all hungry, none of them able to leave their stalls."
+L01InventMoney,a06,141.833,5.133,3.881,0.0,That's not a crowd. That's a problem people will pay to solve.
+L01InventMoney,a07,146.967,5.967,5.389,0.0,So Jordan organizes three riders and an order line. Every delivery brings money in.
+L01InventMoney,a08,152.933,7.133,6.833,0.1,"And the honest part. Fuel, wages and repairs take money out. What's left is the real profit."
+L01InventMoney,a09,160.167,14.567,14.595,0.433,"Notice what made money here. Not luck. Not a big salary. Somebody saw a problem, organised a solution, and kept track of the numbers. Kiyosaki calls this financial intelligence, and he breaks it into four skills."
+L01InventMoney,a10,175.167,12.6,11.314,0.0,"Accounting, so you can read the numbers. Investing, so money can make money. Markets, so you know what people want. And the law, so you know the rules you're playing by."
+L01InventMoney,a11,187.767,11.4,10.335,0.0,One thing this lesson is not. It's not think positive and get rich. Positive thinking pays zero bills. The question only matters if you go and answer it.
+L02AssetsLiabilities,b01,203.833,3.367,3.344,0.4,Lesson two. Assets versus liabilities.
+L02AssetsLiabilities,b02,207.6,5.133,2.995,0.0,"If you remember one idea from this book, make it this one."
+L02AssetsLiabilities,b03,212.733,13.367,14.597,1.633,Most people think an asset is anything expensive they own. Kiyosaki's version is brutally simple. An asset puts money in your pocket. A liability takes money out. That's it. That's the whole test.
+L02AssetsLiabilities,b04,228.133,11.4,13.117,2.133,So let's test some things. Rental property that pays more than it costs. Shares that pay dividends. A profitable business. A book that earns royalties. All money in.
+L02AssetsLiabilities,b05,241.667,6.3,6.889,1.0,Now credit card debt. A phone on a payment plan. A car loan. Money out.
+L02AssetsLiabilities,b06,248.967,9.467,10.17,1.133,Alex gets a raise and does what feels natural. A new car. Thirty five thousand dollars. He feels great. For about a week.
+L02AssetsLiabilities,b07,259.567,4.767,8.311,3.967,Then the car starts sending invoices. The loan. Fuel. Insurance. Maintenance.
+L02AssetsLiabilities,b08,268.3,15.333,12.544,0.0,That's over a thousand dollars leaving every month. More than twelve thousand a year. And here's the part nobody tells you at the showroom. The car is also losing value every single day it sits in the driveway.
+L02AssetsLiabilities,b09,283.633,5.933,5.46,0.0,Jordan spends far less. Eight thousand dollars on a small self service laundry kiosk.
+L02AssetsLiabilities,b10,289.567,8.7,8.783,0.5,"Customers pay. Jordan pays for space, power and repairs. What's left, about two hundred and twenty dollars a month, flows back."
+L02AssetsLiabilities,b11,298.767,14.7,12.609,0.0,"It's not glamorous. Nobody posts a laundry kiosk on social media. But every month, it adds a coin to the left pillar. And when Jordan buys a second one, and a third, those coins start stacking."
+L02AssetsLiabilities,b12,313.467,10.633,9.928,0.0,"Put it on paper and the difference is obvious. Alex's money flows from salary straight into expenses. Jordan's assets feed her income, which feeds everything else."
+L02AssetsLiabilities,b13,324.1,11.4,11.809,0.833,"Now the fine print the book skips. Context changes everything. That same car, driven for a ride hailing app, can bring in more than it costs. Flip. Asset."
+L02AssetsLiabilities,b14,336.333,4.367,5.198,1.233,A rental that costs more than its rent? Flip. Liability.
+L02AssetsLiabilities,b15,341.933,12.2,9.625,0.0,"And in real accounting, your car and your home are assets either way, because they have value. The pocket test is a lens for cash flow. Not the official rulebook."
+L03Systems,d01,359.0,3.367,3.677,0.733,"Lesson three. Build systems, not just muscles."
+L03Systems,d02,363.1,8.467,11.763,3.7,Meet Azer. Azer is one of the hardest working people you'll ever see. Wake up. Commute. Work. Get paid. Repeat.
+L03Systems,d03,375.267,14.567,13.969,0.0,"And it works. Honestly, it works. The bills get paid. But only as long as Azer keeps running. The income is attached to Azer's body. Every dollar needs Azer to show up and do the work."
+L03Systems,d04,389.833,6.467,4.402,0.0,Then Azer takes two weeks off. And the money takes two weeks off too.
+L03Systems,d05,396.3,12.8,12.22,0.0,"Chuma started the same way. But Chuma spent two hard years building something. A website. A small team. Written processes, so the work didn't depend on one person."
+L03Systems,d06,409.1,10.1,5.622,0.0,"Now orders come in at midnight, get packed in the morning and delivered by afternoon, whether Chuma is in the room or not."
+L03Systems,d07,419.2,10.233,11.554,1.733,"And to be clear, this isn't passive income in the lazy sense. Systems break. Stock runs out. Staff get sick. Chuma still manages, every week."
+L03Systems,d08,431.167,19.633,18.981,0.0,"Building it took effort, money and plenty of mistakes. Running it still takes attention. The difference is that Chuma's income doesn't vanish the day Chuma rests. Azer sells time. Chuma owns a system. Both work hard. Only one of them can take a week off and still get paid."
+L04MindYourBusiness,e01,454.7,3.367,2.935,0.0,Lesson four. Mind your own business.
+L04MindYourBusiness,e02,458.067,7.1,7.545,0.867,"Kiyosaki asks a sharp question. Whose business are you minding? All day, Alex builds his employer's business."
+L04MindYourBusiness,e03,466.033,9.067,6.722,0.0,"That's not a bad thing. It pays the rent. But at the end of the day, what has Alex built for Alex?"
+L04MindYourBusiness,e04,475.1,8.267,10.416,2.567,"So Alex tries something. Two wallets. The first one is for survival. Rent, food, transport. The second is for freedom."
+L04MindYourBusiness,e05,485.933,30.7,26.928,0.0,"Every payday, before anything else, a slice goes into wallet two. Not what's left over at the end of the month, because there's never anything left over. It comes out first. Emergency savings first, so one bad month doesn't wreck everything. Then investments. Then skills, and maybe a small business. It looks tiny at the start. Two hundred and fifty dollars. But watch it after three years."
+L04MindYourBusiness,e06,516.633,16.167,14.759,0.0,This is how plenty of people actually do it. A nurse who buys shares every month. A teacher with a weekend bakery. An engineer who owns one rental flat. They kept the job. They just built something next to it.
+L04MindYourBusiness,e07,532.8,8.667,6.931,0.0,Nobody here is telling you to quit tomorrow. Keep the job. Just stop letting it be the only thing you build.
+L05Leverage,f01,546.533,3.367,3.473,0.533,"Lesson five. Debt, taxes and leverage."
+L05Leverage,f02,550.433,10.633,10.064,0.0,Jordan finds a small rental house for one hundred thousand dollars. She doesn't have a hundred thousand. She has twenty. The bank lends the other eighty.
+L05Leverage,f03,561.067,14.567,11.664,0.0,"That ratio, eighty percent borrowed against the value, is called loan to value. Remember it, because the bank watches it closely. The more you borrow against something, the less room you have when things go wrong."
+L05Leverage,f04,575.633,5.533,4.6,0.0,Now the part that decides everything. A tenant pays eleven hundred a month.
+L05Leverage,f05,581.167,12.6,14.303,2.133,"Out goes the mortgage, about five hundred and thirty at seven percent over thirty years. Property tax. Insurance. Maintenance, because things break. And a vacancy allowance, because sometimes nobody's living there."
+L05Leverage,f06,595.9,8.667,8.667,0.433,What's left? About a hundred and fifty a month. Eighteen hundred a year on twenty thousand put in. Roughly nine percent.
+L05Leverage,f07,605.0,10.233,9.404,0.0,"Here's why investors love debt. If the house rises ten percent, Jordan's twenty thousand of equity becomes thirty. A fifty percent gain on her cash."
+L05Leverage,f08,615.233,11.4,10.142,0.0,But run it backwards. A ten percent fall halves her equity. A twenty five percent fall and she owes more than the house is worth. That's negative equity.
+L05Leverage,f09,626.633,14.933,14.177,0.0,"Look at these two lines. Without a loan, the house moves and your money moves the same amount. With an eighty percent loan, every move is five times bigger. Leverage doesn't just multiply gains. It multiplies everything."
+L05Leverage,f10,641.567,12.267,10.804,0.0,Now let's stress it. Rents in the area drop to nine hundred. Then interest rates reset and the mortgage jumps to about six hundred and forty. Cash flow goes negative.
+L05Leverage,f11,653.833,10.233,8.797,0.0,And here's the thing. The bank doesn't care that rent fell. The payment is still due. Miss enough of them and you're looking at default.
+L05Leverage,f12,664.067,9.467,6.878,0.0,Assume things go well instead. Six years later the house is worth a hundred and thirty thousand and she owes about seventy four.
+L05Leverage,f13,673.533,11.033,8.698,0.0,"A lender lets her refinance to seventy five percent, which frees up around twenty three thousand before fees. That becomes the down payment on house number two."
+L05Leverage,f14,684.567,9.467,8.008,0.0,"But notice what happened. It isn't free money. It's a bigger loan, a bigger payment, and now two houses share the same risks."
+L05Leverage,f15,694.033,12.967,12.786,0.233,"And taxes? In many places rental income is taxed, while some costs can be deducted. But the rules change completely from country to country. That's a conversation for a qualified local adviser."
+L06MeasuringWealth,g01,712.1,3.367,2.767,0.0,Lesson six. Measuring wealth.
+L06MeasuringWealth,g02,715.467,10.233,11.83,2.0,Two people. One earns ten thousand a month. The other earns four. Who's wealthier? Most people answer in about half a second. Hold that thought.
+L06MeasuringWealth,g03,727.7,6.467,1.815,0.0,Now look at the rest of the dashboard.
+L06MeasuringWealth,g04,734.167,7.5,5.967,0.0,"The first measure is runway. If your income stopped today, how many months could you cover your essentials?"
+L06MeasuringWealth,g05,741.667,12.7,12.477,0.2,Person A has twelve thousand and needs three thousand a month. Four months. Person B has thirty thousand and needs two. Fifteen months. The bigger salary has the shorter runway.
+L06MeasuringWealth,g06,754.567,7.9,6.067,0.0,"The second measure is different. How much of your monthly cost do your assets already pay, without you working?"
+L06MeasuringWealth,g07,762.467,14.167,13.292,0.0,"Person A, zero. Person B, fourteen hundred out of two thousand. Seventy percent. Runway tells you how long you'd last. This one tells you how close you are to not needing the paycheck at all."
+L06MeasuringWealth,g08,776.633,8.633,8.317,0.1,"And both numbers move with two levers. Spend less, and runway stretches. Build income producing assets, and the gauge climbs."
+L06MeasuringWealth,g09,785.367,15.733,13.587,0.0,"So next time someone tells you how much they earn, remember this. Income is how much flows in. Wealth is how long you can stand still. Salary is one row on the dashboard. It was never the whole dashboard."
+L07GoWide,h01,805.767,3.367,3.264,0.3,"Lesson seven. Go wide, not just deep."
+L07GoWide,h02,809.433,8.267,6.345,0.0,School and work train us to go deep. Get really good at one thing. Alex is great at his job.
+L07GoWide,h03,817.7,7.9,5.778,0.0,"But running money, or a business, is a different game. And Alex only knows one piece on the board."
+L07GoWide,h04,825.6,10.633,8.258,0.0,"Look at two shops. Tola bakes the best cakes in the city. But nobody knows the shop exists, and the cakes go stale on the shelf."
+L07GoWide,h05,836.233,10.233,8.809,0.0,"Next door, Femi is a marketing genius. Queues around the block. But Femi never checked the numbers, and every sale costs more than it earns."
+L07GoWide,h06,846.467,4.0,3.151,0.0,Two talented people. Two closed shops.
+L07GoWide,h07,850.467,11.1,6.938,0.0,"You don't need to master all eight. You need to know enough to ask good questions, read the numbers, and hire people who know more than you."
+L07GoWide,h08,861.567,9.467,11.443,2.4,Each skill feeds the next. Marketing brings customers. Sales converts them. Finance funds growth. Accounting tells you if any of it actually works.
+L07GoWide,h09,873.433,14.567,14.341,0.2,Tola didn't need to become a marketer. Femi didn't need to become an accountant. They each needed to know enough to see the gap. That's what a business owner really does. Not every job. Every connection.
+L08Selling,i01,892.867,3.367,2.859,0.0,Lesson eight. The power of selling.
+L08Selling,i02,896.233,10.633,11.024,0.8,"Here's a great product. A solar lamp. Cheap, bright, lasts for years. It sits on a stage under a spotlight. And people walk right past it."
+L08Selling,i03,907.667,5.933,5.103,0.0,Then someone does something simple. She stops a customer and asks a question first.
+L08Selling,i04,913.6,5.933,3.703,0.0,Turns out his power cuts out every evening and his kids study by candlelight.
+L08Selling,i05,919.533,6.3,5.737,0.0,So she doesn't list features. She switches the lamp on in a dark room. Sold.
+L08Selling,i06,925.833,11.667,11.198,0.0,"Every business runs through the same funnel. Out of a thousand people who see the lamp, maybe three hundred get interested. Ninety seriously consider it. Twenty seven buy."
+L08Selling,i07,937.5,23.167,18.921,0.0,"Now explain the value better at the top, and watch what happens at the bottom. Same product. Same price. A clearer message, and a third more customers. That's why Kiyosaki says the ability to sell is one of the most valuable skills you can have, whether you run a business, ask for a raise, or pitch an idea."
+L08Selling,i08,960.667,13.367,10.905,0.0,One rule though. Selling is not tricking. Trick someone and you get one sale and a lot of bad reviews. Help someone and you get a customer who comes back and brings friends.
+L09FamilyHome,j01,978.9,3.567,3.062,0.0,Lesson nine. The myth of the family home.
+L09FamilyHome,j02,982.467,4.733,5.23,0.9,Alex buys a house. Big moment. Biggest purchase of his life.
+L09FamilyHome,j03,988.1,9.067,6.503,0.0,"And this is where Kiyosaki says something that made a lot of people angry. Your house, he says, is not an asset."
+L09FamilyHome,j04,997.167,9.467,9.188,0.133,"By the pocket test, he has a point. Every month, the mortgage, property tax, insurance, repairs. Over sixteen hundred dollars out."
+L09FamilyHome,j05,1006.767,11.8,11.996,0.6,But that's not the whole picture. Alex would pay rent somewhere anyway. Part of each payment builds equity. And a home gives you something a spreadsheet can't measure. Stability.
+L09FamilyHome,j06,1019.167,5.933,5.017,0.0,"Now the house next door, bought as an investment. A tenant pays sixteen fifty."
+L09FamilyHome,j07,1025.1,13.767,12.151,0.0,"Take away the mortgage, tax, insurance, maintenance and a vacancy allowance. What's left is about a hundred and twenty a month. Not huge. But it pays its owner instead of the other way round."
+L09FamilyHome,j08,1038.867,26.7,20.286,0.0,"So the honest answer isn't home good or home bad. A home is shelter first, and you judge it by stability and by what it costs compared to renting. An investment property is a business, and you judge it by cash flow, risk, and returns. And if a rental's numbers ever turn negative, it stops being an asset by this definition, no matter what anyone calls it."
+L10Failure,k01,1070.633,3.367,2.675,0.0,Lesson ten. Embrace failure.
+L10Failure,k02,1074.0,8.267,9.338,1.5,"Alex finally tries. A small stall selling phone accessories. He picks a spot, buys stock, opens up. And nobody comes."
+L10Failure,k03,1083.767,9.867,7.676,0.0,Here's how Kiyosaki wants you to see this moment. Not as a dead end. As a GPS that just hit a wrong turn.
+L10Failure,k04,1093.633,10.633,10.826,0.6,So he writes down what went wrong. Wrong location. Wrong price. No marketing. That page in the notebook is worth more than the stock he lost.
+L10Failure,k05,1104.867,9.6,9.191,0.0,And he tries again. A product nobody wanted. A marketing push that flopped. A pricing mistake that cost him three hundred dollars.
+L10Failure,k06,1114.467,11.067,10.382,0.0,Each one hurt. None of them was big enough to sink him. And each one taught him something. Then an improvement. Then a customer who comes back.
+L10Failure,k07,1125.533,11.4,7.556,0.0,"Failure is only useful if you study it, and if you survive it. So keep your bets small enough that a mistake teaches you instead of finishing you."
+Finale,z01,1142.2,5.267,6.83,1.967,Six a.m. Same alarm. Same flat. Same Alex. But something's different.
+Finale,z02,1149.433,7.9,8.131,0.633,Payday comes. Same salary. But now it doesn't just pour in and drain out. It flows into a system.
+Finale,z03,1157.967,9.833,12.213,2.8,Survival first. A slice to freedom. An emergency fund with real runway. And look at the side streams. The kiosk. A few small investments.
+Finale,z04,1170.6,14.933,16.906,2.4,"The salary is still there. It's just not the only thing holding everything up anymore. Nothing here happened overnight. It took years of small, boring, repeated decisions. That's the real secret. It's not exciting. It just works."
+Finale,z05,1187.933,11.167,14.848,4.1,Everything in this video comes down to five ideas. Understand money. Buy and build productive assets. Control liabilities and expenses. Develop valuable skills. Build sustainable systems.
+Finale,z06,1203.2,8.0,6.029,0.0,Financial freedom doesn't begin when you become rich. It begins when you start thinking differently about money.
+Outro,o01,1215.7,16.167,6.729,0.0,"If this changed how you look at your paycheck, subscribe to MindScope. Next time, we go deeper on one of these ideas."

@@ -1,0 +1,1 @@
+In Java, you just write the methods. Three methods, all named add, each with different parameters.

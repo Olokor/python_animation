@@ -1,0 +1,1 @@
+Instead of relying only on armies of human raters, write down a set of principles. Then train the machine to critique its own answers against them, and rewrite what falls short.

@@ -1,0 +1,1 @@
+Each hidden neuron draws its own straight line. The final neuron combines them. Two cuts, working together, can wall the red points off from the blue ones. The boundary bends.

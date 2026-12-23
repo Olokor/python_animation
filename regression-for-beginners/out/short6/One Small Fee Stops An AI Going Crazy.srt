@@ -1,0 +1,75 @@
+1
+00:00:00,400 --> 00:00:05,032
+Robot: My model has zero mistakes, and it's still completely crazy!
+
+2
+00:00:05,282 --> 00:00:07,849
+Teacher: We can fix it with one small fee.
+
+3
+00:00:08,099 --> 00:00:19,164
+Teacher: Here are ten people. How many coffees they had, and how focused they were. The simple curve follows the pattern. The bendy curve chases every dot, and then falls off a cliff.
+
+4
+00:00:19,414 --> 00:00:26,350
+Teacher: So how do we stop a curve from going wild? Let's look inside. These are the numbers each curve uses.
+
+5
+00:00:26,630 --> 00:00:32,774
+Robot: The simple curve uses about four, and minus one. Nice and small.
+
+6
+00:00:33,054 --> 00:00:39,894
+Robot: And mine uses one thousand five hundred! And minus one thousand three hundred!
+
+7
+00:00:40,173 --> 00:00:50,182
+Teacher: There's our clue. To swing up and down through every dot, a curve needs huge numbers. Wild curve, huge numbers. Calm curve, small numbers.
+
+8
+00:00:50,461 --> 00:00:53,389
+Robot: So let's ban huge numbers!
+
+9
+00:00:53,669 --> 00:00:58,013
+Teacher: Almost. We don't ban them. We make them expensive.
+
+10
+00:00:58,563 --> 00:01:05,787
+Teacher: So we change the score. Before, it was only the misses. Now it's the misses, plus a fee for big numbers.
+
+11
+00:01:06,067 --> 00:01:12,572
+Teacher: The fee is easy. Take each number, and multiply it by itself. What does the simple curve pay?
+
+12
+00:01:12,852 --> 00:01:20,579
+Robot: Four times four is sixteen. And one times one is one. So about seventeen.
+
+13
+00:01:20,859 --> 00:01:22,731
+Teacher: And the bendy curve?
+
+14
+00:01:23,012 --> 00:01:25,507
+Robot: More than five million!
+
+15
+00:01:25,787 --> 00:01:34,572
+Teacher: We don't need the whole fee. One hundredth of it is enough. So divide both fees by one hundred, and add the misses. Who wins now?
+
+16
+00:01:34,852 --> 00:01:45,603
+Robot: The simple curve pays zero point four. Mine pays fifty six thousand. I lose. I really, really lose.
+
+17
+00:01:46,154 --> 00:02:03,914
+Look at what just happened. Before the fee, the bendy curve won, because it had zero misses. With the fee, the simple curve wins easily. The machine can still use a big number, but only if it's worth the price. This is Ridge regression.
+
+18
+00:02:04,464 --> 00:02:09,480
+Robot: So big numbers aren't banned. They just have to be worth it.
+
+19
+00:02:09,730 --> 00:02:14,410
+Teacher: For the Python code and the other models, watch the full lesson on The Code Artist!

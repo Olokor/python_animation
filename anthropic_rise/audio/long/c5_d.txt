@@ -1,0 +1,1 @@
+But rules are the easy part. Judgment is harder. Early assistants could be so careful that they refused ordinary requests, and no one wants a helper that panics at a chess question.

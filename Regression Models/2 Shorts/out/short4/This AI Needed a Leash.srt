@@ -1,0 +1,63 @@
+1
+00:00:00,400 --> 00:00:06,544
+Robot: My weights went to one thousand, five hundred and one. Somebody stop me!
+
+2
+00:00:06,744 --> 00:00:10,728
+Teacher: Easy. We'll put you on a leash. It's called Ridge.
+
+3
+00:00:10,928 --> 00:00:18,775
+A weight says how strongly a model reacts to a clue. Wild models have huge weights, and huge weights give crazy answers.
+
+4
+00:00:18,975 --> 00:00:25,768
+Teacher: So we add a price. The further a weight goes from zero, the more it costs. Like a stretchy leash on a dog.
+
+5
+00:00:25,968 --> 00:00:28,391
+Robot: How do I work that out?
+
+6
+00:00:28,591 --> 00:00:36,920
+Teacher: Normally, the best weight for our three flats is three over two. One point five. Ridge adds a number to the bottom. We call it lambda.
+
+7
+00:00:37,119 --> 00:00:42,711
+Robot: Lambda equals one. Three over three. One!
+
+8
+00:00:42,911 --> 00:00:44,783
+Teacher: Lambda equals four?
+
+9
+00:00:44,984 --> 00:00:49,328
+Robot: Three over six. Zero point five.
+
+10
+00:00:49,528 --> 00:00:51,544
+Teacher: Lambda equals one thousand?
+
+11
+00:00:51,744 --> 00:01:00,360
+Robot: Three over one thousand and two. Zero point zero zero three. Tiny, but not zero!
+
+12
+00:01:00,560 --> 00:01:11,264
+Now the wild model. Same ten dots, same nine bends. With a little Ridge, its mistake on new people drops from two point four, to about a half.
+
+13
+00:01:11,463 --> 00:01:14,944
+Robot: I'm calm. I'm so calm.
+
+14
+00:01:15,144 --> 00:01:19,824
+Teacher: Ridge doesn't remove clues. It just teaches all of them to lower their voice.
+
+15
+00:01:20,024 --> 00:01:23,840
+Robot: I'll keep the leash. It's my colour.
+
+16
+00:01:24,040 --> 00:01:27,520
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

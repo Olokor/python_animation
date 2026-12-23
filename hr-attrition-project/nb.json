@@ -1,0 +1,375 @@
+{
+ "load": {
+  "text": [],
+  "table": [
+   [
+    "",
+    "Age",
+    "Attrition",
+    "BusinessTravel",
+    "DailyRate",
+    "...",
+    "YearsWithCurrManager"
+   ],
+   [
+    "0",
+    "41",
+    "Yes",
+    "Travel_Rarely",
+    "1102",
+    "...",
+    "5"
+   ],
+   [
+    "1",
+    "49",
+    "No",
+    "Travel_Frequently",
+    "279",
+    "...",
+    "7"
+   ],
+   [
+    "2",
+    "37",
+    "Yes",
+    "Travel_Rarely",
+    "1373",
+    "...",
+    "0"
+   ],
+   [
+    "3",
+    "33",
+    "No",
+    "Travel_Frequently",
+    "1392",
+    "...",
+    "0"
+   ],
+   [
+    "4",
+    "27",
+    "No",
+    "Travel_Rarely",
+    "591",
+    "...",
+    "2"
+   ]
+  ],
+  "img": null,
+  "error": null
+ },
+ "shape": {
+  "text": [
+   "(1470, 35)"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "count": {
+  "text": [
+   "Attrition",
+   "No     1233",
+   "Yes     237",
+   "Name: count, dtype: int64"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "missing": {
+  "text": [
+   "0"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "same": {
+  "text": [
+   "['EmployeeCount', 'Over18', 'StandardHours']"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "drop": {
+  "text": [
+   "(1470, 31)"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "overtime": {
+  "text": [
+   "OverTime",
+   "No     0.10",
+   "Yes    0.31",
+   "Name: left, dtype: float64"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "bars": {
+  "text": [],
+  "table": null,
+  "img": "nb_img/bars.png",
+  "error": null
+ },
+ "oops": {
+  "text": [],
+  "table": null,
+  "img": null,
+  "error": "ValueError: could not convert string to float: 'Travel_Rarely'"
+ },
+ "switch": {
+  "text": [
+   "(1470, 44)"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "split": {
+  "text": [
+   "1176 to learn, 294 in the envelope",
+   "190 leavers, 47 leavers"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "exam": {
+  "text": [],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "lazy": {
+  "text": [
+   "accuracy 0.84",
+   "leavers caught 0"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "first": {
+  "text": [
+   "accuracy 0.88"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "matrix": {
+  "text": [],
+  "table": null,
+  "img": "nb_img/matrix.png",
+  "error": null
+ },
+ "report": {
+  "text": [
+   "accuracy  0.88",
+   "precision 0.71",
+   "recall    0.43"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "balance": {
+  "text": [
+   "accuracy  0.74",
+   "precision 0.36",
+   "recall    0.74"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "matrix2": {
+  "text": [],
+  "table": null,
+  "img": "nb_img/matrix2.png",
+  "error": null
+ },
+ "trap": {
+  "text": [
+   "wrong: 0.97",
+   "caught 245 of 247"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "trap2": {
+  "text": [
+   "right: 0.86",
+   "caught 11 of 38"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "roc": {
+  "text": [],
+  "table": null,
+  "img": "nb_img/roc.png",
+  "error": null
+ },
+ "auc": {
+  "text": [
+   "plain    0.83",
+   "balanced 0.82"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "race": {
+  "text": [
+   "one tree 0.61",
+   "forest 0.81",
+   "logistic 0.82"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "tune": {
+  "text": [
+   "{'logisticregression__C': 0.1} 0.82"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "line": {
+  "text": [
+   "0.3 chats 590 missed 27 false alarms 427",
+   "0.5 chats 386 missed 52 false alarms 248",
+   "0.7 chats 186 missed 83 false alarms 79"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "final": {
+  "text": [
+   "AUC 0.8"
+  ],
+  "table": null,
+  "img": "nb_img/final.png",
+  "error": null
+ },
+ "remove": {
+  "text": [],
+  "table": [
+   [
+    "",
+    "accuracy",
+    "AUC"
+   ],
+   [
+    "OverTime",
+    "1.8",
+    "4.2"
+   ],
+   [
+    "JobRole",
+    "0.2",
+    "1.2"
+   ],
+   [
+    "EnvironmentSatisfaction",
+    "0.0",
+    "1.0"
+   ],
+   [
+    "BusinessTravel",
+    "-0.3",
+    "1.0"
+   ],
+   [
+    "JobSatisfaction",
+    "-0.2",
+    "0.9"
+   ],
+   [
+    "YearsSinceLastPromotion",
+    "0.0",
+    "0.8"
+   ]
+  ],
+  "img": null,
+  "error": null
+ },
+ "income": {
+  "text": [],
+  "table": [
+   [
+    "",
+    "accuracy",
+    "AUC"
+   ],
+   [
+    "MonthlyIncome",
+    "0.0",
+    "-0.1"
+   ],
+   [
+    "JobLevel",
+    "0.3",
+    "0.0"
+   ]
+  ],
+  "img": null,
+  "error": null
+ },
+ "whatif": {
+  "text": [
+   "0 0.28",
+   "1 0.54"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "save": {
+  "text": [
+   "risk 0.99"
+  ],
+  "table": null,
+  "img": null,
+  "error": null
+ },
+ "cm_plain": [
+  953,
+  33,
+  108,
+  82
+ ],
+ "cm_fair": [
+  735,
+  251,
+  49,
+  141
+ ],
+ "cm_best": [
+  738,
+  248,
+  52,
+  138
+ ],
+ "cm_final": [
+  194,
+  53,
+  16,
+  31
+ ]
+}

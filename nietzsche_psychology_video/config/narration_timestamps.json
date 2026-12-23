@@ -1,0 +1,31 @@
+{
+  "note": "Script timestamps (mm:ss) from the supplied transcript, mapped to scene classes. Actual timing follows the generated narration audio.",
+  "scenes": [
+    {"scene": "Opening", "file": "scenes/intro.py", "start": "00:07", "end": "00:30"},
+    {"scene": "Roadmap", "file": "scenes/intro.py", "start": "00:30", "end": "01:02"},
+    {"scene": "PartOneIntro", "file": "scenes/part_one.py", "start": "01:06", "end": "02:24"},
+    {"scene": "Truth01", "file": "scenes/part_one.py", "start": "02:28", "end": "03:15"},
+    {"scene": "Truth02", "file": "scenes/part_one.py", "start": "03:17", "end": "03:54"},
+    {"scene": "Truth03", "file": "scenes/part_one.py", "start": "03:56", "end": "04:30"},
+    {"scene": "Truth04", "file": "scenes/part_one_b.py", "start": "04:32", "end": "05:06"},
+    {"scene": "Truth05", "file": "scenes/part_one_b.py", "start": "05:06", "end": "05:55"},
+    {"scene": "Truth06", "file": "scenes/part_one_b.py", "start": "05:56", "end": "06:36"},
+    {"scene": "PartOneOutro", "file": "scenes/part_one_b.py", "start": "06:39", "end": "07:57"},
+    {"scene": "PartTwoIntro", "file": "scenes/part_two.py", "start": "07:57", "end": "09:11"},
+    {"scene": "Truth07", "file": "scenes/part_two.py", "start": "09:11", "end": "10:02"},
+    {"scene": "Truth08", "file": "scenes/part_two.py", "start": "10:02", "end": "10:53"},
+    {"scene": "Truth09", "file": "scenes/part_two.py", "start": "10:53", "end": "11:56"},
+    {"scene": "Truth10", "file": "scenes/part_two_b.py", "start": "11:56", "end": "12:51"},
+    {"scene": "Truth11", "file": "scenes/part_two_b.py", "start": "12:51", "end": "13:58"},
+    {"scene": "Truth12", "file": "scenes/part_two_b.py", "start": "13:56", "end": "15:00"},
+    {"scene": "PartTwoOutro", "file": "scenes/part_two_b.py", "start": "15:00", "end": "16:40"},
+    {"scene": "PartThreeIntro", "file": "scenes/part_three.py", "start": "16:40", "end": "17:28"},
+    {"scene": "Truth13", "file": "scenes/part_three.py", "start": "17:28", "end": "18:52"},
+    {"scene": "Truth14", "file": "scenes/part_three.py", "start": "18:52", "end": "20:07"},
+    {"scene": "Truth15", "file": "scenes/part_three.py", "start": "20:07", "end": "21:27"},
+    {"scene": "Truth16", "file": "scenes/part_three_b.py", "start": "21:27", "end": "22:34"},
+    {"scene": "Truth17", "file": "scenes/part_three_b.py", "start": "22:34", "end": "23:43"},
+    {"scene": "Truth18", "file": "scenes/part_three_b.py", "start": "23:41", "end": "25:02"},
+    {"scene": "Conclusion", "file": "scenes/conclusion.py", "start": "25:02", "end": "26:17"}
+  ]
+}

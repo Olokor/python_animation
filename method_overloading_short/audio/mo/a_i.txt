@@ -1,0 +1,1 @@
+Fix number one. Default arguments. Give the extra parameter a default value, and one function handles both calls.

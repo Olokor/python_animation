@@ -1,0 +1,59 @@
+1
+00:00:00,400 --> 00:00:05,608
+Robot: It deleted seven of my ten clues. And then it got better!
+
+2
+00:00:05,808 --> 00:00:05,928
+Teacher: That's the Lasso. The only model here brave enough to say: this is junk.
+
+3
+00:00:06,128 --> 00:00:16,760
+We want to predict rent from ten clues. Rooms, distance and floor matter. The rest is junk, like a lucky number, or the pigeons on the roof.
+
+4
+00:00:16,960 --> 00:00:20,272
+Robot: I counted those pigeons for three days.
+
+5
+00:00:20,472 --> 00:00:26,760
+Teacher: Normal regression gives every clue a weight, even the pigeons. It thinks the weekday is worth half a point!
+
+6
+00:00:26,960 --> 00:00:28,832
+Teacher: Now switch on Lasso.
+
+7
+00:00:29,032 --> 00:00:33,903
+Robot: Seven perfect zeros! Goodbye, pigeons.
+
+8
+00:00:34,103 --> 00:00:40,439
+Teacher: How does it reach zero? The normal best weight is three over two. Lasso takes lambda off the top.
+
+9
+00:00:40,640 --> 00:00:46,088
+Robot: Lambda equals one. Two over two. One.
+
+10
+00:00:46,288 --> 00:00:48,160
+Teacher: Lambda equals three.
+
+11
+00:00:48,360 --> 00:00:53,640
+Robot: Three minus three. Zero! It's gone!
+
+12
+00:00:53,840 --> 00:01:02,720
+Ridge divides, and dividing never reaches zero. Lasso subtracts, and subtracting does. That's the whole secret.
+
+13
+00:01:02,920 --> 00:01:10,936
+On four hundred new flats, the average mistake falls from two point zero, to one point seven. With seven clues fewer.
+
+14
+00:01:11,135 --> 00:01:16,823
+Robot: So I worked less, and scored more. Finally, a role model.
+
+15
+00:01:17,024 --> 00:01:20,504
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

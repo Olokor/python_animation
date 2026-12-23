@@ -1,0 +1,1 @@
+Constitutional AI swaps part of that work for a loop. Write a short list of principles. Let the model draft an answer, critique it against the list, and revise.

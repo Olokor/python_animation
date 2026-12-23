@@ -1,0 +1,1 @@
+Even Python's own range works with one, two, or three arguments. It simply handles the cases itself. You can too, in three ways.

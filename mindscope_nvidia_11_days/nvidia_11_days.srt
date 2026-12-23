@@ -1,0 +1,423 @@
+1
+00:00:00,400 --> 00:00:09,832
+Thursday, November 12, 2026. Before the market opens, a short filing lands on the SEC website.
+
+2
+00:00:10,132 --> 00:00:19,300
+The most valuable chip company on Earth now has no founder in charge, a finance chief as its boss, and a board chair it appointed that same day.
+
+3
+00:00:19,600 --> 00:00:30,376
+For thirty-three years, Nvidia had one chief executive. Within a week, investors had wiped as much as eight hundred and fifty-five billion dollars off its value.
+
+4
+00:00:30,676 --> 00:00:34,012
+Eleven days later, the man was back.
+
+5
+00:00:34,512 --> 00:00:38,448
+Teacher: Did the boss of a four trillion dollar company just leave?
+
+6
+00:00:38,597 --> 00:00:42,341
+Teacher: And the person who runs the spreadsheets is in charge now.
+
+7
+00:00:42,491 --> 00:00:45,059
+Teacher: So who makes the big bets?
+
+8
+00:00:45,209 --> 00:00:49,793
+Teacher: Nobody, yet. That's what the market is pricing.
+
+9
+00:00:50,193 --> 00:01:01,209
+This is the story of those eleven days. Not the gossip. The money. Because they answered a question most companies never have to ask out loud.
+
+10
+00:01:01,409 --> 00:01:03,737
+What is one person worth?
+
+11
+00:01:06,137 --> 00:01:15,689
+The filing was barely a page. Jensen Huang had resigned as president, chief executive, and member of the board, effective immediately.
+
+12
+00:01:15,939 --> 00:01:27,939
+Colette Kress, the finance chief since 2013, became interim CEO, and kept her finance job too. Harvey Jones became the board's first ever chair.
+
+13
+00:01:28,189 --> 00:01:34,165
+First ever. A company worth trillions had gone thirty-three years without one.
+
+14
+00:01:34,566 --> 00:01:50,837
+The trigger came from news reports. US intelligence reportedly believed that Alice Huang, an executive at a Singapore chip buyer called Megaspeed, with whom he'd had a relationship, was working for China's spy agency. She is no relation.
+
+15
+00:01:51,087 --> 00:02:04,647
+China denied the spying claims. Huang later told Congress he didn't know, and that the government never warned him. Then came reports of a second affair, with an Nvidia executive who reported to him.
+
+16
+00:02:04,897 --> 00:02:10,921
+The board moved within days. And one question hung over the trading floors.
+
+17
+00:02:11,121 --> 00:02:14,289
+Teacher: So who's my boss's boss's boss now?
+
+18
+00:02:14,439 --> 00:02:16,647
+Teacher: The finance chief.
+
+19
+00:02:16,798 --> 00:02:19,533
+Teacher: And who's the finance chief's boss?
+
+20
+00:02:19,683 --> 00:02:22,132
+Teacher: Also the finance chief.
+
+21
+00:02:24,331 --> 00:02:40,171
+To see how one resignation could move eight hundred billion dollars, rewind to April 1993. Three engineers sketch a graphics chip company in a roadside diner in San Jose. Huang, aged thirty, becomes the boss.
+
+22
+00:02:40,421 --> 00:02:53,502
+Their first chip draws 3D pictures out of curved surfaces. Then Microsoft picks triangles as the standard for PC games. Nvidia has built the right answer to the wrong question.
+
+23
+00:02:53,752 --> 00:03:05,800
+Worse, its biggest customer, Sega, is paying for a games console chip built the same doomed way. Huang tells Sega the design won't work, and that it should find another partner.
+
+24
+00:03:06,050 --> 00:03:15,146
+Then he asks Sega to invest the money anyway. Sega puts in five million dollars. It keeps the lights on.
+
+25
+00:03:15,396 --> 00:03:21,588
+For years, Huang reminds staff that the company is always thirty days from going out of business.
+
+26
+00:03:21,788 --> 00:03:24,044
+Teacher: How long have we got?
+
+27
+00:03:24,194 --> 00:03:26,066
+Teacher: About a month.
+
+28
+00:03:26,216 --> 00:03:28,760
+Teacher: That's what you said last month.
+
+29
+00:03:28,909 --> 00:03:31,165
+Teacher: It's what I say every month.
+
+30
+00:03:31,665 --> 00:03:41,121
+In 1997, a new chip sells about a million units in four months. Nvidia survives, then rules gaming graphics.
+
+31
+00:03:41,371 --> 00:03:52,723
+Then, in 2006, comes the bet that matters most. It's called CUDA. Software that lets anyone use a graphics chip for ordinary maths.
+
+32
+00:03:52,923 --> 00:04:05,235
+Think of a normal processor as one brilliant professor, solving hard problems one at a time. A graphics chip is a stadium full of students, each doing one easy sum, all at once.
+
+33
+00:04:05,435 --> 00:04:19,211
+For years, almost nobody pays for it. Then, in 2012, a University of Toronto team wins an image recognition contest by a mile, with a neural network trained on two Nvidia gaming cards.
+
+34
+00:04:19,461 --> 00:04:28,077
+Modern A I is mostly sums like those, trillions of them. The stadium was already built, and Nvidia owned it.
+
+35
+00:04:28,327 --> 00:04:39,103
+Notice the pattern. The bets that made Nvidia are the kind a careful spreadsheet rejects. And for thirty-three years, one man kept approving them.
+
+36
+00:04:41,303 --> 00:04:49,487
+Most giant companies look like a pyramid. Layers of managers, a clear number two, a successor being trained.
+
+37
+00:04:49,737 --> 00:05:02,817
+Huang built something flatter. By his own count in interviews, around sixty people reported straight to him. No chief operating officer. No successor named in public.
+
+38
+00:05:03,067 --> 00:05:13,963
+Investors call this key person risk. When too much of a company's judgement lives in one head, you can't value the company without asking what happens if that head walks out.
+
+39
+00:05:14,213 --> 00:05:19,422
+Picture a group chat with fifty thousand members, and exactly one admin.
+
+40
+00:05:19,622 --> 00:05:22,141
+Teacher: Can anyone else add people?
+
+41
+00:05:22,262 --> 00:05:24,134
+Teacher: No.
+
+42
+00:05:24,254 --> 00:05:27,998
+Teacher: Pin a message? Remove the spam?
+
+43
+00:05:28,117 --> 00:05:30,973
+Teacher: We wait for him to come back online.
+
+44
+00:05:31,473 --> 00:05:40,305
+Now the maths. A share price is a guess about all the profits a company will ever make, added up and squeezed into today's money.
+
+45
+00:05:40,505 --> 00:05:53,225
+So if investors decide a company without its founder will earn fifteen percent less over the years, its value falls about fifteen percent today. Even if it sells exactly the same number of chips this week.
+
+46
+00:05:53,475 --> 00:05:58,300
+On November twelfth, the market had to turn a person into a percentage.
+
+47
+00:06:00,500 --> 00:06:09,740
+It did it fast. Nvidia's shares fell nearly twelve percent that Thursday morning, and as much as nineteen percent from the previous Friday.
+
+48
+00:06:09,990 --> 00:06:19,566
+Nineteen percent of roughly four and a half trillion dollars. That's more than eight hundred and fifty-five billion dollars of value, gone in a week.
+
+49
+00:06:19,816 --> 00:06:26,632
+Share that loss across Nvidia's forty-two thousand employees, and it's about twenty million dollars each.
+
+50
+00:06:26,882 --> 00:06:37,009
+Prediction markets moved too. The odds that Nvidia would name a permanent boss by New Year fell from forty-five percent to under twenty, in a single day.
+
+51
+00:06:37,259 --> 00:06:47,147
+And you didn't need to own Nvidia shares to feel it. In October, Nvidia was about eight and a half percent of the biggest S&P 500 fund.
+
+52
+00:06:47,397 --> 00:06:58,917
+Put ten thousand dollars in that fund, and about eight hundred and fifty of it sits in one company. A nineteen percent drop in that slice takes roughly a hundred and sixty dollars off your total.
+
+53
+00:06:59,167 --> 00:07:02,767
+Teacher: My retirement fund dropped because of one man's private life?
+
+54
+00:07:02,917 --> 00:07:06,637
+Teacher: Your retirement fund is about one twelfth Nvidia.
+
+55
+00:07:06,787 --> 00:07:09,091
+Teacher: I thought I was diversified.
+
+56
+00:07:09,241 --> 00:07:12,889
+Teacher: You are. Just not evenly.
+
+57
+00:07:13,289 --> 00:07:28,049
+To be fair to the market, it wasn't only pricing an empty chair. It was pricing national security questions too, and whether Washington would make it harder to sell chips abroad. A person and a policy, tangled together.
+
+58
+00:07:30,250 --> 00:07:41,601
+Tuesday, November seventeenth. For the first time in its history, Nvidia reports results without Jensen Huang. Kress reads them as chief executive.
+
+59
+00:07:41,851 --> 00:07:52,795
+Revenue for the quarter: one hundred and fifteen point eight billion dollars. Analysts expected about a hundred and nine. Sales more than doubled in a year.
+
+60
+00:07:53,045 --> 00:08:02,358
+That's about one point two seven billion dollars a day. Fifty-three million dollars every hour, including the hours everyone was asleep.
+
+61
+00:08:02,608 --> 00:08:09,807
+And ninety-three cents of every dollar came from data centres, the warehouses of chips that train and run A I.
+
+62
+00:08:10,057 --> 00:08:22,129
+She forecast about a hundred and thirty billion for the next quarter, and raised the growth forecast for next year from seventy percent to seventy-five. The stock rose more than four percent after hours.
+
+63
+00:08:22,379 --> 00:08:32,484
+On the same call, the new chair said the company, quote, does not intend to reinstate Jensen as CEO. Reporters noticed Kress never said Huang's name.
+
+64
+00:08:32,884 --> 00:08:34,827
+Teacher: Record quarter.
+
+65
+00:08:34,947 --> 00:08:37,395
+Teacher: Stock up four percent.
+
+66
+00:08:37,515 --> 00:08:39,891
+Teacher: So the founder didn't matter?
+
+67
+00:08:40,041 --> 00:08:42,777
+Teacher: Ask me again in three years.
+
+68
+00:08:43,177 --> 00:09:00,049
+She has a point. Those chips were designed years earlier, and ordered months ago. A quarter like this is an orchard harvest. The fruit is real, but somebody else planted the trees. It tells you nothing about what gets planted next.
+
+69
+00:09:02,249 --> 00:09:14,105
+Outside the boardroom, the pressure was building the other way. An internal post asking the board to listen to staff drew more than sixteen hundred comments, many calling for Huang's return.
+
+70
+00:09:14,355 --> 00:09:24,171
+Two big investors asked the board to keep a return on the table. And President Trump publicly urged the board, again and again, to bring him back.
+
+71
+00:09:24,421 --> 00:09:35,317
+The board looked outside too. The Financial Times reported it approached Rene Haas, the boss of chip designer Arm, who once spent seven years at Nvidia.
+
+72
+00:09:35,567 --> 00:09:48,695
+Monday, November twenty-third. Eleven days after the resignation, the board voted unanimously to make Huang president and chief executive again. Kress went back to being finance chief.
+
+73
+00:09:48,945 --> 00:09:53,577
+Six days after the chair said it did not intend to do exactly that.
+
+74
+00:09:53,877 --> 00:09:56,997
+Teacher: So my boss's boss's boss is...
+
+75
+00:09:57,117 --> 00:10:00,357
+Teacher: The founder. Again.
+
+76
+00:10:00,477 --> 00:10:02,853
+Teacher: Should I update the org chart?
+
+77
+00:10:02,973 --> 00:10:04,917
+Teacher: Use a pencil.
+
+78
+00:10:05,317 --> 00:10:18,422
+Investors cheered. Nvidia gained close to a trillion dollars of value after the return. And Arm reportedly gave Haas a pay package worth hundreds of millions, to make sure he stayed put.
+
+79
+00:10:18,672 --> 00:10:34,680
+So here's the price tag the market wrote. About eight hundred and fifty billion dollars gone when he left. Close to a trillion back when he returned. Other news moved the stock too. But the size of those swings is the answer.
+
+80
+00:10:34,930 --> 00:10:40,570
+For a few weeks, one person was priced like one of the most valuable things on Earth.
+
+81
+00:10:42,870 --> 00:10:48,966
+A founder who returns brings everything attached to him. Including the questions.
+
+82
+00:10:49,216 --> 00:11:04,528
+On December first, Huang spent about twelve hours behind closed doors with House committees. Two days later, he testified in public to the Senate Banking Committee, about export controls, chips that may have reached China, and Megaspeed.
+
+83
+00:11:04,778 --> 00:11:13,514
+He said Nvidia had complied with all US export laws. Several lawmakers left angry, and promised more hearings.
+
+84
+00:11:13,764 --> 00:11:28,068
+Friday, December fourth. A news report said Nvidia would miss the deadline for its quarterly filing with the SEC. That evening, the company confirmed it, and said it expects to file by December ninth.
+
+85
+00:11:28,318 --> 00:11:38,182
+The shares fell almost eight percent that day, to a hundred and thirty-eight dollars and eighty-one cents. About forty-two percent below the October record.
+
+86
+00:11:38,432 --> 00:11:52,544
+From a peak near five point eight eight trillion dollars, to about three point three five. Around two and a half trillion dollars gone in seven weeks. That's roughly three hundred dollars for every person on the planet.
+
+87
+00:11:52,794 --> 00:12:09,042
+Fairness check. A chill over A I spending hit the whole sector. But from the end of August to December fourth, the big tech fund fell about fourteen percent. Nvidia fell thirty-seven. More than twice as far.
+
+88
+00:12:09,292 --> 00:12:12,820
+Teacher: So he came back, and the stock still fell.
+
+89
+00:12:12,940 --> 00:12:15,628
+Teacher: He came back with his calendar.
+
+90
+00:12:15,748 --> 00:12:17,620
+Teacher: What's in it?
+
+91
+00:12:17,740 --> 00:12:19,612
+Teacher: Hearings.
+
+92
+00:12:20,012 --> 00:12:31,100
+That's the other side of key person risk. When one person is the plan, that person's problems become the company's problems. In the chair, or out of it.
+
+93
+00:12:33,300 --> 00:12:40,116
+Nvidia isn't the first giant to lose its leader to a scandal. It's the first one this big.
+
+94
+00:12:40,366 --> 00:12:53,014
+August 2010. HP's chief executive, Mark Hurd, resigns after an internal investigation, linked to his relationship with a contractor, finds inaccurate expense reports.
+
+95
+00:12:53,264 --> 00:13:09,656
+June 2018. Intel's chief executive, Brian Krzanich, resigns over a past consensual relationship with an employee. The finance chief, Bob Swan, steps in as interim boss, and later gets the job for good.
+
+96
+00:13:09,906 --> 00:13:19,914
+Under him, Intel's next manufacturing step keeps slipping. In 2021, the board hands the job to an engineer, Pat Gelsinger.
+
+97
+00:13:20,164 --> 00:13:32,620
+And then there's Apple, which lost Steve Jobs twice. In 1985 he was pushed out. Twelve years later, Apple was close to running out of cash, and brought him back.
+
+98
+00:13:32,870 --> 00:13:47,558
+In 2011, Jobs picked his own successor: Tim Cook, who had run Apple's operations for years. Apple was worth about three hundred and fifty billion dollars then. This November, about five trillion.
+
+99
+00:13:47,808 --> 00:13:54,888
+The lesson isn't that founders can't be replaced. It's that the handover has to be built in advance.
+
+100
+00:13:55,088 --> 00:14:07,832
+Think of a football club where one player is the captain, the coach, and the penalty taker. Losing him for a match is survivable. Losing him with nobody on the bench is how seasons end.
+
+101
+00:14:10,032 --> 00:14:13,680
+Back to that Thursday morning, and the empty chair.
+
+102
+00:14:13,930 --> 00:14:25,522
+Run day to day, Nvidia without Huang did fine. A record quarter. A bigger forecast. Forty-two thousand people kept shipping chips.
+
+103
+00:14:25,772 --> 00:14:39,596
+But the market was never really pricing this quarter's chips. It was pricing the next big decision. Who signs off on the next CUDA, the bet that earns almost nothing for six years, and then changes everything?
+
+104
+00:14:39,846 --> 00:14:48,366
+For eleven days, the honest answer was: nobody knows. And not knowing cost hundreds of billions of dollars.
+
+105
+00:14:48,616 --> 00:14:57,568
+Today the founder is back, the board has its first chair, the investigations are still open, and there is still no successor anyone has named.
+
+106
+00:14:57,868 --> 00:15:03,172
+The chair is full again. The question it raised is still empty.

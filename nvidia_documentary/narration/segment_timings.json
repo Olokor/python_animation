@@ -1,0 +1,482 @@
+[
+  {
+    "scene_id": "INTRO",
+    "chapter": "Cold Open",
+    "start": 0.0,
+    "end": 6.0,
+    "duration": 6.0,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH01_SC01",
+    "chapter": "The Company Nobody Expected to Dominate",
+    "start": 6.0,
+    "end": 34.167,
+    "duration": 28.167,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH01_SC02",
+    "chapter": "The Company Nobody Expected to Dominate",
+    "start": 34.167,
+    "end": 56.333,
+    "duration": 22.166,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH01_SC03",
+    "chapter": "The Company Nobody Expected to Dominate",
+    "start": 56.333,
+    "end": 78.599,
+    "duration": 22.266,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH01_SC04",
+    "chapter": "The Company Nobody Expected to Dominate",
+    "start": 78.599,
+    "end": 100.066,
+    "duration": 21.467,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH02_TITLE",
+    "chapter": "The Man Behind the Company",
+    "start": 100.066,
+    "end": 105.099,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH02_SC01",
+    "chapter": "The Man Behind the Company",
+    "start": 105.099,
+    "end": 133.766,
+    "duration": 28.667,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH02_SC02",
+    "chapter": "The Man Behind the Company",
+    "start": 133.766,
+    "end": 164.532,
+    "duration": 30.766,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH02_SC03",
+    "chapter": "The Man Behind the Company",
+    "start": 164.532,
+    "end": 190.897,
+    "duration": 26.365,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH02_SC04",
+    "chapter": "The Man Behind the Company",
+    "start": 190.897,
+    "end": 220.431,
+    "duration": 29.533,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH02_SC04B",
+    "chapter": "The Man Behind the Company",
+    "start": 220.431,
+    "end": 243.297,
+    "duration": 22.866,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH02_SC05",
+    "chapter": "The Man Behind the Company",
+    "start": 243.297,
+    "end": 275.463,
+    "duration": 32.166,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH03_TITLE",
+    "chapter": "The NV1 Disaster",
+    "start": 275.463,
+    "end": 280.496,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH03_SC01",
+    "chapter": "The NV1 Disaster",
+    "start": 280.496,
+    "end": 307.963,
+    "duration": 27.466,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH03_SC02",
+    "chapter": "The NV1 Disaster",
+    "start": 307.963,
+    "end": 343.328,
+    "duration": 35.366,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH03_SC03",
+    "chapter": "The NV1 Disaster",
+    "start": 343.328,
+    "end": 375.294,
+    "duration": 31.966,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH03_SC04",
+    "chapter": "The NV1 Disaster",
+    "start": 375.294,
+    "end": 400.46,
+    "duration": 25.166,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH03_SC05",
+    "chapter": "The NV1 Disaster",
+    "start": 400.46,
+    "end": 430.192,
+    "duration": 29.732,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH03_SC06",
+    "chapter": "The NV1 Disaster",
+    "start": 430.192,
+    "end": 456.258,
+    "duration": 26.066,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH04_TITLE",
+    "chapter": "The Gaming Revolution",
+    "start": 456.258,
+    "end": 461.291,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH04_SC01",
+    "chapter": "The Gaming Revolution",
+    "start": 461.291,
+    "end": 489.657,
+    "duration": 28.366,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH04_SC02",
+    "chapter": "The Gaming Revolution",
+    "start": 489.657,
+    "end": 515.924,
+    "duration": 26.267,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH04_SC03",
+    "chapter": "The Gaming Revolution",
+    "start": 515.924,
+    "end": 543.49,
+    "duration": 27.566,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH04_SC04",
+    "chapter": "The Gaming Revolution",
+    "start": 543.49,
+    "end": 572.456,
+    "duration": 28.966,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH04_SC05",
+    "chapter": "The Gaming Revolution",
+    "start": 572.456,
+    "end": 609.889,
+    "duration": 37.433,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH05_TITLE",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 609.889,
+    "end": 614.923,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH05_SC01",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 614.923,
+    "end": 645.689,
+    "duration": 30.766,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH05_SC02",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 645.689,
+    "end": 668.255,
+    "duration": 22.567,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH05_SC03",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 668.255,
+    "end": 693.587,
+    "duration": 25.332,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH05_SC04",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 693.587,
+    "end": 721.952,
+    "duration": 28.365,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH05_SC05",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 721.952,
+    "end": 750.819,
+    "duration": 28.867,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH05_SC06",
+    "chapter": "CUDA: The Bet That Changed Everything",
+    "start": 750.819,
+    "end": 782.385,
+    "duration": 31.567,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH06_TITLE",
+    "chapter": "The Bet on Researchers",
+    "start": 782.385,
+    "end": 787.419,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH06_SC01",
+    "chapter": "The Bet on Researchers",
+    "start": 787.419,
+    "end": 809.218,
+    "duration": 21.8,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH06_SC02",
+    "chapter": "The Bet on Researchers",
+    "start": 809.218,
+    "end": 840.784,
+    "duration": 31.566,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH06_SC03",
+    "chapter": "The Bet on Researchers",
+    "start": 840.784,
+    "end": 873.949,
+    "duration": 33.165,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH06_SC03B",
+    "chapter": "The Bet on Researchers",
+    "start": 873.949,
+    "end": 905.315,
+    "duration": 31.366,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH06_SC04",
+    "chapter": "The Bet on Researchers",
+    "start": 905.315,
+    "end": 938.78,
+    "duration": 33.464,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH07_TITLE",
+    "chapter": "The 2012 Breakthrough",
+    "start": 938.78,
+    "end": 943.813,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH07_SC01",
+    "chapter": "The 2012 Breakthrough",
+    "start": 943.813,
+    "end": 971.579,
+    "duration": 27.766,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH07_SC02",
+    "chapter": "The 2012 Breakthrough",
+    "start": 971.579,
+    "end": 998.112,
+    "duration": 26.532,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH07_SC03",
+    "chapter": "The 2012 Breakthrough",
+    "start": 998.112,
+    "end": 1031.045,
+    "duration": 32.933,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH07_SC04",
+    "chapter": "The 2012 Breakthrough",
+    "start": 1031.045,
+    "end": 1059.378,
+    "duration": 28.333,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH07_SC05",
+    "chapter": "The 2012 Breakthrough",
+    "start": 1059.378,
+    "end": 1093.543,
+    "duration": 34.165,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_TITLE",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1093.543,
+    "end": 1098.576,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH08_SC01",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1098.576,
+    "end": 1126.309,
+    "duration": 27.733,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_SC02",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1126.309,
+    "end": 1151.842,
+    "duration": 25.533,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_SC03",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1151.842,
+    "end": 1178.775,
+    "duration": 26.933,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_SC04",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1178.775,
+    "end": 1204.441,
+    "duration": 25.666,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_SC04B",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1204.441,
+    "end": 1230.807,
+    "duration": 26.366,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_SC05",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1230.807,
+    "end": 1265.573,
+    "duration": 34.766,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH08_SC06",
+    "chapter": "NVIDIA Becomes an AI Powerhouse",
+    "start": 1265.573,
+    "end": 1293.206,
+    "duration": 27.632,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH09_TITLE",
+    "chapter": "What Happens Next?",
+    "start": 1293.206,
+    "end": 1298.239,
+    "duration": 5.033,
+    "has_narration": false
+  },
+  {
+    "scene_id": "CH09_SC01",
+    "chapter": "What Happens Next?",
+    "start": 1298.239,
+    "end": 1321.005,
+    "duration": 22.766,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH09_SC02",
+    "chapter": "What Happens Next?",
+    "start": 1321.005,
+    "end": 1351.572,
+    "duration": 30.567,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH09_SC03",
+    "chapter": "What Happens Next?",
+    "start": 1351.572,
+    "end": 1378.205,
+    "duration": 26.633,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH09_SC03B",
+    "chapter": "What Happens Next?",
+    "start": 1378.205,
+    "end": 1404.671,
+    "duration": 26.466,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH09_SC04",
+    "chapter": "What Happens Next?",
+    "start": 1404.671,
+    "end": 1430.604,
+    "duration": 25.933,
+    "has_narration": true
+  },
+  {
+    "scene_id": "CH09_SC05",
+    "chapter": "What Happens Next?",
+    "start": 1430.604,
+    "end": 1458.77,
+    "duration": 28.165,
+    "has_narration": true
+  },
+  {
+    "scene_id": "OUTRO",
+    "chapter": "Outro",
+    "start": 1458.77,
+    "end": 1467.77,
+    "duration": 9.0,
+    "has_narration": true
+  }
+]

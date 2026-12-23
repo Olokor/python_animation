@@ -1,0 +1,1 @@
+So give your class a dunder add method, and plus works on it. Here, Vec one two plus Vec three one gives Vec four three.

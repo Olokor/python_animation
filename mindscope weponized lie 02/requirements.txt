@@ -1,0 +1,8 @@
+# final merge (required)
+edge-tts>=6.1
+numpy>=1.24
+# optional: faster bed rebuild
+scipy
+# optional: re-rendering scenes
+manim>=0.18
+manim-voiceover>=0.3

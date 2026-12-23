@@ -1,0 +1,1 @@
+Its successor, Alpha Genome two, works differently. You hand it a stretch of about one million letters, and you name a kind of cell.

@@ -1,0 +1,22 @@
+{
+  "query": {
+    "area_m2": 120,
+    "bedrooms": 3,
+    "distance_to_city_km": 6.0
+  },
+  "knn_neighbor_prices_usd": [
+    181439.72,
+    188812.7,
+    186604.84,
+    198992.69,
+    122805.01
+  ],
+  "knn_prediction_usd": 175730.992,
+  "logistic_probability": 0.5541018613683265,
+  "logistic_class_at_0_5": 1,
+  "metrics": {
+    "knn_test_mae_usd": 22977.86254,
+    "logistic_test_accuracy": 0.58,
+    "logistic_test_roc_auc": 0.604301948051948
+  }
+}

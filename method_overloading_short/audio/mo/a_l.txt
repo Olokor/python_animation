@@ -1,0 +1,1 @@
+So the difference is who chooses. In Java, the compiler chooses, from the parameter list, before the program runs.

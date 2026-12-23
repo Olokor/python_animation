@@ -1,0 +1,14 @@
+{
+  "scene": "Outro",
+  "fps": 30.0,
+  "duration": 17.6667,
+  "beats": [
+    {
+      "id": "o01",
+      "text": "If this changed how you look at your paycheck, subscribe to MindScope. Next time, we go deeper on one of these ideas.",
+      "start": 0.0,
+      "end": 16.1667,
+      "planned": 16.0
+    }
+  ]
+}

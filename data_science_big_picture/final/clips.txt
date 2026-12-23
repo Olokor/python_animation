@@ -1,0 +1,7 @@
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene1_Intro.mp4'
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene2_Hierarchy.mp4'
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene3_Analytics.mp4'
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene4_ML.mp4'
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene5_Deep.mp4'
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene6_LLM.mp4'
+file 'C:/Users/Dev_0/Desktop/python_animation/data_science_big_picture/media/videos/data_science_big_picture/1080p30/Scene7_BigPicture.mp4'

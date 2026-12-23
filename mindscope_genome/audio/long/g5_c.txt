@@ -1,0 +1,1 @@
+It tells you how active the genes there will be, and how open the DNA is. It learned from over one hundred million single cell profiles, from humans and mice.

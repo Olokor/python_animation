@@ -1,0 +1,1 @@
+Same idea for times. Dunder mul lets you scale a vector. Vec one two times three gives Vec three six.

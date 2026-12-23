@@ -1,0 +1,883 @@
+1
+00:00:00,400 --> 00:00:06,184
+Robot: Today, I'm buying my first car! I saved for years!
+
+2
+00:00:06,504 --> 00:00:17,376
+Seller: My friend! Look at this beauty. A twenty eighteen Focus. Only sixteen thousand, nine hundred and ninety five pounds!
+
+3
+00:00:17,696 --> 00:00:25,544
+Robot: Wow! And the blue one? It's a Focus too. And it's from the same year.
+
+4
+00:00:25,864 --> 00:00:31,792
+Seller: Ah. That one is ten thousand, two hundred and ninety five.
+
+5
+00:00:32,112 --> 00:00:41,328
+Robot: Same car. Same year. And the red one costs almost seven thousand pounds more. Why?
+
+6
+00:00:41,648 --> 00:00:45,920
+Seller: It's a special price. For special people!
+
+7
+00:00:46,240 --> 00:00:48,112
+Robot: I'm special?!
+
+8
+00:00:48,432 --> 00:00:51,216
+Teacher: Robot. Put your wallet away.
+
+9
+00:00:52,085 --> 00:01:01,061
+Teacher: These two adverts are real. And in this video, you'll build a machine that looks at any car and tells you. Fair price, bargain, or rip off.
+
+10
+00:01:01,381 --> 00:01:12,805
+It learns from almost eighteen thousand real adverts. You type the code with us, one small step at a time. And you don't need to know anything about machine learning.
+
+11
+00:01:13,126 --> 00:01:14,998
+Robot: And my money?
+
+12
+00:01:15,318 --> 00:01:19,158
+Teacher: Stays in your pocket, until the machine has seen both cars.
+
+13
+00:01:21,628 --> 00:01:25,347
+Teacher: So, how would your uncle check a price, without a computer?
+
+14
+00:01:25,668 --> 00:01:33,900
+Robot: He'd look at other cars. The same kind, the same age. And he'd see what people ask for them.
+
+15
+00:01:34,219 --> 00:01:40,195
+Teacher: That's the whole trick! Look at many cars, and learn what a car like this one usually costs.
+
+16
+00:01:40,516 --> 00:01:47,644
+Teacher: What we know about the car, those are the clues. How old is it? How far did it drive? How big is the engine?
+
+17
+00:01:47,963 --> 00:01:50,340
+Teacher: And what we want to guess is the price.
+
+18
+00:01:50,659 --> 00:01:54,715
+Robot: Clues go in. A price comes out!
+
+19
+00:01:55,036 --> 00:02:02,403
+When a machine learns from examples to guess a number, we call it regression. That's all the word means.
+
+20
+00:02:04,873 --> 00:02:22,466
+Time to code. We use a notebook. You write a little code, you run it, and the answer appears right below. The easy way is Google Colab. It runs in your browser, and you install nothing. The link is in the description.
+
+21
+00:02:22,786 --> 00:02:33,921
+The first step opens our file. Pandas is a tool for tables. And read csv reads the file. We call the table, cars.
+
+22
+00:02:34,241 --> 00:02:36,281
+Robot: Nothing happened!
+
+23
+00:02:36,602 --> 00:02:44,713
+Teacher: It did. The table is in the memory now. If you want to see it, you have to ask. Head shows you the first five rows.
+
+24
+00:02:45,033 --> 00:02:48,777
+Robot: Oh! One row is one car!
+
+25
+00:02:49,097 --> 00:02:59,297
+Teacher: And one column is one fact about it. The model. The year. The price that the seller wants, in pounds. And the mileage, that's how many miles it drove.
+
+26
+00:02:59,617 --> 00:03:09,265
+How many cars do we have? Ask for the shape. Seventeen thousand, nine hundred and sixty five rows, and nine columns.
+
+27
+00:03:09,585 --> 00:03:14,145
+Robot: I visited eighteen thousand cars, and my feet don't hurt!
+
+28
+00:03:16,615 --> 00:03:26,407
+Teacher: Never trust a file. Before you use it, look for things that can't be true. The easiest way is to ask for the smallest and the biggest number in every column.
+
+29
+00:03:26,727 --> 00:03:33,519
+Robot: The oldest car is from nineteen ninety six. And the newest is from... twenty sixty?!
+
+30
+00:03:34,389 --> 00:03:39,453
+Robot: A car from the year twenty sixty! Does it fly?
+
+31
+00:03:39,774 --> 00:03:45,509
+Seller: For you, my friend, of course it flies! Small extra fee.
+
+32
+00:03:45,830 --> 00:03:49,070
+Teacher: Somebody typed the wrong number. That's all.
+
+33
+00:03:49,940 --> 00:03:55,268
+Teacher: And there's more. The smallest engine is zero. A car with no engine!
+
+34
+00:03:55,588 --> 00:04:00,388
+Robot: That's not a car. That's a very heavy shopping trolley.
+
+35
+00:04:00,708 --> 00:04:06,036
+Let's count them. Fifty one cars have an engine of zero.
+
+36
+00:04:06,356 --> 00:04:13,892
+Teacher: We can't know the real engine. But it's only fifty one cars, out of almost eighteen thousand. So we take them out.
+
+37
+00:04:14,212 --> 00:04:26,812
+We keep the cars with a year up to twenty twenty. We keep the engines bigger than zero. And then we drop the duplicates. That means the same advert, twice.
+
+38
+00:04:27,132 --> 00:04:31,596
+Robot: Why is that bad? Two is better than one!
+
+39
+00:04:31,915 --> 00:04:39,980
+Teacher: Imagine that a question from your homework is also in your exam. You don't have to understand it. You just remember the answer.
+
+40
+00:04:40,300 --> 00:04:45,627
+After cleaning, we have seventeen thousand, seven hundred and fifty nine cars.
+
+41
+00:04:46,497 --> 00:04:54,009
+Teacher: One more strange thing. The most expensive car in the file is a Focus. Almost fifty five thousand pounds!
+
+42
+00:04:54,329 --> 00:04:57,978
+Robot: Impossible! Throw it out!
+
+43
+00:04:58,298 --> 00:05:07,418
+Teacher: Careful. It has a much bigger engine than a normal Focus. Maybe it's a rare, special one. It's strange, but it isn't impossible.
+
+44
+00:05:07,737 --> 00:05:12,658
+Teacher: So here's the rule. Impossible goes out. Strange stays in.
+
+45
+00:05:15,128 --> 00:05:24,776
+Teacher: When you look at a used car, you don't think, this is from twenty seventeen. You think, this car is three years old. So we make a new column. The age.
+
+46
+00:05:25,096 --> 00:05:35,056
+The newest cars in our file are from twenty twenty. So the age is twenty twenty, minus the year. And then we ask for a picture.
+
+47
+00:05:35,376 --> 00:05:45,168
+Every dot is one car. Further right means older. Higher up means more expensive. What do you see?
+
+48
+00:05:45,488 --> 00:05:49,640
+Robot: It's a slide! Old cars are cheap!
+
+49
+00:05:49,960 --> 00:05:57,256
+Teacher: But look at the new cars, on the left. Some are cheap, and some cost a fortune. So the age isn't the whole story.
+
+50
+00:05:59,726 --> 00:06:07,406
+Teacher: Before our machine learns anything, we prepare its final exam. We take one car out of five, and we hide it in an envelope.
+
+51
+00:06:07,726 --> 00:06:09,598
+Robot: Why?
+
+52
+00:06:09,918 --> 00:06:15,294
+Teacher: Because a good student can answer new questions. Not only the ones from the homework.
+
+53
+00:06:15,614 --> 00:06:18,302
+Robot: And where are my two cars?
+
+54
+00:06:18,622 --> 00:06:24,574
+Teacher: Both are in the envelope. So the machine will never see their prices. Until the end.
+
+55
+00:06:25,444 --> 00:06:39,652
+In code, this is train test split. Test size says how many cars go into the envelope. And random state is the number of the shuffle. Use forty two, and you get the same cars as we do.
+
+56
+00:06:39,972 --> 00:06:48,708
+Fourteen thousand, two hundred and seven cars to learn from. And three thousand, five hundred and fifty two in the envelope.
+
+57
+00:06:51,178 --> 00:06:58,522
+Seller: You want to know the price of a car? Easy! Every car costs twelve thousand pounds!
+
+58
+00:06:58,842 --> 00:07:00,834
+Robot: This rusty one?
+
+59
+00:07:01,154 --> 00:07:03,218
+Seller: Twelve thousand!
+
+60
+00:07:03,538 --> 00:07:05,698
+Robot: And that fast one?
+
+61
+00:07:06,018 --> 00:07:09,810
+Seller: Twelve thousand! I'm a busy man.
+
+62
+00:07:10,680 --> 00:07:19,176
+Teacher: He's lazy. He says the average price, for every car. But he's useful. If our machine can't beat him, it has learned nothing.
+
+63
+00:07:19,496 --> 00:07:25,592
+Teacher: So let's measure how wrong he is. This car costs nine thousand. He says twelve.
+
+64
+00:07:25,912 --> 00:07:29,320
+Robot: He's wrong by three thousand pounds!
+
+65
+00:07:29,640 --> 00:07:32,376
+Teacher: And this one costs fourteen thousand.
+
+66
+00:07:32,696 --> 00:07:35,192
+Robot: Wrong by two thousand!
+
+67
+00:07:35,512 --> 00:07:40,864
+Teacher: Three thousand and two thousand is five thousand. Shared by two cars...
+
+68
+00:07:41,184 --> 00:07:46,296
+Robot: Two thousand five hundred pounds! On every car!
+
+69
+00:07:46,616 --> 00:07:54,728
+That's our score for the whole video. On average, how many pounds are we wrong? Small is good.
+
+70
+00:07:55,598 --> 00:08:12,854
+We write this exam only once. It cuts our learning cars into five piles. It learns from four piles, and tests itself on the last one. Then it swaps, until every pile was the test once. And the envelope stays closed.
+
+71
+00:08:13,174 --> 00:08:24,574
+Now we send the lazy dealer into the exam. His name in the code is Dummy Regressor. And he's wrong by three thousand, seven hundred and thirteen pounds.
+
+72
+00:08:25,444 --> 00:08:31,060
+Robot: Three thousand seven hundred pounds! That's a whole holiday!
+
+73
+00:08:31,380 --> 00:08:37,956
+Teacher: This is the Miss. She eats the money that you lose. The better we get, the thinner she gets.
+
+74
+00:08:38,276 --> 00:08:40,268
+Robot: She's enormous!
+
+75
+00:08:42,738 --> 00:08:54,186
+Teacher: Let's start with one clue. The age. These are the average prices. One year old, about seventeen thousand. Two years, thirteen thousand. Three years, twelve.
+
+76
+00:08:54,506 --> 00:09:01,634
+Teacher: Now we want one simple rule. Start with the price of a new car. Then take away the same amount, for every year.
+
+77
+00:09:01,954 --> 00:09:11,362
+The machine found the best rule. Start at seventeen thousand. And take away one thousand five hundred, for every year.
+
+78
+00:09:11,682 --> 00:09:22,026
+Robot: Let me try! Two years old. Seventeen thousand, minus three thousand. Fourteen thousand pounds!
+
+79
+00:09:22,346 --> 00:09:29,234
+Robot: Four years old. Minus six thousand. Eleven thousand pounds!
+
+80
+00:09:29,554 --> 00:09:32,938
+Teacher: Very good. And a car that's twelve years old?
+
+81
+00:09:33,258 --> 00:09:42,810
+Robot: Twelve times fifteen hundred is eighteen thousand. Seventeen, minus eighteen... Minus one thousand pounds?
+
+82
+00:09:43,680 --> 00:09:49,392
+Seller: Please. Take this car. I'll pay you a thousand pounds!
+
+83
+00:09:49,712 --> 00:09:52,160
+Robot: I love machine learning!
+
+84
+00:09:52,480 --> 00:09:58,072
+Teacher: That can't be right. We'll fix it soon. First, let's see how good the rule is.
+
+85
+00:09:58,942 --> 00:10:11,230
+In the notebook, we make a model, and we call it line. Then we tell it to fit. Fit means, go and learn. And it prints the two numbers of our rule.
+
+86
+00:10:11,550 --> 00:10:18,870
+Now the exam. With only the age, we're wrong by two thousand, seven hundred and six pounds.
+
+87
+00:10:19,740 --> 00:10:24,492
+Robot: I saved a thousand pounds! With one clue!
+
+88
+00:10:24,812 --> 00:10:30,020
+Teacher: And you just learned simple linear regression. One clue, one straight line.
+
+89
+00:10:32,490 --> 00:10:34,626
+Teacher: What else could tell us the price?
+
+90
+00:10:34,946 --> 00:10:42,074
+Robot: The mileage! A car that drove a lot is tired. So it must be cheaper!
+
+91
+00:10:42,394 --> 00:10:46,930
+Two clues then. The age, and the mileage.
+
+92
+00:10:47,250 --> 00:10:57,426
+Robot: I'll type it! And run! Aaah! Red! Red everywhere! I broke the computer!
+
+93
+00:10:57,746 --> 00:11:06,266
+Teacher: You broke nothing. Everybody gets red errors, every day. Here's the secret. Don't read all of it. Read the last line.
+
+94
+00:11:06,586 --> 00:11:09,346
+Robot: Mileage, not in index.
+
+95
+00:11:09,666 --> 00:11:17,586
+Teacher: Look closely. You typed a big M. In the table, it's a small m. For Python, those are two different words.
+
+96
+00:11:17,906 --> 00:11:26,282
+Robot: One letter? Python is worse than my grandmother. Okay. Small m. Run!
+
+97
+00:11:26,602 --> 00:11:30,250
+Two thousand, six hundred and ninety five.
+
+98
+00:11:30,570 --> 00:11:34,962
+Robot: That's only eleven pounds better! Why?
+
+99
+00:11:35,832 --> 00:11:40,152
+Teacher: Think about it. What happens to the miles, when a car gets older?
+
+100
+00:11:40,472 --> 00:11:45,008
+Robot: They go up. Every year, it drives more.
+
+101
+00:11:45,328 --> 00:11:53,320
+Teacher: So the old cars are also the cars with many miles. The two clues are like twins. They tell you almost the same story.
+
+102
+00:11:53,640 --> 00:12:01,944
+When you've heard the story from one twin, the other twin can't surprise you. A good clue is a clue that tells you something new.
+
+103
+00:12:04,414 --> 00:12:08,806
+Teacher: So, take two cars with the same age. What could still be different?
+
+104
+00:12:09,126 --> 00:12:13,590
+Robot: One is tiny. And the other one is a monster!
+
+105
+00:12:13,910 --> 00:12:16,838
+Teacher: So let's give the machine the size of the engine.
+
+106
+00:12:17,158 --> 00:12:29,710
+We put three clues in a list. The age, the mileage, and the engine. The same model, and the same exam. One thousand, nine hundred and fourteen.
+
+107
+00:12:30,580 --> 00:12:36,100
+Robot: Almost eight hundred pounds better! The engine is a good clue!
+
+108
+00:12:36,420 --> 00:12:49,404
+Teacher: Now every clue has its own price tag, like a bill in a restaurant. One year takes away twelve hundred pounds. A thousand miles take away seventy. And one litre of engine adds six thousand two hundred.
+
+109
+00:12:49,724 --> 00:12:57,596
+Teacher: So write me a bill. The car is two years old. It drove twenty thousand miles. And it has a one litre engine.
+
+110
+00:12:57,916 --> 00:13:05,020
+Robot: The start is nine thousand three hundred. Two years, minus two thousand four hundred.
+
+111
+00:13:05,340 --> 00:13:13,548
+Robot: Twenty times seventy, minus one thousand four hundred. And one litre, plus six thousand two hundred.
+
+112
+00:13:13,868 --> 00:13:20,228
+Robot: Together, eleven thousand seven hundred pounds! I wrote a price tag!
+
+113
+00:13:20,548 --> 00:13:27,076
+This is multiple linear regression. Multiple just means, more than one clue.
+
+114
+00:13:29,546 --> 00:13:38,018
+Seller: This one is a small family car. And that one is a sports car. Same age, same miles!
+
+115
+00:13:38,338 --> 00:13:40,546
+Robot: So the same price?
+
+116
+00:13:40,866 --> 00:13:45,978
+Seller: Ha! Ha! Ha! No.
+
+117
+00:13:46,848 --> 00:13:52,896
+Teacher: The name of the car is a clue too. But a name is a word. And you can't multiply a word.
+
+118
+00:13:53,216 --> 00:14:01,976
+Robot: Then every name gets a number! Fiesta is one. Focus is two. Mustang is three!
+
+119
+00:14:02,296 --> 00:14:08,056
+Teacher: So a Mustang is three Fiestas? And if you add a Fiesta and a Focus, you get a Mustang?
+
+120
+00:14:08,376 --> 00:14:10,416
+Robot: Can I try that?
+
+121
+00:14:10,736 --> 00:14:17,600
+Teacher: No. We use switches. Every name gets its own switch. On is one, and off is zero.
+
+122
+00:14:17,920 --> 00:14:25,480
+Robot: My car is a Focus. So the Focus switch is one. And all the others are zero!
+
+123
+00:14:26,350 --> 00:14:40,222
+Pandas does it for us. Get dummies turns every word into switches. The name, the fuel, and the gearbox. Then we join them to our table, and cut it again, with the same shuffle.
+
+124
+00:14:40,542 --> 00:14:46,686
+Robot: Zeros, zeros, and one single one. I can see the Focus!
+
+125
+00:14:47,006 --> 00:14:54,926
+We add the switches to our clues, and we ask the exam. One thousand, three hundred and eighty three pounds.
+
+126
+00:14:55,796 --> 00:15:05,372
+Teacher: And these are the price tags of the names, compared with a Fiesta. A Focus adds two thousand two hundred pounds. A Mustang adds nine thousand.
+
+127
+00:15:05,692 --> 00:15:11,644
+Robot: And the Ka plus takes away three thousand eight hundred. Poor little car.
+
+128
+00:15:11,964 --> 00:15:19,260
+In books, these switches are called one hot encoding. One is hot, and all the others are cold.
+
+129
+00:15:21,730 --> 00:15:24,922
+Teacher: Do you remember the car that paid you a thousand pounds?
+
+130
+00:15:25,242 --> 00:15:27,474
+Robot: My favourite car!
+
+131
+00:15:27,794 --> 00:15:37,514
+Teacher: Our rule takes away the same money, every year. But real cars don't do that. In the first years, they lose a lot. Later, they lose only a little.
+
+132
+00:15:37,834 --> 00:15:44,578
+Robot: Like hot tea! First it cools down fast. And then slowly!
+
+133
+00:15:44,898 --> 00:15:55,290
+Teacher: Exactly! So our line has to bend. We take away money for every year. And then we give a little back. The age, times the age, times one hundred.
+
+134
+00:15:55,610 --> 00:16:03,602
+Teacher: Start at eighteen thousand eight hundred. Take away two thousand five hundred for every year. Try a car that's five years old.
+
+135
+00:16:03,922 --> 00:16:16,210
+Robot: Five years, minus twelve thousand five hundred. Five times five is twenty five, so I give back two thousand five hundred. That's eight thousand eight hundred!
+
+136
+00:16:16,530 --> 00:16:22,770
+Teacher: The real average is eight thousand, seven hundred and eighty six. You're wrong by fourteen pounds.
+
+137
+00:16:23,090 --> 00:16:39,026
+Robot: I'm a genius! And twelve years? Minus thirty thousand. Twelve times twelve is one hundred and forty four, so fourteen thousand four hundred back. Three thousand two hundred pounds!
+
+138
+00:16:39,346 --> 00:16:51,178
+So nobody pays you to take an old car any more. This is polynomial regression. It sounds scary. But it's just a clue, times itself.
+
+139
+00:16:52,048 --> 00:17:02,008
+In the notebook, that's one line. Age two is age times age. And the exam says, one thousand, two hundred and eighty one.
+
+140
+00:17:02,878 --> 00:17:06,958
+Robot: We lose only a third of what the lazy dealer loses!
+
+141
+00:17:09,428 --> 00:17:18,548
+Robot: I don't need your eighteen thousand cars. I visited two hundred cars myself! And I wrote everything down!
+
+142
+00:17:18,868 --> 00:17:23,380
+Seller: He was here for nine days. He licked the windows.
+
+143
+00:17:23,700 --> 00:17:26,244
+Robot: It's called data collection.
+
+144
+00:17:27,114 --> 00:17:41,466
+Robot: And I had a brilliant idea. I mix all my clues. The age times the miles. The engine times the age times the age. So five clues became fifty five!
+
+145
+00:17:41,786 --> 00:17:58,394
+Here's the robot's experiment. This cell is long, so pause if you need to. Mix multiplies the clues with each other, up to three at a time. Mine are his two hundred cars. And miss counts how many pounds he's wrong.
+
+146
+00:17:58,714 --> 00:18:07,570
+Robot: On my two hundred cars, I'm wrong by only one thousand, one hundred and sixty five! The best score ever!
+
+147
+00:18:07,890 --> 00:18:10,098
+Teacher: And on cars that you never saw?
+
+148
+00:18:10,418 --> 00:18:18,434
+We have fourteen thousand of those. Let's ask him. Seven thousand, six hundred and nine!
+
+149
+00:18:19,304 --> 00:18:27,920
+Seller: Ha! The robot is worse than me! Twelve thousand, my friend. Always twelve thousand!
+
+150
+00:18:28,790 --> 00:18:30,662
+Teacher: So, what happened?
+
+151
+00:18:30,982 --> 00:18:38,926
+Robot: I knew my two hundred cars by heart. Every scratch. But I didn't understand cars.
+
+152
+00:18:39,246 --> 00:18:45,846
+Teacher: Like a student who learns the old exam by heart. Perfect on the old questions, and lost on the new ones.
+
+153
+00:18:46,166 --> 00:18:52,046
+This is called overfitting. The machine memorised, and it didn't learn.
+
+154
+00:18:54,516 --> 00:18:57,132
+Teacher: How do you stop somebody from memorising?
+
+155
+00:18:57,452 --> 00:18:59,756
+Robot: Take away his brain?
+
+156
+00:19:00,076 --> 00:19:09,724
+Teacher: Nicer than that. We charge him a fee. Every big price tag in his model costs extra. So he only uses a big number when it really helps.
+
+157
+00:19:10,044 --> 00:19:19,428
+Teacher: The first fee is called Ridge. It's the number, times itself. A tag of two costs four. A tag of one hundred costs ten thousand.
+
+158
+00:19:19,748 --> 00:19:26,204
+Robot: So wild numbers are terribly expensive. And small numbers are almost free!
+
+159
+00:19:26,524 --> 00:19:36,268
+Teacher: The second fee is called Lasso. It charges the number itself. So even a tiny useless clue has to pay rent. And if it can't pay, it's thrown out.
+
+160
+00:19:36,588 --> 00:19:40,116
+Robot: Out! And don't come back!
+
+161
+00:19:40,436 --> 00:19:44,708
+And if you use both fees together, it's called Elastic Net.
+
+162
+00:19:45,578 --> 00:20:07,106
+Let's test all three. The same robot, the same two hundred cars. And again, cars that he never saw. Ridge, one thousand, seven hundred and thirteen. Lasso, one thousand, seven hundred and thirty four. And Elastic Net, one thousand, seven hundred and fourteen.
+
+163
+00:20:07,426 --> 00:20:14,698
+Robot: From seven thousand six hundred, down to one thousand seven hundred! With the same cars!
+
+164
+00:20:15,568 --> 00:20:26,728
+And look at Lasso. The robot had fifty five clues. Lasso threw out thirty nine, and kept sixteen. And it's just as good.
+
+165
+00:20:27,048 --> 00:20:36,720
+Teacher: One question is left. How big should the fee be? With a tiny fee, he memorises again. With a huge fee, he's too scared to learn anything.
+
+166
+00:20:37,040 --> 00:20:39,464
+Robot: So somewhere in the middle!
+
+167
+00:20:39,784 --> 00:20:44,848
+Teacher: Yes. And you never guess it. You try a few, and you keep the best.
+
+168
+00:20:47,318 --> 00:20:52,358
+Teacher: But there's something stronger than every clever trick. What would help the robot the most?
+
+169
+00:20:52,678 --> 00:20:54,790
+Robot: More... cars?
+
+170
+00:20:55,110 --> 00:20:56,982
+Teacher: More cars!
+
+171
+00:20:57,852 --> 00:21:12,852
+So we go back to all fourteen thousand cars. We use all our clues, with the switches. And we mix every clue with every other clue, two at a time, with a Ridge fee. One thousand and seventy eight pounds!
+
+172
+00:21:13,721 --> 00:21:17,538
+Robot: Look at her! She's so thin!
+
+173
+00:21:17,857 --> 00:21:24,817
+Teacher: Two hundred cars, you can learn by heart. Fourteen thousand cars, you can't. You have to understand them.
+
+174
+00:21:25,137 --> 00:21:32,337
+Remember that. A fee helps. But more good examples help even more.
+
+175
+00:21:34,807 --> 00:21:38,335
+Robot: It's time! Can I open it?
+
+176
+00:21:38,655 --> 00:21:41,079
+Teacher: First, tell me why it was closed.
+
+177
+00:21:41,399 --> 00:21:48,143
+Robot: Because we tried many models, and we picked the best one. So maybe we were a little lucky.
+
+178
+00:21:48,463 --> 00:21:57,031
+Teacher: Perfect. In this envelope, there are three thousand, five hundred and fifty two cars that our machine has never seen. Open it.
+
+179
+00:21:57,901 --> 00:22:05,365
+The machine guesses every hidden car. And on average, it's wrong by one thousand and thirty two pounds.
+
+180
+00:22:05,685 --> 00:22:09,717
+Robot: It works! It really works!
+
+181
+00:22:10,587 --> 00:22:18,675
+Teacher: Here are all the hidden cars. Further right is the real price. Higher up is our guess. On the line, the guess is perfect.
+
+182
+00:22:18,995 --> 00:22:21,803
+Robot: They're almost all on the line!
+
+183
+00:22:22,123 --> 00:22:30,811
+The lazy dealer loses three thousand, six hundred and sixty eight pounds on these cars. We lose one thousand and thirty two.
+
+184
+00:22:31,131 --> 00:22:39,819
+Teacher: There's one more score, called R squared. Zero is as bad as the lazy dealer. One is perfect. We got zero point nine one.
+
+185
+00:22:42,289 --> 00:22:47,857
+Robot: Mister seller! I'm back! And I brought a friend.
+
+186
+00:22:48,177 --> 00:22:50,049
+Seller: A laptop?
+
+187
+00:22:50,369 --> 00:22:52,241
+Robot: A judge.
+
+188
+00:22:53,111 --> 00:23:04,511
+We give the machine both cars. The age, the miles, the engine. But not the price. Then we put the fair price next to the real one.
+
+189
+00:23:04,831 --> 00:23:15,247
+The red car. The seller wants sixteen thousand, nine hundred and ninety five. The machine says, thirteen thousand, five hundred and nine.
+
+190
+00:23:15,567 --> 00:23:20,943
+Robot: Three thousand five hundred pounds too much! Rip off!
+
+191
+00:23:21,263 --> 00:23:31,919
+And the blue car. The seller wants ten thousand, two hundred and ninety five. The machine says, twelve thousand, nine hundred and eighty eight.
+
+192
+00:23:32,239 --> 00:23:35,839
+Robot: It's a bargain! I'll take it!
+
+193
+00:23:36,709 --> 00:23:39,229
+Teacher: Wait. Why is it so cheap?
+
+194
+00:23:39,549 --> 00:23:41,901
+Robot: Because he's a nice man?
+
+195
+00:23:42,221 --> 00:23:45,341
+Teacher: Robot. What does our machine not know?
+
+196
+00:23:45,661 --> 00:23:54,949
+Robot: It never saw the car. It doesn't know about scratches. Or an accident. Or... what's that smell?
+
+197
+00:23:55,269 --> 00:23:59,013
+Seller: That's not a smell. That's history.
+
+198
+00:23:59,883 --> 00:24:09,243
+Teacher: So the machine doesn't say, buy this car. It says, look closer. The red one may have expensive extras. And the blue one may have a secret.
+
+199
+00:24:09,563 --> 00:24:17,411
+That's what a good model does. It doesn't replace your brain. It shows your brain where to look.
+
+200
+00:24:19,881 --> 00:24:34,689
+A good project also shows its worst mistake. Here it is. A small Focus, for twenty five thousand, nine hundred and ninety eight pounds. Our machine said thirteen thousand, seven hundred and eight.
+
+201
+00:24:35,009 --> 00:24:42,497
+Teacher: Maybe it's a special car. Maybe somebody typed the wrong price. We don't know. And it's fine to say that.
+
+202
+00:24:42,817 --> 00:24:51,313
+Last step. We save the machine in a file. Tomorrow, you can open it, and it still knows everything.
+
+203
+00:24:52,183 --> 00:25:02,359
+Teacher: And be careful. These adverts are from around twenty twenty. Since then, car prices have changed. So for a car today, you need adverts from today.
+
+204
+00:25:02,679 --> 00:25:06,495
+Robot: A model gets old. Like milk.
+
+205
+00:25:06,815 --> 00:25:08,687
+Teacher: Like milk.
+
+206
+00:25:11,157 --> 00:25:18,093
+Teacher: Quick test! Answer before the robot does. A car in your file was built in the year twenty sixty.
+
+207
+00:25:18,413 --> 00:25:21,629
+Robot: Impossible! Out!
+
+208
+00:25:21,949 --> 00:25:24,709
+Teacher: You add a new clue, and the score doesn't move.
+
+209
+00:25:25,029 --> 00:25:29,229
+Robot: It's a twin! It told me nothing new!
+
+210
+00:25:29,549 --> 00:25:32,789
+Teacher: Great on your own cars, and terrible on new ones.
+
+211
+00:25:33,109 --> 00:25:39,349
+Robot: Memorised! Charge a fee! Or bring more cars!
+
+212
+00:25:39,669 --> 00:25:42,693
+Teacher: A car is much cheaper than the machine says.
+
+213
+00:25:43,013 --> 00:25:46,589
+Robot: Look closer. And smell it.
+
+214
+00:25:47,459 --> 00:26:03,563
+Now your homework. On the same page, you'll find files for other car makers. Change one word in the first step, and run the whole notebook again. How many pounds is your machine wrong? Write it in the comments.
+
+215
+00:26:04,433 --> 00:26:08,345
+Seller: So, my friend. You take the blue one?
+
+216
+00:26:08,665 --> 00:26:18,457
+Robot: First, three questions. Did it have an accident? Can my mechanic look at it? And can we open the windows?
+
+217
+00:26:18,777 --> 00:26:22,737
+Seller: In twenty years, nobody ever asked me that.
+
+218
+00:26:23,057 --> 00:26:28,169
+Would you buy the blue car? Tell us why, or why not.
+
+219
+00:26:28,489 --> 00:26:30,409
+Teacher: I'm proud of you, robot.
+
+220
+00:26:30,729 --> 00:26:34,305
+Robot: Teacher? Am I conscious yet?
+
+221
+00:26:34,625 --> 00:26:38,105
+Teacher: You didn't believe a price. That's a good start.

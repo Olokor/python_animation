@@ -1,0 +1,1 @@
+Rung four. Let us train it. First, an easier puzzle. O R. A point is red when at least one input is on. Watch the line.

@@ -1,0 +1,1 @@
+Rung five. The fix is almost embarrassingly simple. Stop using one neuron. Use a small layer of them in the middle, called a hidden layer, and feed their answers into one final neuron.

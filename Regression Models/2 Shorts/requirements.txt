@@ -1,0 +1,6 @@
+pycairo
+numpy
+pillow
+edge-tts
+scikit-learn
+opencv-python-headless

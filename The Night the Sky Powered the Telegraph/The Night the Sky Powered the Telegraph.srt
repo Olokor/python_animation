@@ -1,0 +1,155 @@
+1
+00:00:00,400 --> 00:00:06,664
+Boston. Four in the morning, the 2nd of September, 1859.
+
+2
+00:00:06,764 --> 00:00:11,228
+A telegraph operator does something that should switch his line off.
+
+3
+00:00:11,327 --> 00:00:13,943
+He unplugs the batteries.
+
+4
+00:00:14,093 --> 00:00:16,757
+And the messages keep coming.
+
+5
+00:00:16,957 --> 00:00:20,821
+No battery. Still talking.
+
+6
+00:00:21,121 --> 00:00:28,705
+Something else was pushing power through that wire. Something 150 million kilometres away.
+
+7
+00:00:28,905 --> 00:00:30,897
+Teacher: Portland, are you still there?
+
+8
+00:00:30,997 --> 00:00:36,181
+Teacher: Yes. And my battery is sitting in a box under the desk.
+
+9
+00:00:36,332 --> 00:00:38,204
+Teacher: ...Mine too.
+
+10
+00:00:40,103 --> 00:00:47,735
+Rewind about seventeen hours. Near London, astronomer Richard Carrington is drawing sunspots.
+
+11
+00:00:47,835 --> 00:00:55,683
+He never looks straight at the Sun. His telescope throws its image onto a white screen, like a film on a wall.
+
+12
+00:00:55,783 --> 00:01:02,792
+Then he sees something no one had ever written down. And he runs out of the room to find a witness.
+
+13
+00:01:02,991 --> 00:01:05,079
+Teacher: Did the Sun break?
+
+14
+00:01:05,179 --> 00:01:07,051
+Sort of.
+
+15
+00:01:07,251 --> 00:01:15,123
+Two patches of blinding white light, flaring inside the sunspots. The first solar flare anyone recorded.
+
+16
+00:01:15,223 --> 00:01:19,687
+By the time he came back with a witness, they were already fading.
+
+17
+00:01:19,787 --> 00:01:29,555
+Across London, another astronomer, Richard Hodgson, saw the same flash on his own. Two witnesses. No mistake.
+
+18
+00:01:31,355 --> 00:01:39,011
+That night, the sky lit up where auroras almost never appear. Cuba. Hawaii.
+
+19
+00:01:39,111 --> 00:01:43,047
+In Boston, people read the newspaper by its light.
+
+20
+00:01:43,147 --> 00:01:47,851
+But inside the telegraph offices, the machines began to spark.
+
+21
+00:01:47,951 --> 00:01:52,679
+Operators got shocks. Paper caught fire.
+
+22
+00:01:52,779 --> 00:01:55,731
+Teacher: I asked for a quiet night shift.
+
+23
+00:01:55,831 --> 00:01:57,703
+Teacher: You got a light show.
+
+24
+00:01:58,003 --> 00:02:03,667
+Here is why. The flare threw a giant cloud of charged gas at Earth.
+
+25
+00:02:03,767 --> 00:02:07,535
+When it hit, it shook our planet's magnetic field.
+
+26
+00:02:07,635 --> 00:02:12,843
+And a shaking magnetic field pushes electric current into any long wire.
+
+27
+00:02:12,943 --> 00:02:17,479
+A telegraph line is more than a hundred kilometres of long wire.
+
+28
+00:02:17,679 --> 00:02:26,463
+Think of a kitchen tap. You shut your own valve, but someone outside floods the pipes. Water keeps pouring.
+
+29
+00:02:26,663 --> 00:02:29,399
+The storm became the battery.
+
+30
+00:02:31,199 --> 00:02:36,000
+In 2012, the Sun threw another storm, at least as strong.
+
+31
+00:02:36,099 --> 00:02:45,555
+Today the world runs on long wires. Power lines. Undersea cables. Satellites overhead.
+
+32
+00:02:45,656 --> 00:02:50,312
+It missed us. The question is: by how much?
+
+33
+00:02:50,611 --> 00:02:59,804
+First, back to Boston. The batteries stayed unplugged, and the line kept working, because the storm itself was feeding the wire.
+
+34
+00:02:59,903 --> 00:03:05,231
+They sent messages on sky power alone, until the storm calmed down in the morning.
+
+35
+00:03:05,431 --> 00:03:12,439
+And 2012? That storm crossed Earth's path nine days after we had passed that exact spot.
+
+36
+00:03:12,539 --> 00:03:15,683
+It hit a NASA spacecraft instead.
+
+37
+00:03:15,883 --> 00:03:23,611
+A 2013 study by Lloyd's put the cost of a hit like that at up to 2.6 trillion dollars, in North America alone.
+
+38
+00:03:23,811 --> 00:03:27,819
+Nine days. That was the margin.
+
+39
+00:03:28,119 --> 00:03:36,447
+In 1859, the sky ran one telegraph line for a night. Today it would have a lot more wire to choose from.

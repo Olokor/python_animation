@@ -1,0 +1,75 @@
+1
+00:00:00,400 --> 00:00:08,631
+Robot: No coffee, I sleep. Two cups, I'm a genius. Four cups, I can hear colours!
+
+2
+00:00:08,881 --> 00:00:12,721
+Teacher: A straight line can't draw that. One small trick can.
+
+3
+00:00:12,971 --> 00:00:17,507
+Teacher: We'll score your focus from zero to five, and see how coffee changes it.
+
+4
+00:00:17,757 --> 00:00:28,006
+Teacher: Let's put you on a chart. No coffee, one. One cup, four. Two cups, five. Three cups, four again. Four cups, back down to one.
+
+5
+00:00:28,285 --> 00:00:32,725
+Robot: It goes up, and then down. Like a hill.
+
+6
+00:00:33,006 --> 00:00:35,694
+Teacher: Now try to draw a straight line through a hill.
+
+7
+00:00:35,974 --> 00:00:41,206
+Robot: The best I can do is flat. It says coffee does nothing!
+
+8
+00:00:41,486 --> 00:00:50,318
+Teacher: The line isn't stupid. It just can't bend. So we need two forces. One that lifts you up, and one that pulls you back down later.
+
+9
+00:00:50,598 --> 00:01:07,422
+Teacher: The lift is easy. Every cup gives you four points. For the pull, here's the trick. Take the cups, and multiply them by themselves. One times one is one. Two times two is four. Three times three is nine. Four times four is sixteen.
+
+10
+00:01:07,702 --> 00:01:11,446
+Robot: It starts tiny, and then it gets huge!
+
+11
+00:01:11,726 --> 00:01:20,702
+Teacher: And that's exactly what we want from a pull. Weak at first, strong later. So your focus starts at one, we add the lift, and we take away the pull.
+
+12
+00:01:21,252 --> 00:01:27,540
+Robot: One cup. One, plus four, minus one. Four!
+
+13
+00:01:27,820 --> 00:01:34,276
+Robot: Two cups. One, plus eight, minus four. Five!
+
+14
+00:01:34,556 --> 00:01:41,132
+Robot: Three cups. One, plus twelve, minus nine. Four!
+
+15
+00:01:41,412 --> 00:01:51,564
+Robot: Four cups. One, plus sixteen, minus sixteen. Back to one. The coffee took back everything it gave me!
+
+16
+00:01:52,114 --> 00:02:01,786
+So at first the lift wins, and the curve goes up. Later the pull wins, and the curve comes down. That's how you build a bend.
+
+17
+00:02:02,066 --> 00:02:14,449
+This is called polynomial regression. It's a big name for a small trick. Take a clue you already have, multiply it by itself, and use the answer as an extra clue.
+
+18
+00:02:15,000 --> 00:02:19,415
+Robot: So a big scary name, and it was just cups times cups.
+
+19
+00:02:19,665 --> 00:02:24,346
+Teacher: For the Python code and the other models, watch the full lesson on The Code Artist!

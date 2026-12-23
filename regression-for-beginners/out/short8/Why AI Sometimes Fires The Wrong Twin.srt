@@ -1,0 +1,63 @@
+1
+00:00:00,400 --> 00:00:07,408
+Robot: Two clues. Equally good. The A I kept one, and fired the other!
+
+2
+00:00:07,658 --> 00:00:12,385
+Teacher: It wasn't personal. It was about the price. Let me show you.
+
+3
+00:00:12,635 --> 00:00:24,780
+Teacher: A model gives every clue a price tag, which says how much it matters. To keep the model simple, we charge a fee for each one. Ridge charges the number times itself. Lasso charges just the number.
+
+4
+00:00:25,030 --> 00:00:33,549
+Teacher: Now imagine twins. Two clues that say almost the same thing. The size of a flat in square metres, and its size in square feet.
+
+5
+00:00:33,829 --> 00:00:37,262
+Robot: That's one clue, wearing two hats.
+
+6
+00:00:37,542 --> 00:00:47,310
+Teacher: Right. Together, they deserve a price tag of two. They could share it, one each. Or one twin could take it all. Let's see what Ridge charges.
+
+7
+00:00:47,590 --> 00:01:00,454
+Robot: If they share, one times one, plus one times one. Two. If one takes it all, two times two. Four! Sharing is cheaper!
+
+8
+00:01:00,734 --> 00:01:06,158
+Teacher: So with Ridge, the twins share. Now Lasso. It only adds the numbers.
+
+9
+00:01:06,438 --> 00:01:15,438
+Robot: If they share, one plus one. Two. If one takes it all, two. It's the same price!
+
+10
+00:01:15,718 --> 00:01:25,030
+Teacher: So Lasso doesn't care. It usually keeps one twin, and throws out the other. And if the data changes a little, it might throw out the other one instead.
+
+11
+00:01:25,310 --> 00:01:28,478
+Robot: That poor twin didn't do anything wrong!
+
+12
+00:01:28,758 --> 00:01:34,206
+Teacher: And that's the danger. You'd think that clue was useless. It was only unlucky.
+
+13
+00:01:34,756 --> 00:01:43,804
+Teacher: So let's charge both fees at once. The Lasso fee throws out the junk. The Ridge fee makes the twins share. And that's Elastic Net.
+
+14
+00:01:44,084 --> 00:01:57,476
+Here's the real result. With Lasso, the twins get one point seven, and zero. With Elastic Net, they get zero point eight six each. Nobody is thrown out by accident.
+
+15
+00:01:58,026 --> 00:02:02,418
+Robot: One fee to clean up. One fee to share.
+
+16
+00:02:02,668 --> 00:02:07,348
+Teacher: For the Python code and the other models, watch the full lesson on The Code Artist!

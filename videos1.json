@@ -1,0 +1,555 @@
+[
+  {
+    "title": "Claude AI Solved The Secret Of Black Holes",
+    "channel": "Two Minute Papers",
+    "views": 274225,
+    "likes": 5744,
+    "duration_sec": 375,
+    "upload_date": "20261123",
+    "subscribers": 1850000,
+    "description": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n\ud83d\udcdd The paper is available here:\nhttps://www.anthropic.com/research/claude-black-hole-physics\nhttps://hexagonmath.org/2611.00175v1\n\n\ud83d\ude4f We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+    "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+    "transcript": [
+      {
+        "start": 0.1,
+        "text": "Imagine heating up the universe. More"
+      },
+      {
+        "start": 3.2,
+        "text": "energy, more heat, more chaos. Love it."
+      },
+      {
+        "start": 7.0,
+        "text": "Until, wait a second, suddenly something"
+      },
+      {
+        "start": 10.2,
+        "text": "insane happens. A black hole takes over."
+      },
+      {
+        "start": 13.7,
+        "text": "Not gradually, no. Boom! All at once."
+      },
+      {
+        "start": 17.7,
+        "text": "Now, get this. Physicists have known"
+      },
+      {
+        "start": 19.9,
+        "text": "about this strange possibility for"
+      },
+      {
+        "start": 21.9,
+        "text": "decades, but there is one thing they"
+      },
+      {
+        "start": 24.6,
+        "text": "didn't know. For over 20 years now, they"
+      },
+      {
+        "start": 27.3,
+        "text": "didn't know what happens in the quantum"
+      },
+      {
+        "start": 29.6,
+        "text": "world where the very idea of spacetime"
+      },
+      {
+        "start": 32.599,
+        "text": "breaks down. You see, in 1983, Stephen"
+      },
+      {
+        "start": 36.0,
+        "text": "Hawking and Don Page studied a weird"
+      },
+      {
+        "start": 39.0,
+        "text": "universe. It's like a giant cosmic ball"
+      },
+      {
+        "start": 42.0,
+        "text": "where energy can't escape. I am"
+      },
+      {
+        "start": 44.3,
+        "text": "Hungarian, so"
+      },
+      {
+        "start": 46.0,
+        "text": "of course this ball shall be a ball of"
+      },
+      {
+        "start": 49.1,
+        "text": "goulash. Oh, baby. Now, at low"
+      },
+      {
+        "start": 52.0,
+        "text": "temperatures, this goulash behaves very"
+      },
+      {
+        "start": 54.6,
+        "text": "well. So, let's heat up this bad boy and"
+      },
+      {
+        "start": 58.4,
+        "text": "instead of boiling, wait a second. What"
+      },
+      {
+        "start": 61.1,
+        "text": "just happened? Where is my succulent"
+      },
+      {
+        "start": 63.9,
+        "text": "Hungarian meal? Dear fellow scholars,"
+      },
+      {
+        "start": 66.3,
+        "text": "this is Two Minute Papers with Dr."
+      },
+      {
+        "start": 67.9,
+        "text": "K\u00e1roly Zsolnai-Feh\u00e9r. Well, it became a"
+      },
+      {
+        "start": 70.9,
+        "text": "black hole. We get nothing. No goulash,"
+      },
+      {
+        "start": 74.4,
+        "text": "no papers, no Nvidia shares, no Arch"
+      },
+      {
+        "start": 77.6,
+        "text": "Linux, no GTA VI. What else is there to"
+      },
+      {
+        "start": 80.7,
+        "text": "live for? Anyway, this happens at a"
+      },
+      {
+        "start": 83.0,
+        "text": "certain temperature and that was Hawking"
+      },
+      {
+        "start": 85.7,
+        "text": "and Page's great discovery. Their"
+      },
+      {
+        "start": 87.8,
+        "text": "calculations used Einstein's theory of"
+      },
+      {
+        "start": 90.4,
+        "text": "relativity. Relativity is great for"
+      },
+      {
+        "start": 93.0,
+        "text": "describing huge things, while quantum"
+      },
+      {
+        "start": 95.9,
+        "text": "mechanics works well for incredibly"
+      },
+      {
+        "start": 99.0,
+        "text": "small things. But what happens when the"
+      },
+      {
+        "start": 102.0,
+        "text": "incredibly massive meets the incredibly"
+      },
+      {
+        "start": 105.4,
+        "text": "tiny? Well, that's what we have with a"
+      },
+      {
+        "start": 107.6,
+        "text": "black hole. Suddenly, the worlds of big"
+      },
+      {
+        "start": 110.8,
+        "text": "and small things collide and that is"
+      },
+      {
+        "start": 113.5,
+        "text": "where things get interesting. So, we"
+      },
+      {
+        "start": 116.1,
+        "text": "have two ways to explain where my"
+      },
+      {
+        "start": 118.5,
+        "text": "delicious goulash went and"
+      },
+      {
+        "start": 120.521,
+        "text": "[clears throat] they don't always seem"
+      },
+      {
+        "start": 121.892,
+        "text": "to agree. Hawking's work suggested that"
+      },
+      {
+        "start": 124.492,
+        "text": "evaporating black holes might destroy"
+      },
+      {
+        "start": 126.992,
+        "text": "information forever. But quantum"
+      },
+      {
+        "start": 129.592,
+        "text": "mechanics says information has to"
+      },
+      {
+        "start": 131.992,
+        "text": "survive. Oops. Okay. So what do the two"
+      },
+      {
+        "start": 134.892,
+        "text": "theories say here? Using Einstein's"
+      },
+      {
+        "start": 137.292,
+        "text": "equations, Hawking and Page found a"
+      },
+      {
+        "start": 139.992,
+        "text": "critical temperature. Mark the"
+      },
+      {
+        "start": 142.192,
+        "text": "thermometer there. Turn up the heat some"
+      },
+      {
+        "start": 144.692,
+        "text": "more and poof, the black hole wins. Now"
+      },
+      {
+        "start": 147.892,
+        "text": "then, what does quantum theory say?"
+      },
+      {
+        "start": 150.492,
+        "text": "Well,"
+      },
+      {
+        "start": 151.792,
+        "text": "we don't know. It is too hard to"
+      },
+      {
+        "start": 153.992,
+        "text": "calculate. You see, in 2003, physicists"
+      },
+      {
+        "start": 157.292,
+        "text": "discovered that it all comes down to"
+      },
+      {
+        "start": 159.692,
+        "text": "this guy, this variable here, B. What"
+      },
+      {
+        "start": 162.692,
+        "text": "does that mean? Well, imagine a computer"
+      },
+      {
+        "start": 165.492,
+        "text": "game with a ball in a valley. The ball"
+      },
+      {
+        "start": 167.892,
+        "text": "marks the lowest spot. One side, we have"
+      },
+      {
+        "start": 170.992,
+        "text": "our goulash. On the other, we have the"
+      },
+      {
+        "start": 173.392,
+        "text": "black hole. And as we heat things up,"
+      },
+      {
+        "start": 176.192,
+        "text": "the landscape starts changing. If B is"
+      },
+      {
+        "start": 179.492,
+        "text": "positive, we are cooking. Things heat up"
+      },
+      {
+        "start": 182.892,
+        "text": "gradually and the ball rolls away from"
+      },
+      {
+        "start": 185.692,
+        "text": "the soup state. So we can get our lunch"
+      },
+      {
+        "start": 188.492,
+        "text": "before things go real bad. But if B is"
+      },
+      {
+        "start": 192.092,
+        "text": "negative, oh boy, a second"
+      },
+      {
+        "start": 194.537,
+        "text": "[clears throat]"
+      },
+      {
+        "start": 195.292,
+        "text": "valley appears and it gets deeper and"
+      },
+      {
+        "start": 198.592,
+        "text": "deeper, much deeper. And suddenly, boom,"
+      },
+      {
+        "start": 202.692,
+        "text": "the ball switches sides. Goodbye"
+      },
+      {
+        "start": 205.392,
+        "text": "goulash. Hello black hole. And this is"
+      },
+      {
+        "start": 208.292,
+        "text": "what we call Landau analysis. Based on"
+      },
+      {
+        "start": 210.992,
+        "text": "the sign of B, positive or negative, we"
+      },
+      {
+        "start": 213.792,
+        "text": "get to know how the universe really"
+      },
+      {
+        "start": 216.192,
+        "text": "works. So which one is it? Well, we"
+      },
+      {
+        "start": 218.892,
+        "text": "don't know. No one knows. It's too hard"
+      },
+      {
+        "start": 221.892,
+        "text": "to calculate. Imagine all the different"
+      },
+      {
+        "start": 224.292,
+        "text": "ways quantum particles can interact with"
+      },
+      {
+        "start": 226.892,
+        "text": "each other using these crazy Feynman"
+      },
+      {
+        "start": 229.592,
+        "text": "diagrams. One of the most excellent ways"
+      },
+      {
+        "start": 232.592,
+        "text": "to make your brain hurt. But wait, it"
+      },
+      {
+        "start": 234.992,
+        "text": "gets worse. Even the simplified problem"
+      },
+      {
+        "start": 237.792,
+        "text": "needs 14 of these three loop diagrams."
+      },
+      {
+        "start": 241.192,
+        "text": "And the full version needs 10 times more"
+      },
+      {
+        "start": 244.294,
+        "text": "and it gets even more fun. Of those 14"
+      },
+      {
+        "start": 247.094,
+        "text": "diagrams, 13 give you infinity as an"
+      },
+      {
+        "start": 250.894,
+        "text": "answer. So you have to carefully combine"
+      },
+      {
+        "start": 253.894,
+        "text": "all the pieces with the right"
+      },
+      {
+        "start": 255.594,
+        "text": "corrections to make the infinities"
+      },
+      {
+        "start": 257.594,
+        "text": "cancel out. And for 23 years no one on"
+      },
+      {
+        "start": 261.394,
+        "text": "the planet was able to pull that off."
+      },
+      {
+        "start": 263.994,
+        "text": "Now hold on to your papers, fellow"
+      },
+      {
+        "start": 265.794,
+        "text": "scholars, because an AI Claude took on"
+      },
+      {
+        "start": 268.894,
+        "text": "this problem with multiple AI agents."
+      },
+      {
+        "start": 271.794,
+        "text": "They broke the calculation into smaller"
+      },
+      {
+        "start": 274.194,
+        "text": "and smaller pieces, writing programs to"
+      },
+      {
+        "start": 276.594,
+        "text": "solve them and checking each other's"
+      },
+      {
+        "start": 279.094,
+        "text": "results. So what is the answer? And the"
+      },
+      {
+        "start": 282.194,
+        "text": "answer is B equals drum roll minus"
+      },
+      {
+        "start": 286.594,
+        "text": "0.00148"
+      },
+      {
+        "start": 289.594,
+        "text": "times lambda squared. So it's negative."
+      },
+      {
+        "start": 293.894,
+        "text": "Thank goodness. That means that Einstein"
+      },
+      {
+        "start": 296.694,
+        "text": "and the quantum world agrees."
+      },
+      {
+        "start": 298.028,
+        "text": "[clears throat]"
+      },
+      {
+        "start": 298.694,
+        "text": "If you increase the temperature too"
+      },
+      {
+        "start": 300.594,
+        "text": "much, the goulash becomes a black hole,"
+      },
+      {
+        "start": 303.394,
+        "text": "not slowly, but near instantly. So take"
+      },
+      {
+        "start": 306.594,
+        "text": "this into consideration next time you"
+      },
+      {
+        "start": 308.494,
+        "text": "create this glorious concoction. Also,"
+      },
+      {
+        "start": 311.494,
+        "text": "just think about how incredible all this"
+      },
+      {
+        "start": 314.294,
+        "text": "is. Two completely different ways of"
+      },
+      {
+        "start": 316.994,
+        "text": "understanding the universe developed"
+      },
+      {
+        "start": 319.094,
+        "text": "decades apart, and they say exactly the"
+      },
+      {
+        "start": 322.794,
+        "text": "same. The cosmic goulash goes poof with"
+      },
+      {
+        "start": 325.994,
+        "text": "astonishing beauty. What a time to be"
+      },
+      {
+        "start": 328.894,
+        "text": "alive. Now [laughter]"
+      },
+      {
+        "start": 330.994,
+        "text": "subscribe and hit the bell for more"
+      },
+      {
+        "start": 332.794,
+        "text": "goulash."
+      },
+      {
+        "start": 342.294,
+        "text": "I use lambda to reproduce AI research"
+      },
+      {
+        "start": 344.994,
+        "text": "papers often in minutes. It's great to"
+      },
+      {
+        "start": 347.694,
+        "text": "train your own models, fine-tune an"
+      },
+      {
+        "start": 349.794,
+        "text": "existing one, run inference,"
+      },
+      {
+        "start": 351.894,
+        "text": "text-to-image or video, easy-peasy."
+      },
+      {
+        "start": 355.094,
+        "text": "Running a deep seek chatbot or agent,"
+      },
+      {
+        "start": 357.594,
+        "text": "super fast, super reliable. Lambda gives"
+      },
+      {
+        "start": 360.594,
+        "text": "you powerful NVIDIA GPUs to run your own"
+      },
+      {
+        "start": 363.694,
+        "text": "experiments. I test ideas from papers I"
+      },
+      {
+        "start": 366.295,
+        "text": "cover and moments later, results. Love"
+      },
+      {
+        "start": 370.095,
+        "text": "it. Seriously, try it out now at"
+      },
+      {
+        "start": 372.495,
+        "text": "lambda.com/papers."
+      }
+    ]
+  }
+]

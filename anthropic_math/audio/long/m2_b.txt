@@ -1,0 +1,1 @@
+On an ordinary graph, the curve bends and flattens. But put both axes on a log scale, in powers of ten, and it becomes a straight line.

@@ -1,0 +1,79 @@
+1
+00:00:00,400 --> 00:00:06,448
+Robot: I gave my A I four hundred and fifty four clues. And it got worse!
+
+2
+00:00:06,698 --> 00:00:10,153
+Teacher: Because most of them are junk. Let's throw it out.
+
+3
+00:00:10,403 --> 00:00:20,555
+Teacher: We want to guess how many bike rides a city makes in one day. We had twelve clues, like the temperature and the rain. And the robot multiplied them in every possible way.
+
+4
+00:00:20,805 --> 00:00:29,565
+Robot: Look! On my learning days, I only miss by three hundred and fifteen! That's my best score ever!
+
+5
+00:00:29,845 --> 00:00:31,765
+Teacher: And on the practice exam?
+
+6
+00:00:32,045 --> 00:00:38,838
+Robot: Seven hundred and eighty. Wait. That's worse than with the twelve clues alone!
+
+7
+00:00:39,118 --> 00:00:46,126
+Teacher: Three hundred and fifteen on the days you studied. Seven hundred and eighty on new days. What does that gap tell you?
+
+8
+00:00:46,406 --> 00:00:50,222
+Robot: I didn't learn. I memorised.
+
+9
+00:00:50,822 --> 00:01:01,022
+Teacher: So we charge a fee for every clue. Say that a junk clue gets a tiny price tag. Zero point one. And by pure luck, it saves two cents of misses.
+
+10
+00:01:01,301 --> 00:01:05,957
+Teacher: One kind of fee is called Ridge. It charges the number times itself.
+
+11
+00:01:06,237 --> 00:01:17,638
+Robot: Zero point one, times zero point one. That's only one cent. I save two, and I pay one. The junk stays!
+
+12
+00:01:17,918 --> 00:01:24,686
+Teacher: The other kind is called Lasso. It charges just the number. Zero point one costs ten cents.
+
+13
+00:01:24,966 --> 00:01:29,406
+Robot: Save two, and pay ten? Get out!
+
+14
+00:01:29,686 --> 00:01:36,454
+So we use Lasso. And now the miss on the exam is only four hundred and ninety six.
+
+15
+00:01:36,734 --> 00:01:39,422
+Robot: And how many clues are left?
+
+16
+00:01:39,702 --> 00:01:41,574
+Teacher: Eighty four.
+
+17
+00:01:41,854 --> 00:01:48,286
+Robot: Out of four hundred and fifty four? It threw out three hundred and seventy clues!
+
+18
+00:01:48,566 --> 00:01:56,798
+And it's better than with all of them. So more clues are not always better. Useful clues are better.
+
+19
+00:01:57,078 --> 00:02:01,926
+Robot: More clues aren't better. Useful clues are better.
+
+20
+00:02:02,176 --> 00:02:06,784
+Teacher: To build the whole project with us, watch the full video on The Code Artist!

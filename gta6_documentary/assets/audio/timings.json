@@ -1,0 +1,93 @@
+{
+  "intro": {
+    "segments": {
+      "lead": 2.5,
+      "hook": 12.734014,
+      "arrives": 4.982018,
+      "number": 7.31,
+      "notphone": 2.366009,
+      "notmovie": 2.606009,
+      "videogame": 2.27,
+      "title": 2.99,
+      "waited": 14.318005,
+      "turn": 15.71,
+      "question": 6.974014,
+      "welcome": 2.51
+    },
+    "total": 77.270068
+  },
+  "business": {
+    "segments": {
+      "open": 7.31,
+      "rockstar": 23.63,
+      "gtav": 20.678005,
+      "model": 14.27,
+      "online": 20.462018,
+      "gta6": 17.486009,
+      "caveat": 15.95,
+      "close": 9.422018
+    },
+    "total": 129.20805
+  },
+  "technology": {
+    "segments": {
+      "open": 14.078005,
+      "system": 16.094014,
+      "gpu": 10.814014,
+      "parallel": 15.158005,
+      "physics": 14.918005,
+      "animation": 10.022018,
+      "lighting": 12.038005,
+      "npc": 21.95,
+      "distinction": 21.446009
+    },
+    "total": 136.518073
+  },
+  "psychology": {
+    "segments": {
+      "open": 17.846009,
+      "anticipation": 16.046009,
+      "nostalgia": 26.27,
+      "proof": 13.55,
+      "viral": 12.59,
+      "marketing": 16.67
+    },
+    "total": 102.972018
+  },
+  "economics": {
+    "segments": {
+      "open": 17.006009,
+      "reasons": 10.046009,
+      "interactivity": 20.582018,
+      "longevity": 16.886009,
+      "distribution": 15.182018,
+      "hardware": 14.678005,
+      "ecosystem": 21.542018
+    },
+    "total": 115.922086
+  },
+  "future": {
+    "segments": {
+      "open": 8.846009,
+      "ai": 16.526009,
+      "adapt": 13.046009,
+      "procedural": 12.638005,
+      "vr": 8.726009,
+      "challenges": 16.742018,
+      "close": 11.75
+    },
+    "total": 88.274059
+  },
+  "conclusion": {
+    "segments": {
+      "represent": 13.55,
+      "cultural": 12.926009,
+      "lesson": 11.126009,
+      "beginning": 8.51,
+      "cta": 10.934014,
+      "tagline": 6.182018,
+      "endscreen": 6.0
+    },
+    "total": 69.22805
+  }
+}

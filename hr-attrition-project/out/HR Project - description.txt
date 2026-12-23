@@ -1,0 +1,44 @@
+Build a full beginner machine learning project with me, from an empty notebook to a saved model. My robot's AI is right 84% of the time, and it catches nobody. We find out why, and we fix it: cleaning, class balancing, the confusion matrix, precision and recall, the ROC curve, and which clue matters most.
+
+No machine learning needed. If you can add and multiply, you're ready.
+
+EMPTY NOTEBOOK (type along): PUT-YOUR-LINK-HERE
+FINISHED NOTEBOOK: PUT-YOUR-LINK-HERE
+
+LOADING CODE (paste this in your notebook first, and run it)
+
+import pandas as pd
+
+url = ("https://www.kaggle.com/api/v1/datasets/download/"
+       "pavansubhasht/ibm-hr-analytics-attrition-dataset")
+pd.read_csv(url, compression="zip").to_csv("hr.csv", index=False)
+print("hr.csv is ready")
+
+TIMELINE
+0:00 My AI Is 84% Right And Useless
+1:17 Open The File
+3:35 Clean The Table
+5:36 Look Before You Learn
+7:28 Words Become Switches
+9:03 Hide The Final Exam
+10:59 The Lazy Robot
+12:01 The First Real Model
+14:07 The Confusion Matrix
+16:54 Class Balancing
+20:13 The 97% Trap
+22:20 The ROC Curve
+25:26 The Race
+27:23 Where Do We Draw The Line?
+28:33 Open The Envelope
+29:46 Which Clue Matters Most?
+32:29 What If?
+33:44 Keep Your Model
+
+DATA
+IBM HR Analytics Employee Attrition & Performance (Open Database licence)
+https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+IBM made this data up. These are not real workers.
+
+YOUR TURN: send the forest through the same steps. Does it catch more than 31? Write your answer in the comments.
+
+#machinelearning #python #datascience #scikitlearn #codealong #classification #ai #codingforbeginners #thecodeartist

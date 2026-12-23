@@ -1,0 +1,1 @@
+A straight line on log axes means a power law. The loss is proportional to model size raised to a small negative exponent, about minus zero point zero seven six.

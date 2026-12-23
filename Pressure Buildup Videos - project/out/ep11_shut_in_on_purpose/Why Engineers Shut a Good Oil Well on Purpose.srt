@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:04,200
+This well makes 500 barrels a day. And the engineer just shut it.
+
+2
+00:00:04,300 --> 00:00:06,436
+Shut a good well?
+
+3
+00:00:06,736 --> 00:00:09,520
+Myth: a shut well is a dead well.
+
+4
+00:00:09,840 --> 00:00:14,928
+Record: down the hole, a gauge is still awake, writing down the pressure.
+
+5
+00:00:15,028 --> 00:00:19,828
+While oil flows, the pressure near the well drops. Like a funnel in the rock.
+
+6
+00:00:20,148 --> 00:00:22,404
+Hey! Who closed the door?
+
+7
+00:00:22,724 --> 00:00:28,940
+Now nothing leaves. Oil from far away keeps pushing in, and the funnel fills back up.
+
+8
+00:00:29,040 --> 00:00:33,264
+That climb is called a pressure buildup. The gauge draws it like a heartbeat.
+
+9
+00:00:33,584 --> 00:00:39,608
+You already know this. Switch off the borehole pump in your compound, and the water level rises back.
+
+10
+00:00:39,928 --> 00:00:43,168
+And that is where this idea started. Water wells. 1935. A hydrologist named Charles Theis.
+
+11
+00:00:43,488 --> 00:00:50,736
+Oil engineers borrowed it. Miller, Dyes and Hutchinson in 1950. Horner in 1951.
+
+12
+00:00:51,056 --> 00:00:55,592
+How fast the pressure climbs tells you how easily oil moves through the rock.
+
+13
+00:00:55,912 --> 00:01:00,928
+And the gap right at the well tells you if the doorway is blocked. Engineers call it skin.
+
+14
+00:01:01,028 --> 00:01:04,388
+Mud and fine bits from drilling clog the rock around the hole.
+
+15
+00:01:04,708 --> 00:01:08,572
+Like drinking zobo through a straw someone pinched at the bottom.
+
+16
+00:01:08,672 --> 00:01:11,192
+Oga, we closed a flowing well?
+
+17
+00:01:11,372 --> 00:01:13,748
+For a day. To listen to it.
+
+18
+00:01:13,928 --> 00:01:15,800
+And what did it say?
+
+19
+00:01:15,980 --> 00:01:18,956
+My door is blocked. Please wash me.
+
+20
+00:01:19,276 --> 00:01:27,652
+Here is the money part. Wash the skin with acid, and the same well can flow much more. In my worked example, almost twice.
+
+21
+00:01:27,972 --> 00:01:30,276
+Finally! Room to breathe!
+
+22
+00:01:30,596 --> 00:01:35,588
+To be fair, every hour shut in is oil not sold. So the tests are kept short.
+
+23
+00:01:35,908 --> 00:01:42,916
+Would you shut a good well for a day, just to read it? A, yes. B, keep it flowing. C, only when it is already down.
+
+24
+00:01:43,236 --> 00:01:47,076
+One day of silence, to hear what the rock has been saying for years.
+
+25
+00:01:47,176 --> 00:01:49,960
+Next: the straight line that reads a well.

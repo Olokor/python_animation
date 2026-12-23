@@ -1,0 +1,1 @@
+It is called reinforcement learning from human feedback. It worked. But it shapes what the machine says, not what happens inside it. And as the machines grew stronger, that gap began to worry people.

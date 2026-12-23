@@ -1,0 +1,1 @@
+Our challenge is to teach a network to draw the boundary between red and blue, using nothing but NumPy.

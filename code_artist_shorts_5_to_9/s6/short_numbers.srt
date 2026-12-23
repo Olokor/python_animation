@@ -1,0 +1,63 @@
+1
+00:00:00,400 --> 00:00:05,344
+Robot: Your selfie? To me, it's six million numbers.
+
+2
+00:00:05,494 --> 00:00:12,790
+Teacher: Because a computer can only do maths. So every photo, word and sound becomes numbers first. Watch.
+
+3
+00:00:13,089 --> 00:00:23,121
+A photo is a grid of tiny squares, called pixels. Each pixel is three numbers: how much red, green and blue, each from zero to two hundred and fifty five.
+
+4
+00:00:23,321 --> 00:00:29,417
+Teacher: This pixel is red two forty two, green one forty, blue forty. What colour is it?
+
+5
+00:00:29,617 --> 00:00:34,201
+Robot: Lots of red, some green, a little blue... orange!
+
+6
+00:00:34,402 --> 00:00:40,882
+A full H D photo is nineteen twenty by ten eighty pixels. Times three colours.
+
+7
+00:00:41,082 --> 00:00:47,801
+Robot: Six million, two hundred and twenty thousand, eight hundred numbers. I counted.
+
+8
+00:00:48,102 --> 00:00:55,758
+Teacher: Words are trickier. Say we have three cities: Paris, Tokyo and Lagos. Why not just number them one, two, three?
+
+9
+00:00:55,958 --> 00:01:08,582
+Robot: Easy. Paris one, Tokyo two, Lagos three... wait. Then Lagos is bigger than Tokyo? And Paris plus Tokyo equals Lagos?!
+
+10
+00:01:08,782 --> 00:01:18,862
+Teacher: Exactly. Fake order, fake maths. So we use one hot encoding. One column per city. A one where it matches, and zeros everywhere else.
+
+11
+00:01:19,062 --> 00:01:33,102
+Robot: Paris is one, zero, zero. Tokyo, zero, one, zero. Lagos, zero, zero, one. Nobody is bigger!
+
+12
+00:01:33,402 --> 00:01:46,626
+Numbers come in shapes. One number is a scalar. A list is a vector. A table is a matrix. And a stack of tables, like a colour photo, is a tensor.
+
+13
+00:01:46,826 --> 00:01:57,218
+In code, numpy shows a photo's shape: ten eighty rows, nineteen twenty columns, three colours. And pandas turns cities into one hot columns in one line.
+
+14
+00:01:57,518 --> 00:02:04,574
+Teacher: So before any A I learns anything, someone turns the world into numbers. That step decides what the model can see.
+
+15
+00:02:04,774 --> 00:02:11,374
+Robot: So I'm not looking at your selfie. I'm reading it. Very politely.
+
+16
+00:02:11,574 --> 00:02:15,126
+Teacher: Follow for more, and watch the full lesson on The Code Artist!

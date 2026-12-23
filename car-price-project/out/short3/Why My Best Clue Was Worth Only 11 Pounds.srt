@@ -1,0 +1,51 @@
+1
+00:00:00,400 --> 00:00:07,240
+Robot: I gave my A I a brilliant new clue. And it got better by... eleven pounds!
+
+2
+00:00:07,459 --> 00:00:11,347
+Seller: Eleven pounds? That's a sandwich.
+
+3
+00:00:11,567 --> 00:00:19,968
+Teacher: The A I guesses the price of a used car. It already knew the age. So the robot added the miles. How far did the car drive?
+
+4
+00:00:20,188 --> 00:00:25,684
+Teacher: That sounds smart. But think. What happens to the miles, when a car gets older?
+
+5
+00:00:25,934 --> 00:00:30,470
+Robot: They go up. Every year, it drives more.
+
+6
+00:00:30,720 --> 00:00:38,712
+Teacher: So the old cars are also the cars with many miles. The two clues are like twins. They tell you almost the same story.
+
+7
+00:00:38,962 --> 00:00:47,266
+When you've heard the story from one twin, the other twin can't surprise you. A good clue is a clue that tells you something new.
+
+8
+00:00:47,766 --> 00:00:52,158
+Teacher: So, take two cars with the same age. What could still be different?
+
+9
+00:00:52,408 --> 00:00:56,872
+Robot: One is tiny. And the other one is a monster!
+
+10
+00:00:57,122 --> 00:01:01,130
+Teacher: So give it a clue that isn't a twin. The size of the engine.
+
+11
+00:01:01,380 --> 00:01:06,660
+And now it's almost eight hundred pounds better. With one clue!
+
+12
+00:01:06,910 --> 00:01:11,854
+Robot: So I don't need more clues. I need new ones!
+
+13
+00:01:12,104 --> 00:01:22,112
+Teacher: Exactly. Don't ask, is this clue true? Ask, does it tell me something new? We build the whole machine, with real data, in the full video on The Code Artist!

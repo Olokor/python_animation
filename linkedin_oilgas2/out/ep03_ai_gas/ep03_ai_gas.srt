@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:02,016
+2.5 gigawatts.
+
+2
+00:00:02,116 --> 00:00:07,684
+That's the gas power one AI customer just signed for in Texas. A 20-year deal.
+
+3
+00:00:07,784 --> 00:00:10,424
+AI runs on code. Code runs on gas.
+
+4
+00:00:10,724 --> 00:00:19,244
+US data centers burn about 2.8 billion cubic feet of gas a day this year. Up from 1.5 in 2023.
+
+5
+00:00:19,344 --> 00:00:27,216
+One billion cubic feet a day can power about 5 million American homes. So: roughly 14 million homes.
+
+6
+00:00:27,316 --> 00:00:32,188
+Picture a kitchen with every burner on high, all night, and nobody cooking.
+
+7
+00:00:32,288 --> 00:00:34,952
+Rack 42 is running hot again.
+
+8
+00:00:35,132 --> 00:00:38,636
+It's 3 AM. Everything runs hot.
+
+9
+00:00:38,816 --> 00:00:41,480
+Who even pays for this much power?
+
+10
+00:00:41,660 --> 00:00:43,580
+Someone who owns a pipeline.
+
+11
+00:00:43,760 --> 00:00:48,296
+Now follow the gas to the real bottleneck: the turbine that burns it.
+
+12
+00:00:48,396 --> 00:00:53,988
+GE Vernova has 122 gigawatts of gas turbines booked or reserved.
+
+13
+00:00:54,088 --> 00:01:00,040
+It builds about 20 to 24 gigawatts a year. That is five years of output, already spoken for.
+
+14
+00:01:00,140 --> 00:01:04,028
+A school canteen taking lunch orders for 2031.
+
+15
+00:01:04,128 --> 00:01:13,440
+The same molecules are sailing abroad. US LNG exports hit a record 12.06 million tonnes in November.
+
+16
+00:01:13,540 --> 00:01:19,204
+About 77% went to Europe, as Gulf cargoes face attacks near Hormuz.
+
+17
+00:01:19,304 --> 00:01:22,616
+Servers at home. Ships abroad. Same molecule.
+
+18
+00:01:22,916 --> 00:01:30,356
+Yet US gas is still cheap. The EIA sees Henry Hub near $2.87 this winter.
+
+19
+00:01:30,456 --> 00:01:36,192
+That's 36% below last winter, because production keeps breaking records too.
+
+20
+00:01:36,292 --> 00:01:41,044
+And Siemens Energy says data centers are under 10% of its record backlog.
+
+21
+00:01:41,144 --> 00:01:46,544
+Think video game trailer. The planned power looks huge. The gameplay is still loading.
+
+22
+00:01:46,644 --> 00:01:52,500
+AI gas boom: real demand, or mostly hype? A or B, in the comments.
+
+23
+00:01:52,600 --> 00:01:59,056
+One last number. A tracker counted about 90 gigawatts of on-site power planned for data centers.
+
+24
+00:01:59,156 --> 00:02:02,732
+Around 2 were actually running by mid-2026.
+
+25
+00:02:02,832 --> 00:02:07,416
+Two out of ninety. The AI gas race has barely left the starting line.
+
+26
+00:02:07,516 --> 00:02:10,324
+Next: what if Hormuz reopens tomorrow?

@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:06,688
+Robot: Boss! At sixty degrees, we'll have more than ten thousand bike rides!
+
+2
+00:00:06,908 --> 00:00:12,332
+Boss: At sixty degrees, the bikes melt! And so do I!
+
+3
+00:00:12,551 --> 00:00:16,487
+Teacher: His A I only knows straight lines. Let me show you.
+
+4
+00:00:16,707 --> 00:00:28,035
+Teacher: Every dot is one real day. Warmer days have more rides. But on the hottest days, it stops. And a straight line can't know that. A line that climbs, climbs forever.
+
+5
+00:00:28,285 --> 00:00:33,997
+Teacher: So we need a bend. One force that lifts you up, and one force that pulls you down later.
+
+6
+00:00:34,247 --> 00:00:49,367
+Teacher: The lift is easy. Every degree adds rides. For the pull, we take the degrees, and multiply them by themselves. Ten times ten is one hundred. Twenty times twenty is four hundred. Thirty times thirty is nine hundred.
+
+7
+00:00:49,617 --> 00:00:53,289
+Robot: It starts small, and then it gets huge!
+
+8
+00:00:53,539 --> 00:01:02,851
+Teacher: Here are the machine's tags, rounded. The lift is two hundred and ninety for every degree. And the pull takes away six, times degrees times degrees.
+
+9
+00:01:03,351 --> 00:01:13,743
+Robot: Ten degrees. The lift is two thousand nine hundred. The pull is six hundred. That leaves two thousand three hundred.
+
+10
+00:01:13,993 --> 00:01:27,385
+Robot: Twenty degrees. The lift is five thousand eight hundred. The pull is two thousand four hundred. That leaves three thousand four hundred. Still climbing!
+
+11
+00:01:27,635 --> 00:01:41,075
+Robot: Thirty degrees. The lift is eight thousand seven hundred. The pull is five thousand four hundred. That leaves three thousand three hundred. It went down!
+
+12
+00:01:41,575 --> 00:01:44,119
+Boss: So when do I sell the most?
+
+13
+00:01:44,369 --> 00:01:50,465
+Robot: At about twenty three degrees. T-shirt weather, and nobody melts!
+
+14
+00:01:50,715 --> 00:02:00,291
+Teacher: A clue, times itself, makes a line bend. That's polynomial regression. To build this machine with us, watch the full project on The Code Artist!

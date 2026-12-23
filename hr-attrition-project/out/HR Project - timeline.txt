@@ -1,0 +1,18 @@
+0:00 My AI Is 84% Right And Useless
+1:17 Open The File
+3:35 Clean The Table
+5:36 Look Before You Learn
+7:28 Words Become Switches
+9:03 Hide The Final Exam
+10:59 The Lazy Robot
+12:01 The First Real Model
+14:07 The Confusion Matrix
+16:54 Class Balancing
+20:13 The 97% Trap
+22:20 The ROC Curve
+25:26 The Race
+27:23 Where Do We Draw The Line?
+28:33 Open The Envelope
+29:46 Which Clue Matters Most?
+32:29 What If?
+33:44 Keep Your Model

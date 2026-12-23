@@ -1,0 +1,67 @@
+1
+00:00:00,400 --> 00:00:04,456
+Robot: My A I thinks that rain is three times sunshine!
+
+2
+00:00:04,706 --> 00:00:09,170
+Teacher: It isn't stupid. We told it so. Let me show you.
+
+3
+00:00:09,420 --> 00:00:15,276
+Teacher: We want to guess how many bike rides a city makes in one day. And the weather is a very good clue.
+
+4
+00:00:15,526 --> 00:00:22,990
+Teacher: In our file, the weather is a code. One means clear. Two means misty. And three means rain or snow.
+
+5
+00:00:23,270 --> 00:00:28,070
+Robot: Great, it's already a number! Just put it in!
+
+6
+00:00:28,350 --> 00:00:31,662
+Teacher: Careful. What's three, compared with one?
+
+7
+00:00:31,942 --> 00:00:37,557
+Robot: Three times as much. So rain is... three times sunshine?
+
+8
+00:00:37,838 --> 00:00:45,614
+Teacher: That's what the machine would believe! It would also believe that the jump from clear to mist is exactly as big as the jump from mist to rain.
+
+9
+00:00:45,893 --> 00:00:59,141
+But look at the real days. From clear to mist, we lose about eight hundred rides. From mist to rain, we lose more than two thousand two hundred. Those jumps aren't the same at all.
+
+10
+00:00:59,741 --> 00:01:08,237
+Teacher: So we use switches, like the light in your room. One switch for mist, and one switch for rain. On is one. Off is zero.
+
+11
+00:01:08,518 --> 00:01:14,614
+Robot: So a misty day is... mist on, rain off. One, zero.
+
+12
+00:01:14,894 --> 00:01:17,126
+Teacher: Good. And a rainy day?
+
+13
+00:01:17,406 --> 00:01:25,038
+Robot: Mist off, rain on. Zero, one. But where's the switch for a clear day?
+
+14
+00:01:25,318 --> 00:01:34,630
+Teacher: We don't need one. If both switches are off, it must be clear. So clear is our normal day. And each switch tells you how different it is from normal.
+
+15
+00:01:34,910 --> 00:01:47,342
+The same trick works for the seasons. Winter is the normal one. Spring, summer and autumn each get a switch. In books, this is called one hot encoding.
+
+16
+00:01:47,942 --> 00:01:52,070
+Robot: So words become switches. Click!
+
+17
+00:01:52,320 --> 00:01:56,928
+Teacher: To build the whole project with us, watch the full video on The Code Artist!

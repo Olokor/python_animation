@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:09,711
+Robot: Boss! Great news! It's raining! My A I says that rain is three times sunshine!
+
+2
+00:00:09,932 --> 00:00:11,804
+Boss: You're fired.
+
+3
+00:00:12,024 --> 00:00:16,536
+Teacher: Wait, boss. It isn't his fault. Look at what we gave him.
+
+4
+00:00:16,756 --> 00:00:26,740
+Teacher: His A I guesses how many people ride a bike. And in the file, the weather is a code. One means clear. Two means misty. And three means rain.
+
+5
+00:00:26,990 --> 00:00:34,454
+Teacher: And a machine believes numbers. It thinks that rain is three times sunshine. And that mist is exactly in the middle.
+
+6
+00:00:34,704 --> 00:00:47,759
+But look at the real days. From clear to mist, we lose about eight hundred rides. From mist to rain, we lose more than two thousand two hundred. That's not the same jump at all.
+
+7
+00:00:48,259 --> 00:00:56,756
+Teacher: So we use switches, like the light in your room. One switch for mist, and one switch for rain. On is one. Off is zero.
+
+8
+00:00:57,006 --> 00:01:03,102
+Robot: So a misty day is... mist on, rain off. One, zero.
+
+9
+00:01:03,352 --> 00:01:05,584
+Teacher: Good. And a rainy day?
+
+10
+00:01:05,834 --> 00:01:13,466
+Robot: Mist off, rain on. Zero, one. But where's the switch for a clear day?
+
+11
+00:01:13,716 --> 00:01:20,028
+Teacher: We don't need one. If both switches are off, it must be clear. So clear is our normal day.
+
+12
+00:01:20,528 --> 00:01:27,200
+Robot: So words become switches. Click! Boss, am I still fired?
+
+13
+00:01:27,450 --> 00:01:30,138
+Boss: Ask me when it stops raining.
+
+14
+00:01:30,388 --> 00:01:37,900
+Teacher: In books, this trick is called one hot encoding. To build this machine with us, watch the full project on The Code Artist!

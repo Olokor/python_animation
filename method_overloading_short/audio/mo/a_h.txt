@@ -1,0 +1,1 @@
+So calling add with two numbers crashes, with a type error. Python only remembers the last add.

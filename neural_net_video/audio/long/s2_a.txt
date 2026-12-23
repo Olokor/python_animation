@@ -1,0 +1,1 @@
+Here is the puzzle. Four points. Each one has two inputs, and each input is either off, or on.

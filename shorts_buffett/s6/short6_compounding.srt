@@ -1,0 +1,39 @@
+1
+00:00:00,400 --> 00:00:03,735
+This is the number that made Warren Buffett a legend.
+
+2
+00:00:03,855 --> 00:00:10,960
+From 1965 to 2025, Berkshire's share price grew about nineteen point seven percent a year.
+
+3
+00:00:11,080 --> 00:00:15,879
+The S&P 500, with dividends, about ten and a half.
+
+4
+00:00:16,000 --> 00:00:20,583
+A thousand dollars in the index became about four hundred and sixty thousand.
+
+5
+00:00:20,704 --> 00:00:24,615
+In Berkshire? About sixty-one million.
+
+6
+00:00:24,736 --> 00:00:31,359
+The trick to check it: divide seventy-two by the growth rate. That's the years it takes to double.
+
+7
+00:00:31,480 --> 00:00:37,335
+About three point seven years. Sixty years is about sixteen doublings.
+
+8
+00:00:37,456 --> 00:00:45,640
+To be fair, most of that gap was built before 2003. Since then, Berkshire has roughly matched the index.
+
+9
+00:00:45,760 --> 00:00:49,864
+The gap looks small. Time makes it huge.
+
+10
+00:00:50,164 --> 00:00:52,731
+Could anyone ever repeat this today?

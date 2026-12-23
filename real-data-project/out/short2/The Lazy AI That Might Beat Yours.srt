@@ -1,0 +1,79 @@
+1
+00:00:00,400 --> 00:00:06,088
+Robot: This A I never looks at anything. And it might still beat yours!
+
+2
+00:00:06,338 --> 00:00:10,178
+Teacher: Meet the lazy guesser. Every real project needs him.
+
+3
+00:00:10,428 --> 00:00:16,667
+Teacher: We want to guess how many bike rides a city makes in one day. But first, how do we give marks to a guess?
+
+4
+00:00:16,917 --> 00:00:25,533
+Teacher: And how do we give marks? We count the miss. You guess five thousand rides, and the real number is four thousand. How far off are you?
+
+5
+00:00:25,814 --> 00:00:28,333
+Robot: One thousand rides!
+
+6
+00:00:28,614 --> 00:00:30,653
+Teacher: And if you guess three thousand?
+
+7
+00:00:30,934 --> 00:00:36,814
+Robot: Also one thousand. Too high or too low, a miss is a miss.
+
+8
+00:00:37,094 --> 00:00:44,462
+Teacher: Right. Then we take the average of all the misses. That's the score. And like in golf, smaller is better.
+
+9
+00:00:44,742 --> 00:00:51,942
+Teacher: Now the lazy guesser. He never looks at the day. He always says the average, about four thousand six hundred.
+
+10
+00:00:52,222 --> 00:01:02,134
+Robot: Sunshine? Four thousand six hundred. Hurricane? Four thousand six hundred. Relax!
+
+11
+00:01:02,414 --> 00:01:09,734
+We tested him on real days. And he misses by one thousand, five hundred and fifty three rides.
+
+12
+00:01:10,014 --> 00:01:18,390
+Teacher: So that's the number to beat. And this is the Miss. She's as big as our mistake. When the model gets better, she shrinks.
+
+13
+00:01:18,670 --> 00:01:22,750
+Robot: She's huge! And she's looking at me!
+
+14
+00:01:23,030 --> 00:01:24,950
+Teacher: Then let's make her small.
+
+15
+00:01:25,550 --> 00:01:34,838
+Teacher: So we train a real model. It only looks at the temperature. Start at two thousand four hundred rides, and add one hundred and forty for every degree.
+
+16
+00:01:35,118 --> 00:01:40,782
+From one thousand five hundred and fifty three, down to one thousand two hundred and forty one.
+
+17
+00:01:41,062 --> 00:01:45,310
+Robot: She's smaller! The Miss is shrinking!
+
+18
+00:01:45,590 --> 00:01:49,862
+Robot: And what if my model misses by one thousand six hundred?
+
+19
+00:01:50,112 --> 00:01:54,648
+Teacher: Then it learned nothing. The lazy guesser is better, and he's free.
+
+20
+00:01:54,898 --> 00:02:02,218
+Teacher: So always build the lazy one first. To build the whole project with us, watch the full video on The Code Artist!

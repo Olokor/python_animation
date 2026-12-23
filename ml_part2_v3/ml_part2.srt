@@ -1,0 +1,291 @@
+1
+00:00:02,000 --> 00:00:10,784
+In part one, the robot trained a line to predict a number. Today, a different kind of question: which group does something belong to?
+
+2
+00:00:11,084 --> 00:00:18,404
+Teacher: Predicting a number, like rent, is called regression. Predicting a group, like ripe or unripe, is called classification.
+
+3
+00:00:18,604 --> 00:00:23,764
+Robot: Regression gives a number. Classification gives a label.
+
+4
+00:00:23,964 --> 00:00:33,228
+Teacher: Exactly! Here are three hundred fruits. Softness goes across, and colour goes up. Orange dots are ripe. Blue dots are unripe.
+
+5
+00:00:33,427 --> 00:00:35,756
+Robot: Are they real fruits?
+
+6
+00:00:35,955 --> 00:00:41,187
+Teacher: No, they're made up, so we can see everything. It's a practice dataset called two moons.
+
+7
+00:00:41,387 --> 00:00:46,548
+Robot: And no straight line can split the moons. I remember!
+
+8
+00:00:48,747 --> 00:00:53,140
+Teacher: Before training, we hide some of the fruits. Why do you think we do that?
+
+9
+00:00:53,339 --> 00:00:55,571
+Robot: So I can't cheat?
+
+10
+00:00:55,771 --> 00:01:03,571
+Teacher: Right! If we test you on fruits you've already seen, we only measure your memory. So we shuffle them, and hide thirty percent.
+
+11
+00:01:03,771 --> 00:01:19,828
+Three hundred fruits. Thirty percent of three hundred is ninety. Those ninety are the test set. The other two hundred and ten are the training set. The model learns from the training set, and we grade it only on the test set.
+
+12
+00:01:20,027 --> 00:01:25,331
+Robot: Two hundred and ten to learn from. Ninety for the exam.
+
+13
+00:01:25,631 --> 00:01:37,679
+In scikit-learn, one function does the shuffle and the split. Test size zero point three means thirty percent. Random state fixes the shuffle, so you get the same split every time.
+
+14
+00:01:39,879 --> 00:01:45,591
+Teacher: First model: k nearest neighbours. A new fruit arrives, and we don't know if it's ripe.
+
+15
+00:01:45,791 --> 00:01:48,119
+Robot: Should I ask it nicely?
+
+16
+00:01:48,319 --> 00:01:53,287
+Teacher: Ask its neighbours! Find the training fruits closest to it, and let them vote.
+
+17
+00:01:53,487 --> 00:02:05,128
+Teacher: To find the closest, we measure distance. Here's the new fruit, at zero point two, zero point two. And here's a training fruit, at zero point one five, zero point two five.
+
+18
+00:02:05,328 --> 00:02:09,695
+Teacher: First, how far apart are they across? And then, how far apart up?
+
+19
+00:02:09,896 --> 00:02:17,360
+Robot: Across: minus zero point zero five. Up: plus zero point zero five.
+
+20
+00:02:17,560 --> 00:02:22,984
+Teacher: Now square both, add them, and take the square root. That gives the straight line distance.
+
+21
+00:02:23,183 --> 00:02:33,503
+Robot: Zero point zero zero two five, plus zero point zero zero two five. Square root... zero point zero seven!
+
+22
+00:02:33,804 --> 00:02:50,195
+That's the distance formula, from Pythagoras. Do it for all two hundred and ten training fruits, and sort them. The five closest are zero point zero seven, zero point zero nine, zero point one two, zero point one five, and zero point one seven away.
+
+23
+00:02:50,396 --> 00:02:54,644
+Teacher: Now the vote. Four of the five are ripe. One is unripe.
+
+24
+00:02:54,844 --> 00:02:58,156
+Robot: Four to one. Ripe!
+
+25
+00:02:58,456 --> 00:03:10,576
+K is how many neighbours get a vote. Here, k is five. This model doesn't really train at all. It just stores every point, and does all the work when you ask.
+
+26
+00:03:10,776 --> 00:03:13,584
+Robot: So I'm lazy, but correct.
+
+27
+00:03:15,783 --> 00:03:20,512
+Teacher: Now let's grade it on the ninety hidden fruits. Count how many it gets right.
+
+28
+00:03:20,711 --> 00:03:23,879
+Robot: Eighty two right, out of ninety.
+
+29
+00:03:24,079 --> 00:03:25,951
+Teacher: Now divide.
+
+30
+00:03:26,151 --> 00:03:33,903
+Robot: Eighty two divided by ninety. Zero point nine one. Ninety one percent!
+
+31
+00:03:34,203 --> 00:03:47,043
+That's accuracy: correct answers divided by total answers. In code, the model is three lines. Create it with k equal to five, fit it on the training set, and score it on the test set.
+
+32
+00:03:47,343 --> 00:03:52,479
+Teacher: Now try k equal to one. Each fruit only asks its single closest neighbour.
+
+33
+00:03:52,680 --> 00:04:07,728
+On the training fruits it scores one hundred percent, because every training fruit's closest neighbour is itself. On the hidden fruits, it drops to eighty eight. Look at the map. It draws a tiny island around every noisy dot.
+
+34
+00:04:07,927 --> 00:04:10,496
+Robot: One hundred percent is bad?
+
+35
+00:04:10,695 --> 00:04:16,648
+Teacher: On the training data, it's suspicious. It means you memorised the dots, instead of learning the pattern.
+
+36
+00:04:18,848 --> 00:04:28,903
+Teacher: Neighbours have a problem. To answer one question, they measure the distance to every stored point. With millions of points, that's slow. So here's a different idea.
+
+37
+00:04:29,103 --> 00:04:35,680
+Teacher: Ask yes or no questions, like the game twenty questions. Is the colour score below zero point one eight?
+
+38
+00:04:35,879 --> 00:04:39,432
+Robot: Yes goes one way, no goes the other!
+
+39
+00:04:39,632 --> 00:04:56,456
+Each question cuts the board into two parts, and each part gets its own next question. That's a decision tree. Here, if yes, it asks whether the colour is below minus zero point zero five. If no, whether the softness is below one point four four.
+
+40
+00:04:56,656 --> 00:05:00,016
+Robot: But how does the tree choose its questions?
+
+41
+00:05:00,216 --> 00:05:07,343
+Teacher: It tries lots of cuts, and keeps the one that leaves each side the least mixed up. The mixed up score is called Gini impurity.
+
+42
+00:05:07,543 --> 00:05:16,519
+Teacher: Let's do it by hand. A basket of ten fruits. Nine ripe, one unripe. Square each share, add them up, and subtract from one.
+
+43
+00:05:16,719 --> 00:05:31,047
+Robot: Nine tenths squared is zero point eight one. One tenth squared is zero point zero one. Added up, zero point eight two. One minus that, zero point one eight.
+
+44
+00:05:31,247 --> 00:05:33,767
+Teacher: Now a basket where every fruit is ripe.
+
+45
+00:05:33,968 --> 00:05:42,056
+Robot: One squared is one. One minus one. Zero! Perfectly pure.
+
+46
+00:05:42,256 --> 00:05:44,128
+Teacher: And half and half?
+
+47
+00:05:44,328 --> 00:05:53,280
+Robot: A quarter plus a quarter is a half. One minus a half, zero point five. The messiest!
+
+48
+00:05:53,580 --> 00:06:12,084
+Our real first cut sends ninety seven fruits one way, mostly ripe, with a Gini of zero point two six. And a hundred and thirteen the other way, mostly unripe, with a Gini of zero point three one. Before the cut, it was zero point five. Lower is better, so the cut helps.
+
+49
+00:06:12,284 --> 00:06:20,540
+In code, a tree with two levels of questions scores seventy nine percent on the hidden fruits. With four levels, eighty two.
+
+50
+00:06:22,740 --> 00:06:25,860
+Robot: Then let's ask a hundred questions!
+
+51
+00:06:26,060 --> 00:06:29,108
+Teacher: Try it. Let the tree grow with no limit.
+
+52
+00:06:29,308 --> 00:06:42,556
+It keeps cutting until every training fruit sits in its own pure box, eleven levels deep. Training score: one hundred percent. Test score: eighty one. Worse than four levels.
+
+53
+00:06:42,856 --> 00:06:47,560
+Teacher: That's overfitting. Imagine a tailor who measures you while you hold your breath.
+
+54
+00:06:47,760 --> 00:06:53,880
+Robot: Perfect fit! Now breathe out... I can't breathe!
+
+55
+00:06:54,180 --> 00:07:04,140
+Teacher: It fits the training data perfectly, and nothing else. The opposite, a model too simple to catch the pattern, is called underfitting. One giant, free size robe.
+
+56
+00:07:04,440 --> 00:07:17,040
+Watch both scores as the tree grows deeper. The training score keeps climbing. The test score climbs, peaks at four levels, then drops. That peak is the depth we want.
+
+57
+00:07:17,240 --> 00:07:20,984
+Robot: But I'm not allowed to peek at the test set to find it.
+
+58
+00:07:21,184 --> 00:07:31,240
+Teacher: Clever robot! So we split off a third pile, called the validation set. Train on one pile, tune on another, and grade on the test set only once, at the very end.
+
+59
+00:07:33,440 --> 00:07:50,288
+In 1907, Francis Galton wrote about a contest at a livestock show, where 787 people guessed an ox's weight. The middle guess was off by less than one percent. A crowd can beat most of its members. Can a crowd of trees?
+
+60
+00:07:50,588 --> 00:08:00,332
+Teacher: A random forest grows many trees, and makes each one a little different. First, each tree gets its own random sample of the training fruits, drawn with replacement.
+
+61
+00:08:00,532 --> 00:08:02,596
+Robot: With replacement?
+
+62
+00:08:02,796 --> 00:08:11,052
+Teacher: Let's try it with six fruits, numbered one to six. Draw one, write it down, put it back, and draw again. Six times.
+
+63
+00:08:11,252 --> 00:08:23,132
+Robot: Six, four, five, six, four, five. Hey! Some came out twice, and one, two and three never came out at all!
+
+64
+00:08:23,332 --> 00:08:31,516
+Teacher: Exactly. So every tree learns from a slightly different set. And at every question, it may only choose from a random few features.
+
+65
+00:08:31,816 --> 00:08:44,080
+Each tree makes its own mistakes. When two hundred trees vote, many of those mistakes cancel out. The forest scores ninety percent on the hidden fruits, better than any single tree.
+
+66
+00:08:44,280 --> 00:08:49,080
+Robot: But wait. The five neighbours got ninety one!
+
+67
+00:08:49,280 --> 00:09:00,872
+Teacher: Good catch! On a small, simple dataset, a simple model can win. On bigger, messier tables, forests usually pull ahead. No model is best everywhere. You test.
+
+68
+00:09:01,172 --> 00:09:07,772
+In code, the forest is three lines too. N estimators is the number of trees.
+
+69
+00:09:09,972 --> 00:09:16,500
+So which would you trust: one deep tree that knows its training data by heart, or two hundred rough trees that vote?
+
+70
+00:09:16,800 --> 00:09:27,744
+Every model today needed a person to choose the features: softness and colour. In part three, we build models that find their own features. Neural networks.
+
+71
+00:09:28,044 --> 00:09:30,300
+Robot: Am I conscious yet?
+
+72
+00:09:30,500 --> 00:09:33,884
+Teacher: No. But you can calculate Gini by hand!
+
+73
+00:09:34,084 --> 00:09:35,956
+Robot: I'll take it.

@@ -1,0 +1,71 @@
+1
+00:00:00,400 --> 00:00:04,000
+Robot: I can guess the rent of a flat I have never seen!
+
+2
+00:00:04,250 --> 00:00:07,538
+Teacher: With three dots, and one line. Watch.
+
+3
+00:00:07,788 --> 00:00:17,987
+Teacher: You're looking for a flat. So you ask three neighbours what they pay. One room, two hundred dollars. Two rooms, four hundred. Three rooms, five hundred.
+
+4
+00:00:18,268 --> 00:00:23,764
+Robot: But I want four rooms. Nobody here has four rooms!
+
+5
+00:00:24,044 --> 00:00:32,012
+Teacher: So you have to guess. Let's put the neighbours on a chart. Further right means more rooms. Higher up means more rent.
+
+6
+00:00:32,292 --> 00:00:35,364
+Robot: The dots climb, like stairs.
+
+7
+00:00:35,644 --> 00:00:42,220
+Teacher: Good eye. So draw one straight line through them, and keep going. Now read the line at four rooms.
+
+8
+00:00:42,500 --> 00:00:45,788
+Robot: About six hundred and seventy dollars!
+
+9
+00:00:46,068 --> 00:00:56,028
+That is regression. The word sounds scary, but it only means this. Use the examples you have, to guess a number you don't have.
+
+10
+00:00:56,578 --> 00:01:06,897
+Teacher: Now, how do you describe a line to a computer? You only need two numbers. The first is the start. That's the height where the line begins, before you add any rooms.
+
+11
+00:01:07,177 --> 00:01:11,953
+Teacher: The second is the step. That's how much the rent goes up when you add one room.
+
+12
+00:01:12,233 --> 00:01:16,506
+Robot: So my guess is the start, plus one step for every room?
+
+13
+00:01:16,786 --> 00:01:25,402
+Teacher: Exactly. In our line, the start is sixty seven, and every step is one hundred and fifty. So what do you guess for four rooms?
+
+14
+00:01:25,682 --> 00:01:36,290
+Robot: Sixty seven to start. Then four steps of one hundred and fifty. Six hundred and sixty seven! The same as on the chart!
+
+15
+00:01:36,570 --> 00:01:44,346
+In books, the step is called the weight, and the start is called the bias. Same things, fancier names.
+
+16
+00:01:44,896 --> 00:01:50,824
+Teacher: So remember. Examples in, line through them, guess out. That's regression.
+
+17
+00:01:51,074 --> 00:01:53,546
+Robot: And I thought it was magic.
+
+18
+00:01:53,796 --> 00:02:00,300
+Teacher: Next question. How does the machine find the best line? That's in the full lesson, on The Code Artist!

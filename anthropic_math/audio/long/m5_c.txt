@@ -1,0 +1,1 @@
+Each pass costs a little computing power, not a person's afternoon. Part of the safety work now scales with compute, instead of with headcount.

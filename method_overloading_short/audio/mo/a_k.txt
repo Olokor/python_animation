@@ -1,0 +1,1 @@
+Fix number three. Single dispatch. Python picks the version by the type of the first argument. An int goes one way, a string goes another.

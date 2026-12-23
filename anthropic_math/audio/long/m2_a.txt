@@ -1,0 +1,1 @@
+It starts with one chart. In twenty twenty, a team of researchers, Dah-ree-oh Ah-moe-day among them, plotted how a language model's error falls as the model grows.

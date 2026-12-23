@@ -1,0 +1,49 @@
+{
+  "scene": "Finale",
+  "fps": 30.0,
+  "duration": 61.6,
+  "beats": [
+    {
+      "id": "z01",
+      "text": "Six a.m. Same alarm. Same flat. Same Alex. But something's different.",
+      "start": 0.0,
+      "end": 5.2667,
+      "planned": 4.764
+    },
+    {
+      "id": "z02",
+      "text": "Payday comes. Same salary. But now it doesn't just pour in and drain out. It flows into a system.",
+      "start": 5.2667,
+      "end": 13.1667,
+      "planned": 7.901
+    },
+    {
+      "id": "z03",
+      "text": "Survival first. A slice to freedom. An emergency fund with real runway. And look at the side streams. The kiosk. A few small investments.",
+      "start": 13.1667,
+      "end": 23.0,
+      "planned": 9.862
+    },
+    {
+      "id": "z04",
+      "text": "The salary is still there. It's just not the only thing holding everything up anymore. Nothing here happened overnight. It took years of small, boring, repeated decisions. That's the real secret. It's not exciting. It just works.",
+      "start": 23.0,
+      "end": 37.9333,
+      "planned": 14.96
+    },
+    {
+      "id": "z05",
+      "text": "Everything in this video comes down to five ideas. Understand money. Buy and build productive assets. Control liabilities and expenses. Develop valuable skills. Build sustainable systems.",
+      "start": 37.9333,
+      "end": 49.1,
+      "planned": 10.646
+    },
+    {
+      "id": "z06",
+      "text": "Financial freedom doesn't begin when you become rich. It begins when you start thinking differently about money.",
+      "start": 49.1,
+      "end": 57.1,
+      "planned": 7.117
+    }
+  ]
+}

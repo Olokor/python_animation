@@ -1,0 +1,67 @@
+1
+00:00:00,400 --> 00:00:11,800
+Boss: Two days in September. Both at twenty degrees. But on the second day, we had three thousand five hundred more bike rides! Why?
+
+2
+00:00:12,020 --> 00:00:14,564
+Robot: I'm on the case, boss.
+
+3
+00:00:14,784 --> 00:00:23,664
+Teacher: The robot's A I guesses the number of rides in a day. But it only looks at the temperature. So it can't see a difference. One clue is missing.
+
+4
+00:00:23,884 --> 00:00:26,068
+Teacher: Detective, look at the years.
+
+5
+00:00:26,318 --> 00:00:30,398
+Robot: Twenty eleven. And twenty twelve!
+
+6
+00:00:30,648 --> 00:00:40,008
+Teacher: In the second year, many more people knew about the bikes. So we add a second clue, the year. We write zero for twenty eleven, and one for twenty twelve.
+
+7
+00:00:40,258 --> 00:00:46,642
+Teacher: And every clue gets its own price tag. The tag says how many rides that clue adds, or takes away.
+
+8
+00:00:46,892 --> 00:01:01,100
+The machine found these tags. We rounded them. Every day starts at one thousand four hundred. Every degree adds one hundred and forty. And the second year adds two thousand.
+
+9
+00:01:01,600 --> 00:01:06,448
+Teacher: Now write the bill for the first day. Twenty degrees, and the year is zero.
+
+10
+00:01:06,698 --> 00:01:16,682
+Robot: One thousand four hundred to start. Twenty degrees make two thousand eight hundred. And two thousand times zero is nothing.
+
+11
+00:01:16,932 --> 00:01:25,260
+Robot: Together, four thousand two hundred. The real number was four thousand four hundred. So close!
+
+12
+00:01:25,510 --> 00:01:29,853
+Teacher: And the second day? Everything stays the same, but the year is one.
+
+13
+00:01:30,103 --> 00:01:40,016
+Robot: Now I add two thousand. Six thousand two hundred rides! With only the temperature, I said five thousand two hundred.
+
+14
+00:01:40,266 --> 00:01:45,930
+Teacher: The real number was seven thousand nine hundred. So we're still too low, but much closer.
+
+15
+00:01:46,430 --> 00:01:54,254
+Robot: Case closed! A guess is just a bill. Every clue has a price tag, and you add them up.
+
+16
+00:01:54,504 --> 00:01:56,856
+Boss: Do I have to pay that bill?
+
+17
+00:01:57,106 --> 00:02:05,746
+Teacher: When a model uses more than one clue, it's called multiple regression. To build this machine with us, watch the full project on The Code Artist!

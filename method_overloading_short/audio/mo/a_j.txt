@@ -1,0 +1,1 @@
+Fix number two. Star args. Accept any number of arguments, and add them all up.

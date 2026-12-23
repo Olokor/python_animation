@@ -1,0 +1,1 @@
+Even in Python, plus already means different things. Two numbers get added. Two strings get joined. Two lists get merged.

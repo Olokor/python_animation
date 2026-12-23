@@ -1,0 +1,313 @@
+{
+ "episode": "MindScope E02 Short \u00b7 How Numbers Lie (9:16)",
+ "video": "MindScope_E02_Short_9x16_silent.mp4",
+ "fps": 30,
+ "duration": 161.8,
+ "voice": {
+  "name": "en-US-GuyNeural",
+  "rate": "+5%",
+  "volume": "+0%"
+ },
+ "scenes": [
+  {
+   "scene": "E2Short_HowNumbersLie",
+   "offset": 0.0,
+   "duration": 161.8,
+   "mood": "drive",
+   "cues": [
+    {
+     "t": 0.0,
+     "name": "mood:drive",
+     "gain_db": 0
+    },
+    {
+     "t": 0.0,
+     "name": "impact",
+     "gain_db": -2
+    },
+    {
+     "t": 8.5,
+     "name": "glitch",
+     "gain_db": -8
+    },
+    {
+     "t": 21.6667,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 23.8667,
+     "name": "impact",
+     "gain_db": -6
+    },
+    {
+     "t": 46.3667,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 57.3333,
+     "name": "swell",
+     "gain_db": -8
+    },
+    {
+     "t": 66.8,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 73.2667,
+     "name": "low_hit",
+     "gain_db": -8
+    },
+    {
+     "t": 89.0667,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 92.2333,
+     "name": "count",
+     "gain_db": -10
+    },
+    {
+     "t": 106.4333,
+     "name": "whoosh",
+     "gain_db": -6
+    },
+    {
+     "t": 114.9333,
+     "name": "shimmer",
+     "gain_db": -10
+    },
+    {
+     "t": 117.3,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 119.4,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 121.5,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 123.6,
+     "name": "pop",
+     "gain_db": -10
+    },
+    {
+     "t": 158.2333,
+     "name": "impact",
+     "gain_db": -6
+    }
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "id": "sh_01",
+   "text": "Would you trust a statistic that says ninety-seven percent of people agree?",
+   "start": 0.0,
+   "slot": 4.67,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 4.7467
+  },
+  {
+   "id": "sh_02",
+   "text": "What if I told you the number was technically correct, but the presentation was designed to mislead you?",
+   "start": 4.8667,
+   "slot": 6.96,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 7.1133
+  },
+  {
+   "id": "sh_03",
+   "text": "Numbers feel like cold, hard facts. But people choose what to count, how to count it, and which numbers to show you.",
+   "start": 12.1,
+   "slot": 9.0,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 9.4467
+  },
+  {
+   "id": "sh_04",
+   "text": "Trick one. The percentage.",
+   "start": 21.6667,
+   "slot": 2.11,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 2.08
+  },
+  {
+   "id": "sh_05",
+   "text": "Complaints up one hundred percent sounds alarming. Until you learn they went from one complaint to two.",
+   "start": 23.8667,
+   "slot": 6.79,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 7.2133
+  },
+  {
+   "id": "sh_06",
+   "text": "Or cut a thousand-dollar paycheck by fifty percent, then raise it by fifty percent. You don't get back to a thousand. You end up at seven fifty.",
+   "start": 31.2,
+   "slot": 10.84,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 10.9133
+  },
+  {
+   "id": "sh_07",
+   "text": "A percentage without its baseline tells you almost nothing.",
+   "start": 42.2333,
+   "slot": 3.59,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 4.0134
+  },
+  {
+   "id": "sh_08",
+   "text": "Trick two. The chart.",
+   "start": 46.3667,
+   "slot": 2.11,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 2.08
+  },
+  {
+   "id": "sh_09",
+   "text": "These bars compare a tax rate of thirty-five percent with thirty-nine point six. The second bar looks more than five times bigger.",
+   "start": 48.5667,
+   "slot": 8.58,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 8.6466
+  },
+  {
+   "id": "sh_10",
+   "text": "Because the axis starts at thirty-four. Start it at zero, and the real difference appears.",
+   "start": 57.3333,
+   "slot": 6.21,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 6.28
+  },
+  {
+   "id": "sh_11",
+   "text": "Always check where the axis begins.",
+   "start": 63.7333,
+   "slot": 2.51,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 2.9467
+  },
+  {
+   "id": "sh_12",
+   "text": "Trick three. The average.",
+   "start": 66.8,
+   "slot": 2.11,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 2.08
+  },
+  {
+   "id": "sh_13",
+   "text": "Nine people in a room. Eight are worth about a hundred thousand dollars. One is half a million in debt.",
+   "start": 69.0,
+   "slot": 8.18,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 8.2467
+  },
+  {
+   "id": "sh_14",
+   "text": "The mean says the room averages thirty-three thousand. That describes nobody.",
+   "start": 77.3667,
+   "slot": 4.63,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 4.68
+  },
+  {
+   "id": "sh_15",
+   "text": "The median, the person in the middle, says one hundred thousand. Much closer to reality.",
+   "start": 82.1667,
+   "slot": 6.35,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 6.78
+  },
+  {
+   "id": "sh_16",
+   "text": "Trick four. The missing denominator.",
+   "start": 89.0667,
+   "slot": 2.47,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 2.4466
+  },
+  {
+   "id": "sh_17",
+   "text": "Nine hundred and ninety-two people died in plane crashes in 2014. Sounds terrifying.",
+   "start": 91.6333,
+   "slot": 5.35,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 5.4134
+  },
+  {
+   "id": "sh_18",
+   "text": "But with more flights than ever, flying was safer per passenger than it had ever been. A count is not a rate.",
+   "start": 97.1667,
+   "slot": 8.72,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 9.1466
+  },
+  {
+   "id": "sh_18b",
+   "text": "Trick five. Two lines moving together. Ice cream sales and shorts rise in perfect sync. Neither causes the other. Summer heat drives both.",
+   "start": 106.4333,
+   "slot": 9.9,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 10.3467
+  },
+  {
+   "id": "sh_19",
+   "text": "So, before you share a number, ask. Compared with what? Out of how many? Which average? And who was asked?",
+   "start": 116.9,
+   "slot": 9.1,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 9.6467
+  },
+  {
+   "id": "sh_20",
+   "text": "Back to our ninety-seven percent. Two thousand people were invited. Only thirty-four replied. Thirty-three agreed.",
+   "start": 126.6667,
+   "slot": 6.71,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 6.78
+  },
+  {
+   "id": "sh_21",
+   "text": "This is an illustrative example. But it's exactly how real statistics mislead. Not by being false. By hiding the context.",
+   "start": 133.5667,
+   "slot": 8.5,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 8.58
+  },
+  {
+   "id": "sh_22",
+   "text": "These ideas come from Daniel Levitin's book, Weaponized Lies.",
+   "start": 142.2667,
+   "slot": 3.73,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 3.78
+  },
+  {
+   "id": "sh_23",
+   "text": "Next time you see an impressive statistic, don't just ask whether the number is correct. Ask what story the number is telling, and what story it might be hiding.",
+   "start": 146.1667,
+   "slot": 11.38,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 11.5466
+  },
+  {
+   "id": "sh_24",
+   "text": "Follow MindScope for more.",
+   "start": 157.8333,
+   "slot": 1.79,
+   "scene": "E2Short_HowNumbersLie",
+   "window": 3.8467
+  }
+ ]
+}

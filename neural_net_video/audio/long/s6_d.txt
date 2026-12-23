@@ -1,0 +1,1 @@
+The loss gets stuck at point two five. The neuron gives up, and says fifty percent for everything.

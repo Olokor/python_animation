@@ -1,0 +1,7 @@
+manim>=0.22.1
+manim-voiceover>=0.3
+edge-tts>=6.1
+numpy
+pillow
+# optional: only needed to run the rembg example yourself or rebuild masks for real photos
+# rembg

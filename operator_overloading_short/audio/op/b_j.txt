@@ -1,0 +1,1 @@
+The only built in exception is string plus string. Everything else uses named methods.

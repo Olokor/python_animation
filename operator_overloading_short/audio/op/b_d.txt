@@ -1,0 +1,1 @@
+Here is the trick. When you write a plus b, Python quietly calls a dot dunder add, passing b. Dunder just means double underscore.

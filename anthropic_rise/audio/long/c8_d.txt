@@ -1,0 +1,1 @@
+Give it the power to read files, edit them, and run tests, and it could work through a whole bug instead of answering once.

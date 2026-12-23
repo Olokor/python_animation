@@ -1,0 +1,1 @@
+The squash is called a sigmoid. Big positive numbers become almost one. Big negative numbers become almost zero. Everything lands between the two.

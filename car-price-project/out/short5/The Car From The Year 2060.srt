@@ -1,0 +1,47 @@
+1
+00:00:00,400 --> 00:00:05,728
+Robot: This car is from the year twenty sixty! Does it fly?
+
+2
+00:00:05,948 --> 00:00:10,076
+Seller: For you, my friend? Of course it flies!
+
+3
+00:00:10,295 --> 00:00:17,327
+Teacher: It's a real line, from a real file with eighteen thousand cars. If your A I learns from that, it learns nonsense.
+
+4
+00:00:17,547 --> 00:00:25,539
+Teacher: So before you teach a machine, hunt for mistakes. And it's easy. Look at the smallest, and the biggest number in every column.
+
+5
+00:00:25,789 --> 00:00:30,805
+Robot: The biggest year is twenty sixty. That can't be true.
+
+6
+00:00:31,055 --> 00:00:36,359
+Robot: And the smallest engine is zero! A car with no engine!
+
+7
+00:00:36,609 --> 00:00:44,673
+Teacher: Both are impossible. So they go out. Now this one. A Focus, for almost fifty five thousand pounds.
+
+8
+00:00:44,923 --> 00:00:46,795
+Robot: Out!
+
+9
+00:00:47,045 --> 00:00:55,397
+Teacher: Wait. It has a very big engine. Maybe it's a rare one. It's strange, but it's possible. So it stays.
+
+10
+00:00:55,647 --> 00:01:00,207
+Robot: Impossible goes out. Strange stays in.
+
+11
+00:01:00,457 --> 00:01:02,545
+Seller: And the flying one?
+
+12
+00:01:02,795 --> 00:01:10,379
+Teacher: Out! That's called cleaning your data. We build the whole machine, with real data, in the full video on The Code Artist!

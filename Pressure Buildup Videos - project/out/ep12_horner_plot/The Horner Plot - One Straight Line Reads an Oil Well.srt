@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:06,480
+One straight line tells you how good the rock is, how damaged the well is, and the reservoir pressure.
+
+2
+00:00:06,580 --> 00:00:08,716
+One line.
+
+3
+00:00:09,036 --> 00:00:18,708
+Our test: a well flows 500 barrels a day for 480 hours. Then we shut it in, and a gauge records the pressure climbing.
+
+4
+00:00:19,028 --> 00:00:25,460
+In 1951, D. R. Horner plotted that pressure against one strange number.
+
+5
+00:00:25,560 --> 00:00:31,608
+Flowing time plus shut-in time, over shut-in time. It starts huge, and falls toward 1.
+
+6
+00:00:31,928 --> 00:00:36,512
+Theory says the middle of the test is a straight line, with a slope called m.
+
+7
+00:00:36,612 --> 00:00:43,236
+The early points bend. That is afterflow: the well still filling after the valve closes. Skip them.
+
+8
+00:00:43,336 --> 00:00:49,576
+Fit the straight part. Over one log cycle, the pressure moves 100 psi. That is m.
+
+9
+00:00:49,896 --> 00:01:00,552
+Clue one: permeability. k = 162.6 q B mu, over m h. Our rock: 32.5 millidarcies.
+
+10
+00:01:00,872 --> 00:01:09,992
+Clue two: slide the line to a ratio of 1. That means infinite shut-in. p star: about 3,500 psi.
+
+11
+00:01:10,092 --> 00:01:20,244
+Clue three: the damage. Read the line at one hour: 3,232. Flowing pressure at shut-in: 2,059.
+
+12
+00:01:20,564 --> 00:01:25,580
+Into the skin equation, and s comes out at plus 8. This well is damaged.
+
+13
+00:01:25,900 --> 00:01:35,404
+Skin steals pressure. 0.87 times m times s: about 700 psi, lost in a thin ring around the hole.
+
+14
+00:01:35,504 --> 00:01:37,376
+So the rock is bad?
+
+15
+00:01:37,556 --> 00:01:41,180
+No. The rock is fine. The door is dirty.
+
+16
+00:01:41,360 --> 00:01:43,232
+So we wash the door...
+
+17
+00:01:43,412 --> 00:01:45,284
+Not the whole house.
+
+18
+00:01:45,604 --> 00:01:54,580
+Out of a 1,441 psi drawdown, about 700 is lost at that door. Flow efficiency: 52 percent.
+
+19
+00:01:54,900 --> 00:01:59,460
+Like a toll gate that takes half your fuel before you even leave the estate.
+
+20
+00:01:59,780 --> 00:02:08,972
+Clean it, and the same drawdown could give about 970 barrels a day instead of 500. My own example numbers, ideal case.
+
+21
+00:02:09,292 --> 00:02:16,348
+Since 1983, engineers check the pressure derivative first. Where it runs flat, the straight line is real.
+
+22
+00:02:16,668 --> 00:02:23,892
+To be fair, Horner assumes a steady rate, one fluid and a simple reservoir. Real wells bend those rules.
+
+23
+00:02:24,212 --> 00:02:30,740
+Skin is plus 8. What would you do? An acid job, new perforations, or test again, longer?
+
+24
+00:02:31,060 --> 00:02:34,972
+One straight line. And a well giving only half of what it could.
+
+25
+00:02:35,072 --> 00:02:37,400
+Next: why the early points bend.

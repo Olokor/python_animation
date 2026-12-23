@@ -1,0 +1,2908 @@
+1
+00:00:00,400 --> 00:00:04,686
+Robot: I am seventy four percent
+sure that this is a Chihuahua.
+
+2
+00:00:04,876 --> 00:00:06,978
+Teacher: That's a flower.
+
+3
+00:00:07,168 --> 00:00:09,894
+Robot: A very calm Chihuahua.
+
+4
+00:00:10,684 --> 00:00:15,283
+This robot has just learned to
+recognise dog breeds from photos.
+
+5
+00:00:15,303 --> 00:00:18,748
+On its exam, it got ninety
+three percent right.
+
+6
+00:00:18,768 --> 00:00:21,806
+And it still called a flower a Chihuahua.
+
+7
+00:00:21,826 --> 00:00:25,746
+By the end of this video,
+you'll know how to build it.
+
+8
+00:00:25,766 --> 00:00:28,985
+And you'll know exactly why it did that.
+
+9
+00:00:29,176 --> 00:00:32,603
+Teacher: We start from zero. First,
+what deep learning is.
+
+10
+00:00:32,623 --> 00:00:35,855
+Teacher: Then we build the whole
+project, step by step,
+
+11
+00:00:35,875 --> 00:00:40,853
+Teacher: with real photos, real code and real
+results. Including the bad ones.
+
+12
+00:00:41,044 --> 00:00:43,841
+Robot: Especially the bad ones.
+
+13
+00:00:44,032 --> 00:00:49,205
+Every chapter is in the timeline under
+this video, so you can jump to any part.
+
+14
+00:00:49,225 --> 00:00:54,461
+And the link to the dog photos is in
+the description, so you can code along.
+
+15
+00:00:56,852 --> 00:01:00,057
+Teacher: Here's a dog. How do you know it's a dog?
+
+16
+00:01:00,248 --> 00:01:05,254
+Robot: Four legs. And something
+hanging down at the side.
+
+17
+00:01:05,444 --> 00:01:07,882
+Teacher: Like this table with a towel on it?
+
+18
+00:01:08,072 --> 00:01:13,582
+Robot: Okay. It needs fur. Lots of fur!
+
+19
+00:01:13,772 --> 00:01:18,399
+Teacher: Now it's a carpet. You see the problem.
+You know a dog when you see one.
+
+20
+00:01:18,419 --> 00:01:21,034
+Teacher: But you can't write down the rules.
+
+21
+00:01:21,824 --> 00:01:25,923
+For a long time, this
+was how computers worked.
+
+22
+00:01:25,943 --> 00:01:30,768
+A person wrote the rules, and
+the machine followed them.
+
+23
+00:01:30,788 --> 00:01:33,757
+That's fine for adding up a bill.
+
+24
+00:01:33,777 --> 00:01:39,572
+But it fails for things we can't
+explain ourselves. A face. A voice.
+
+25
+00:01:39,592 --> 00:01:40,630
+A dog.
+
+26
+00:01:40,820 --> 00:01:45,628
+Teacher: Machine learning turns it around. We
+don't give rules. We give examples.
+
+27
+00:01:45,648 --> 00:01:49,949
+Teacher: A thousand photos, each one with
+the right answer written on it.
+
+28
+00:01:49,969 --> 00:01:53,122
+Teacher: And the machine finds the rules by itself.
+
+29
+00:01:53,312 --> 00:01:58,582
+Robot: So I'm not following orders.
+I'm working things out!
+
+30
+00:01:58,772 --> 00:02:01,631
+Teacher: Deep learning is one way of doing that.
+
+31
+00:02:01,651 --> 00:02:06,034
+Teacher: It uses many tiny workers,
+called neurons. Let's meet one.
+
+32
+00:02:06,824 --> 00:02:11,766
+Teacher: This neuron has one job. It decides
+how much you want to go for a walk.
+
+33
+00:02:11,786 --> 00:02:16,318
+Teacher: It looks at two clues. Is the
+sun shining? And is it raining?
+
+34
+00:02:16,508 --> 00:02:21,286
+Teacher: Every clue has an importance. Sun is
+good news, so it counts plus three.
+
+35
+00:02:21,306 --> 00:02:24,191
+Teacher: Rain is bad news, so it counts minus four.
+
+36
+00:02:24,211 --> 00:02:28,545
+Teacher: And you like walks anyway, so
+you always start with plus one.
+
+37
+00:02:28,736 --> 00:02:33,528
+Teacher: It's a sunny day, with no rain.
+One means yes, and zero means no.
+
+38
+00:02:33,548 --> 00:02:34,894
+Teacher: Work it out.
+
+39
+00:02:35,084 --> 00:02:43,573
+Robot: Sun is one, times three. Three. Rain
+is zero, times minus four. Zero.
+
+40
+00:02:43,593 --> 00:02:49,186
+Robot: Plus my one at the start. That makes four!
+
+41
+00:02:49,376 --> 00:02:53,614
+Teacher: Four is a strong yes. Now
+a rainy day, with no sun.
+
+42
+00:02:53,804 --> 00:03:02,823
+Robot: Sun gives zero. Rain is one, times
+minus four. Minus four. Plus my one.
+
+43
+00:03:02,843 --> 00:03:05,002
+Robot: Minus three.
+
+44
+00:03:05,192 --> 00:03:07,363
+Teacher: And here's the important part.
+
+45
+00:03:07,383 --> 00:03:12,382
+Teacher: When the answer is below zero, this
+neuron stays silent. It says zero.
+
+46
+00:03:12,572 --> 00:03:19,066
+Robot: So on a sunny day I shout four.
+And on a rainy day, I say nothing.
+
+47
+00:03:19,856 --> 00:03:25,593
+And that's a whole neuron. Multiply
+each clue by its importance.
+
+48
+00:03:25,613 --> 00:03:30,166
+Add everything up. Stay
+silent if it's below zero.
+
+49
+00:03:30,186 --> 00:03:35,158
+The importances have a name.
+They're called weights.
+
+50
+00:03:35,948 --> 00:03:39,574
+Teacher: One neuron is not clever. But
+put several next to each other,
+
+51
+00:03:39,594 --> 00:03:42,716
+Teacher: all looking at the same
+clues, and you have a layer.
+
+52
+00:03:42,736 --> 00:03:46,195
+Teacher: Then a second layer looks at
+the answers of the first one.
+
+53
+00:03:46,215 --> 00:03:48,802
+Teacher: And a third layer looks at the second.
+
+54
+00:03:48,992 --> 00:03:50,248
+Robot: Like a company.
+
+55
+00:03:50,268 --> 00:03:55,942
+Robot: The workers report to a manager, and
+the manager reports to a bigger manager.
+
+56
+00:03:56,132 --> 00:04:00,487
+Teacher: Good picture. With a photo, the
+first layer might notice small edges.
+
+57
+00:04:00,507 --> 00:04:04,563
+Teacher: The next one puts edges together,
+and notices an ear, or an eye.
+
+58
+00:04:04,583 --> 00:04:07,690
+Teacher: And the last one says, I think that's a pug.
+
+59
+00:04:07,880 --> 00:04:13,578
+The word deep means only this. There
+are many layers, one after another.
+
+60
+00:04:13,598 --> 00:04:17,590
+So deep learning is
+learning with many layers.
+
+61
+00:04:19,980 --> 00:04:24,746
+Robot: Who chooses the weights?
+Is there a weight person?
+
+62
+00:04:24,936 --> 00:04:26,399
+Teacher: Nobody chooses them.
+
+63
+00:04:26,419 --> 00:04:30,232
+Teacher: They start as random numbers,
+and then the network learns.
+
+64
+00:04:30,252 --> 00:04:34,559
+Teacher: Here's the smallest example there
+is. One neuron, with one weight.
+
+65
+00:04:34,579 --> 00:04:37,838
+Teacher: It guesses how many cups
+of food a dog needs.
+
+66
+00:04:38,028 --> 00:04:41,450
+Teacher: This dog is size three, and
+it needs six cups a day.
+
+67
+00:04:41,470 --> 00:04:46,250
+Teacher: The guess is the weight, times the
+size. And our weight starts at one.
+
+68
+00:04:46,439 --> 00:04:52,828
+Robot: One times three. I guess three
+cups. But the dog needs six.
+
+69
+00:04:52,848 --> 00:04:55,622
+Robot: I'm three cups short!
+
+70
+00:04:55,812 --> 00:05:00,314
+Teacher: So the weight is too small.
+Nudge it up. Try three.
+
+71
+00:05:00,504 --> 00:05:05,909
+Robot: Three times three is nine.
+Now it's three cups too many.
+
+72
+00:05:05,929 --> 00:05:08,510
+Robot: That is one happy dog.
+
+73
+00:05:08,700 --> 00:05:12,722
+Teacher: Too far. Come back a little. Try two.
+
+74
+00:05:12,912 --> 00:05:20,462
+Robot: Two times three. Six! The dog is
+fed, and nothing is left over!
+
+75
+00:05:21,252 --> 00:05:26,874
+Guess. Measure the miss. Nudge the
+weight. That's all learning is.
+
+76
+00:05:26,894 --> 00:05:32,194
+In a real network it's the same
+thing, with a million weights.
+
+77
+00:05:32,214 --> 00:05:37,442
+And every one of them gets a
+tiny nudge, at the same time.
+
+78
+00:05:37,632 --> 00:05:42,363
+Teacher: The size of the miss has a name. The
+loss. A big loss means very wrong.
+
+79
+00:05:42,383 --> 00:05:44,643
+Teacher: A small loss means nearly right.
+
+80
+00:05:44,663 --> 00:05:47,621
+Teacher: And which way should each weight be nudged?
+
+81
+00:05:47,641 --> 00:05:50,342
+Teacher: The computer works that out for us.
+
+82
+00:05:50,531 --> 00:05:55,105
+Robot: So I have to be wrong, over
+and over, until I'm not.
+
+83
+00:05:55,295 --> 00:05:57,398
+Teacher: That's called school.
+
+84
+00:05:59,788 --> 00:06:03,587
+Teacher: Now, our project. You give
+the computer a photo of a dog.
+
+85
+00:06:03,607 --> 00:06:05,778
+Teacher: And it tells you the breed.
+
+86
+00:06:05,968 --> 00:06:09,283
+We use a famous collection,
+called Stanford Dogs.
+
+87
+00:06:09,303 --> 00:06:12,995
+It has twenty thousand, five
+hundred and eighty photos,
+
+88
+00:06:13,015 --> 00:06:15,324
+of one hundred and twenty breeds.
+
+89
+00:06:15,344 --> 00:06:19,350
+You can download it, and the
+link is in the description.
+
+90
+00:06:19,540 --> 00:06:29,168
+We begin with ten breeds, so that it
+trains in a few minutes on a normal laptop.
+
+91
+00:06:29,188 --> 00:06:37,439
+Chihuahua. Pug. Beagle. Golden
+retriever. Labrador. German shepherd.
+
+92
+00:06:37,459 --> 00:06:42,858
+Husky. Malamute. Rottweiler. And Samoyed.
+
+93
+00:06:43,048 --> 00:06:47,982
+Robot: Wait. The husky and the
+malamute are the same dog.
+
+94
+00:06:48,172 --> 00:06:53,226
+Teacher: They're not. But remember that you
+said that. It's going to come back.
+
+95
+00:06:54,016 --> 00:07:00,075
+Here's the plan. One, get the photos.
+Two, split them into three piles.
+
+96
+00:07:00,095 --> 00:07:05,263
+Three, build a small network
+from zero, and see how it does.
+
+97
+00:07:05,283 --> 00:07:09,883
+Four, borrow a network that
+already knows how to see.
+
+98
+00:07:09,903 --> 00:07:15,233
+Five, look at the mistakes. And
+six, try it in the real world.
+
+99
+00:07:15,253 --> 00:07:19,374
+If it survives that, we turn it into an app.
+
+100
+00:07:19,564 --> 00:07:23,946
+Teacher: But first. What does the computer
+see, when it opens a photo?
+
+101
+00:07:24,136 --> 00:07:26,238
+Robot: A dog?
+
+102
+00:07:26,427 --> 00:07:28,089
+Teacher: Numbers. Let's zoom in.
+
+103
+00:07:28,109 --> 00:07:31,514
+Teacher: A photo is a grid of little
+squares, called pixels.
+
+104
+00:07:31,534 --> 00:07:34,814
+Teacher: And every pixel is a
+number, from zero for black,
+
+105
+00:07:34,834 --> 00:07:38,489
+Teacher: up to two hundred and fifty
+five for the brightest.
+
+106
+00:07:38,680 --> 00:07:41,423
+Teacher: A colour photo has three of these grids.
+
+107
+00:07:41,443 --> 00:07:44,501
+Teacher: One for red, one for
+green, and one for blue.
+
+108
+00:07:44,521 --> 00:07:48,773
+Teacher: And we'll use photos that are one
+hundred and sixty pixels wide,
+
+109
+00:07:48,793 --> 00:07:51,222
+Teacher: and one hundred and sixty high.
+
+110
+00:07:51,412 --> 00:07:55,304
+Robot: One sixty, times one sixty, times three.
+
+111
+00:07:55,324 --> 00:08:01,602
+Robot: That's seventy six thousand, eight
+hundred numbers! For one dog!
+
+112
+00:08:01,792 --> 00:08:03,559
+Teacher: So that's our real question.
+
+113
+00:08:03,579 --> 00:08:08,334
+Teacher: How do you get from seventy six thousand,
+eight hundred numbers, to one word?
+
+114
+00:08:10,724 --> 00:08:14,987
+Teacher: Let's pause the project here. There
+are many ways to teach a machine.
+
+115
+00:08:15,007 --> 00:08:16,748
+Teacher: So why pick deep learning?
+
+116
+00:08:16,768 --> 00:08:21,106
+Teacher: Always ask that question, because
+sometimes it's the wrong choice.
+
+117
+00:08:21,296 --> 00:08:29,830
+Robot: Fine. We do it my way first. I'll
+write the rules by hand. Watch me.
+
+118
+00:08:30,020 --> 00:08:37,618
+Robot: Rule number one. Pointy ears
+means husky. You there! Husky!
+
+119
+00:08:37,807 --> 00:08:39,909
+Teacher: That's a cat.
+
+120
+00:08:40,100 --> 00:08:45,514
+Robot: Rule number two. Pointy
+ears, and it's not a cat!
+
+121
+00:08:45,704 --> 00:08:48,958
+Teacher: And how does the computer
+know that it's not a cat?
+
+122
+00:08:49,148 --> 00:08:51,922
+Robot: I need a rule for cats.
+
+123
+00:08:52,711 --> 00:08:58,503
+That road never ends. The dog
+turns its head. It lies down.
+
+124
+00:08:58,523 --> 00:09:04,130
+It stands in the shade. And
+every photo needs a new rule.
+
+125
+00:09:04,150 --> 00:09:07,701
+So writing rules by hand is out.
+
+126
+00:09:07,891 --> 00:09:11,167
+Teacher: Second idea. Machine
+learning, but the simple kind.
+
+127
+00:09:11,187 --> 00:09:14,882
+Teacher: We give all the pixel numbers
+straight to a classic model,
+
+128
+00:09:14,902 --> 00:09:17,049
+Teacher: and let it find the pattern.
+
+129
+00:09:17,239 --> 00:09:20,830
+Teacher: Here's why that's hard.
+This is a row of six pixels.
+
+130
+00:09:20,850 --> 00:09:25,021
+Teacher: They're all bright, except for
+one dark one. That's the nose.
+
+131
+00:09:25,041 --> 00:09:28,365
+Teacher: And now the dog moves one step to the right.
+
+132
+00:09:28,555 --> 00:09:34,137
+Robot: The nose is in another box!
+But it's still the same nose!
+
+133
+00:09:34,327 --> 00:09:35,401
+Teacher: To you, it is.
+
+134
+00:09:35,421 --> 00:09:39,713
+Teacher: But a simple model has learned that
+box three is the important one.
+
+135
+00:09:39,733 --> 00:09:42,453
+Teacher: The dog moves, and the model is lost.
+
+136
+00:09:43,244 --> 00:09:48,065
+So we tested it. Same
+ten breeds, same photos.
+
+137
+00:09:48,085 --> 00:09:54,648
+First, somebody lazy, who always
+says pug. Twelve percent right.
+
+138
+00:09:54,668 --> 00:10:01,813
+Then, nearest neighbours. Seventeen.
+Logistic regression. Twenty five.
+
+139
+00:10:01,833 --> 00:10:08,938
+And a random forest, with four
+hundred trees. Twenty eight percent.
+
+140
+00:10:09,128 --> 00:10:13,942
+Robot: So the best one is still wrong
+about seven dogs out of ten.
+
+141
+00:10:14,132 --> 00:10:19,191
+Teacher: And what was missing? Nobody told
+those models what to look for. Edges.
+
+142
+00:10:19,211 --> 00:10:24,000
+Teacher: Ears. A nose. For many years, people
+wrote clever programs by hand,
+
+143
+00:10:24,020 --> 00:10:27,298
+Teacher: just to find things like that in a photo.
+
+144
+00:10:27,488 --> 00:10:30,596
+That's what makes deep learning different.
+
+145
+00:10:30,616 --> 00:10:33,181
+The layers learn what to look for.
+
+146
+00:10:33,201 --> 00:10:38,486
+They find their own edges, and their
+own ears, straight from the examples.
+
+147
+00:10:38,506 --> 00:10:43,723
+And what a network has learned to see,
+can be used again for another job.
+
+148
+00:10:43,743 --> 00:10:48,190
+Remember that second part.
+It's going to save our project.
+
+149
+00:10:48,980 --> 00:10:52,694
+Teacher: But let's be fair. When is
+deep learning the wrong choice?
+
+150
+00:10:52,714 --> 00:10:56,307
+Teacher: If your data is a table, with
+things like age and price,
+
+151
+00:10:56,327 --> 00:10:59,439
+Teacher: a forest is often just
+as good, and much faster.
+
+152
+00:10:59,459 --> 00:11:03,956
+Teacher: If you only have a few examples, a
+big network will just memorise them.
+
+153
+00:11:03,976 --> 00:11:08,361
+Teacher: And if you must explain every
+decision, a simple model is easier.
+
+154
+00:11:08,552 --> 00:11:12,663
+Robot: So deep learning is for
+pictures, sound and language.
+
+155
+00:11:12,683 --> 00:11:16,102
+Robot: Things where nobody can write the rules.
+
+156
+00:11:16,292 --> 00:11:20,062
+Teacher: Exactly. And photos of dogs
+are a perfect job for it.
+
+157
+00:11:20,082 --> 00:11:23,770
+Teacher: Now let me show you what
+those layers really do.
+
+158
+00:11:26,160 --> 00:11:30,158
+Teacher: Let's leave the dogs for a moment,
+and take something we can draw.
+
+159
+00:11:30,178 --> 00:11:34,005
+Teacher: Scikit-learn has a small dataset
+built in, called make circles.
+
+160
+00:11:34,025 --> 00:11:36,494
+Teacher: Three hundred dots, in two colours.
+
+161
+00:11:36,684 --> 00:11:41,171
+Teacher: Orange dots in the middle. Blue dots
+around them. And the job is simple.
+
+162
+00:11:41,191 --> 00:11:45,218
+Teacher: I show you a place on the board,
+and you tell me the colour.
+
+163
+00:11:45,408 --> 00:11:50,654
+Robot: Easy. The middle is orange,
+and the outside is blue.
+
+164
+00:11:50,844 --> 00:11:55,710
+Teacher: Easy for you. But a network without
+hidden layers can only do one thing.
+
+165
+00:11:55,730 --> 00:12:00,274
+Teacher: It draws one straight line. Orange
+on this side, blue on that side.
+
+166
+00:12:00,294 --> 00:12:01,682
+Teacher: Go on, try it.
+
+167
+00:12:01,872 --> 00:12:05,653
+Robot: Like this? No. Like that? No!
+
+168
+00:12:05,673 --> 00:12:12,470
+Robot: Wherever I put it, there
+are blue dots on both sides!
+
+169
+00:12:12,660 --> 00:12:14,614
+We trained one anyway.
+
+170
+00:12:14,634 --> 00:12:18,790
+Then we tested it on ninety
+dots it had never seen.
+
+171
+00:12:18,810 --> 00:12:21,068
+Forty seven percent right.
+
+172
+00:12:21,088 --> 00:12:25,874
+With two colours, you get
+about fifty by tossing a coin.
+
+173
+00:12:26,064 --> 00:12:28,622
+Robot: I lost against a coin.
+
+174
+00:12:29,412 --> 00:12:33,725
+Teacher: So let's add layers. Two layers,
+with sixteen neurons each.
+
+175
+00:12:33,745 --> 00:12:38,059
+Teacher: But I'll change one thing.
+These neurons never stay silent.
+
+176
+00:12:38,079 --> 00:12:40,442
+Teacher: They only multiply and add.
+
+177
+00:12:40,632 --> 00:12:44,804
+Now we have three hundred
+and thirty seven weights.
+
+178
+00:12:44,824 --> 00:12:49,934
+Before, we had three. And the
+result is forty eight percent.
+
+179
+00:12:50,124 --> 00:12:53,450
+Robot: All that work, for one percent?
+
+180
+00:12:53,640 --> 00:12:56,227
+Teacher: Let's see why, with small numbers.
+
+181
+00:12:56,247 --> 00:12:58,834
+Teacher: The first layer multiplies by two.
+
+182
+00:12:58,854 --> 00:13:04,094
+Teacher: The second layer multiplies by three.
+I put in a one. What comes out?
+
+183
+00:13:04,284 --> 00:13:09,890
+Robot: One times two is two. And
+two times three is six.
+
+184
+00:13:10,080 --> 00:13:12,182
+Teacher: Now I put in a five.
+
+185
+00:13:12,372 --> 00:13:19,610
+Robot: Ten. And then thirty. Hey.
+That's just times six!
+
+186
+00:13:19,800 --> 00:13:24,048
+Teacher: There it is. Times two, and then
+times three, is the same as times six.
+
+187
+00:13:24,068 --> 00:13:26,780
+Teacher: Two straight layers make one straight layer.
+
+188
+00:13:26,800 --> 00:13:31,526
+Teacher: You can stack a hundred of them, and
+you still only have one straight line.
+
+189
+00:13:32,316 --> 00:13:36,561
+Teacher: So we need something that isn't
+straight. And you've seen it already.
+
+190
+00:13:36,581 --> 00:13:39,674
+Teacher: It's the neuron that
+stays silent below zero.
+
+191
+00:13:39,864 --> 00:13:45,160
+That little rule is called ReLU.
+Below zero, the answer is zero.
+
+192
+00:13:45,180 --> 00:13:48,834
+Above zero, the number comes out unchanged.
+
+193
+00:13:48,854 --> 00:13:52,431
+On a chart it's flat, and then it goes up.
+
+194
+00:13:52,451 --> 00:13:55,574
+It's a line, with one bend in it.
+
+195
+00:13:57,964 --> 00:14:02,109
+Teacher: Let's use that bend, by hand.
+Here are three dots in a row.
+
+196
+00:14:02,129 --> 00:14:06,077
+Teacher: Blue at minus two. Orange at
+zero. And blue at plus two.
+
+197
+00:14:06,097 --> 00:14:10,890
+Teacher: Find one cut that puts orange on
+one side, and blue on the other.
+
+198
+00:14:11,080 --> 00:14:18,058
+Robot: Here? There's a blue on the wrong
+side. Here? The same problem.
+
+199
+00:14:18,078 --> 00:14:20,502
+Robot: It can't be done!
+
+200
+00:14:20,692 --> 00:14:23,944
+Teacher: Not with one cut. So let's use two neurons.
+
+201
+00:14:23,964 --> 00:14:29,346
+Teacher: The first one just repeats the number.
+But it stays silent below zero.
+
+202
+00:14:29,536 --> 00:14:35,764
+Robot: Minus two. Silent, so
+zero. Then zero stays zero.
+
+203
+00:14:35,784 --> 00:14:39,198
+Robot: And plus two gives two.
+
+204
+00:14:39,388 --> 00:14:42,247
+Teacher: The second neuron flips the sign first.
+
+205
+00:14:42,267 --> 00:14:47,586
+Teacher: Minus becomes plus, and plus becomes
+minus. Then it does the same thing.
+
+206
+00:14:47,776 --> 00:14:53,101
+Robot: Minus two becomes two. Zero is still zero.
+
+207
+00:14:53,121 --> 00:14:59,046
+Robot: And plus two becomes
+minus two. Silent. Zero.
+
+208
+00:14:59,236 --> 00:15:02,514
+Teacher: Now add the two neurons
+together, for every dot.
+
+209
+00:15:02,704 --> 00:15:09,222
+Robot: Blue gives two. Orange gives
+zero. And blue gives two.
+
+210
+00:15:09,412 --> 00:15:11,514
+Teacher: So where's your cut now?
+
+211
+00:15:11,704 --> 00:15:18,386
+Robot: At one! Everything above one is
+blue, and everything below is orange!
+
+212
+00:15:18,406 --> 00:15:19,830
+Robot: It works!
+
+213
+00:15:20,620 --> 00:15:24,598
+Look at what happened.
+The cut is still straight.
+
+214
+00:15:24,618 --> 00:15:29,955
+But the layer folded the line in
+the middle, like a strip of paper.
+
+215
+00:15:29,975 --> 00:15:35,613
+And after the fold, one straight cut
+was enough. That's what layers do.
+
+216
+00:15:35,633 --> 00:15:37,674
+They bend the space.
+
+217
+00:15:38,464 --> 00:15:44,382
+Teacher: Now back to the circles, with real
+training. One ReLU neuron. One bend.
+
+218
+00:15:44,572 --> 00:15:49,122
+Robot: Sixty six percent! I beat the coin!
+
+219
+00:15:49,312 --> 00:15:51,414
+Teacher: Two neurons.
+
+220
+00:15:51,604 --> 00:15:56,586
+Robot: Seventy two! It looks like a slice of pizza.
+
+221
+00:15:56,776 --> 00:15:58,878
+Teacher: Three neurons.
+
+222
+00:15:59,068 --> 00:16:05,538
+Robot: It's a box! It closed the
+shape! Ninety nine percent!
+
+223
+00:16:05,728 --> 00:16:08,178
+One line can't go around anything.
+
+224
+00:16:08,198 --> 00:16:13,444
+But three neurons, working together,
+can fold a fence around the orange dots.
+
+225
+00:16:13,464 --> 00:16:15,589
+That's only thirteen weights.
+
+226
+00:16:15,609 --> 00:16:21,366
+And before, three hundred and thirty seven
+weights without a bend couldn't do it.
+
+227
+00:16:21,556 --> 00:16:25,914
+Teacher: And with two layers of sixteen
+neurons, the corners become round.
+
+228
+00:16:26,104 --> 00:16:30,654
+Robot: That's the same size as the one
+that got forty eight percent!
+
+229
+00:16:30,844 --> 00:16:34,033
+Teacher: The same neurons. The
+same number of weights.
+
+230
+00:16:34,053 --> 00:16:36,642
+Teacher: The only difference is the bend.
+
+231
+00:16:37,432 --> 00:16:40,437
+Here's that network again, as a landscape.
+
+232
+00:16:40,457 --> 00:16:43,330
+Where you stand is the place of the dot.
+
+233
+00:16:43,350 --> 00:16:47,790
+And the height is how sure the
+network is, that it's orange.
+
+234
+00:16:47,980 --> 00:16:51,354
+Robot: I'm standing on a hill that I learned!
+
+235
+00:16:51,544 --> 00:16:55,114
+It pushed the middle up,
+and kept the outside down.
+
+236
+00:16:55,134 --> 00:16:59,292
+Now one flat cut through the
+hill separates the two colours.
+
+237
+00:16:59,312 --> 00:17:03,198
+And that hill is built from
+nothing but small bends.
+
+238
+00:17:03,988 --> 00:17:08,332
+In Python, it's short. Make
+circles gives us the dots.
+
+239
+00:17:08,352 --> 00:17:11,793
+Then comes a model with two hidden layers.
+
+240
+00:17:11,813 --> 00:17:15,856
+Dense means that every
+neuron looks at every clue.
+
+241
+00:17:15,876 --> 00:17:18,264
+Activation ReLU is the bend.
+
+242
+00:17:18,284 --> 00:17:23,531
+And the last layer, with sigmoid,
+gives a number from zero to one.
+
+243
+00:17:23,551 --> 00:17:26,490
+That's how sure it is of orange.
+
+244
+00:17:26,680 --> 00:17:31,054
+Compile chooses how to nudge,
+and how to measure the miss.
+
+245
+00:17:31,074 --> 00:17:35,590
+Then we fit, for three hundred
+rounds, and test on new dots.
+
+246
+00:17:35,610 --> 00:17:37,541
+Ninety nine percent.
+
+247
+00:17:37,731 --> 00:17:42,713
+Teacher: Now remove the activation from those two
+layers, and you're back at forty eight.
+
+248
+00:17:42,903 --> 00:17:47,645
+Robot: One small word. And that's the whole secret?
+
+249
+00:17:47,836 --> 00:17:51,432
+Teacher: It's a big part of it. And
+here's why I showed you this.
+
+250
+00:17:51,452 --> 00:17:53,542
+Teacher: Huskies and pugs are also dots.
+
+251
+00:17:53,562 --> 00:17:58,485
+Teacher: Only not on a flat board, but in a space
+with seventy six thousand directions.
+
+252
+00:17:58,505 --> 00:18:01,197
+Teacher: And there, the breeds are all tangled up.
+
+253
+00:18:01,217 --> 00:18:06,210
+Teacher: So the layers keep bending that space,
+until simple cuts can separate them.
+
+254
+00:18:08,599 --> 00:18:11,679
+Teacher: Back to the dogs. We know that layers bend.
+
+255
+00:18:11,699 --> 00:18:16,942
+Teacher: But a photo needs one more trick.
+Remember the nose that moved one step?
+
+256
+00:18:17,131 --> 00:18:19,473
+Robot: It broke everything.
+
+257
+00:18:19,663 --> 00:18:22,541
+Teacher: So we don't give every pixel its own weight.
+
+258
+00:18:22,561 --> 00:18:27,432
+Teacher: We take a small window, only three
+numbers wide, and slide it over the photo.
+
+259
+00:18:27,452 --> 00:18:29,613
+Teacher: The same window, everywhere.
+
+260
+00:18:29,803 --> 00:18:35,277
+Teacher: Here's a row of pixels. Three dark
+ones, and then three bright ones.
+
+261
+00:18:35,297 --> 00:18:41,097
+Teacher: Zeros and nines. And here's my
+window. Minus one, zero, and plus one.
+
+262
+00:18:41,287 --> 00:18:45,717
+Teacher: Put it at the start. Multiply
+each pair, and add them up.
+
+263
+00:18:45,907 --> 00:18:53,169
+Robot: Everything is dark. Zero,
+zero, zero. I get zero.
+
+264
+00:18:53,359 --> 00:18:55,461
+Teacher: Slide it one step.
+
+265
+00:18:55,651 --> 00:19:02,255
+Robot: Minus one times zero is zero.
+Zero times zero is zero.
+
+266
+00:19:02,275 --> 00:19:06,273
+Robot: One times nine is nine. Nine!
+
+267
+00:19:06,463 --> 00:19:08,565
+Teacher: One more step.
+
+268
+00:19:08,755 --> 00:19:14,121
+Robot: Zero, zero, and nine. It's nine again!
+
+269
+00:19:14,311 --> 00:19:17,205
+Teacher: And at the end, where everything is bright?
+
+270
+00:19:17,395 --> 00:19:23,361
+Robot: Minus nine, plus zero,
+plus nine. That's zero!
+
+271
+00:19:23,551 --> 00:19:27,474
+Teacher: So you get zero in the dark part,
+and zero in the bright part.
+
+272
+00:19:27,494 --> 00:19:32,085
+Teacher: But you get nine exactly where dark
+meets bright. What did you build?
+
+273
+00:19:32,275 --> 00:19:37,449
+Robot: It finds edges! My window
+is an edge detector!
+
+274
+00:19:38,239 --> 00:19:40,557
+This is called a convolution.
+
+275
+00:19:40,577 --> 00:19:45,161
+It's a big word for, slide a
+small window, multiply, and add.
+
+276
+00:19:45,181 --> 00:19:47,711
+Most windows are three by three.
+
+277
+00:19:47,731 --> 00:19:53,520
+And here's a cartoon dog, after windows
+like ours went over the whole picture.
+
+278
+00:19:53,540 --> 00:19:55,965
+Only the outlines light up.
+
+279
+00:19:56,155 --> 00:19:59,549
+Teacher: And if the dog moves to the
+right, its edges move with it.
+
+280
+00:19:59,569 --> 00:20:03,873
+Teacher: The window still finds them, because
+the same window looks everywhere.
+
+281
+00:20:04,063 --> 00:20:07,293
+Robot: So the nose problem is solved!
+
+282
+00:20:08,083 --> 00:20:10,383
+Teacher: Then we make the picture smaller.
+
+283
+00:20:10,403 --> 00:20:13,830
+Teacher: We take four neighbours,
+and keep only the biggest.
+
+284
+00:20:13,850 --> 00:20:17,025
+Teacher: One, nine, three and two. What do you keep?
+
+285
+00:20:17,215 --> 00:20:21,765
+Robot: Nine. I always listen to the loudest.
+
+286
+00:20:21,955 --> 00:20:23,844
+That's called pooling.
+
+287
+00:20:23,864 --> 00:20:27,881
+The picture becomes half
+as wide, and half as high.
+
+288
+00:20:27,901 --> 00:20:30,670
+But the strongest signals survive.
+
+289
+00:20:30,690 --> 00:20:34,809
+So the next window sees
+a bigger part of the dog.
+
+290
+00:20:34,999 --> 00:20:39,676
+And then we repeat. Windows,
+pooling, windows, pooling.
+
+291
+00:20:39,696 --> 00:20:45,248
+The first windows find edges. The
+next ones find corners, and fur.
+
+292
+00:20:45,268 --> 00:20:49,626
+And later ones can find an
+eye, a snout, or an ear.
+
+293
+00:20:49,646 --> 00:20:52,810
+Nobody writes those windows by hand.
+
+294
+00:20:52,830 --> 00:20:58,302
+The network learns them, the same
+way it learned to feed the dog.
+
+295
+00:20:58,322 --> 00:21:00,621
+Guess, measure, nudge.
+
+296
+00:21:00,811 --> 00:21:05,036
+Teacher: A network like this is called
+a convolutional neural network.
+
+297
+00:21:05,056 --> 00:21:06,657
+Teacher: C N N, for short.
+
+298
+00:21:09,047 --> 00:21:10,093
+Teacher: Time to build.
+
+299
+00:21:10,113 --> 00:21:14,885
+Teacher: You need Python, and a library called
+TensorFlow, which brings Keras with it.
+
+300
+00:21:14,905 --> 00:21:17,666
+Teacher: If your computer is slow, use Google Colab.
+
+301
+00:21:17,686 --> 00:21:21,229
+Teacher: It runs in your browser,
+and you can start for free.
+
+302
+00:21:21,419 --> 00:21:23,204
+Step one, the photos.
+
+303
+00:21:23,224 --> 00:21:29,123
+Open the link in the description, and
+download the file called images dot tar.
+
+304
+00:21:29,143 --> 00:21:33,093
+It's about seven hundred
+and fifty seven megabytes.
+
+305
+00:21:33,113 --> 00:21:36,918
+Unpack it, and you get
+one folder, called Images.
+
+306
+00:21:36,938 --> 00:21:40,849
+And inside, there's one
+folder for every breed.
+
+307
+00:21:41,039 --> 00:21:44,437
+Robot: So the name of the folder is the answer!
+
+308
+00:21:44,627 --> 00:21:48,705
+Teacher: Exactly. That's how many
+photo projects are organised.
+
+309
+00:21:48,725 --> 00:21:51,145
+Teacher: One folder for each answer.
+
+310
+00:21:51,335 --> 00:21:54,962
+Now we write a list of
+the ten folders we want.
+
+311
+00:21:54,982 --> 00:21:58,965
+The long number in front
+is only a catalogue number.
+
+312
+00:21:58,985 --> 00:22:01,717
+The breed comes after the dash.
+
+313
+00:22:01,907 --> 00:22:06,703
+Our ten folders had one thousand,
+four hundred and ninety six photos.
+
+314
+00:22:06,723 --> 00:22:09,210
+Your download may have a few more,
+
+315
+00:22:09,230 --> 00:22:14,209
+so your results will be a little
+different from ours. That's normal.
+
+316
+00:22:14,399 --> 00:22:19,090
+Teacher: And always look at your photos
+before you train. Is it really a dog?
+
+317
+00:22:19,110 --> 00:22:21,445
+Teacher: Is it sharp? Are there two dogs?
+
+318
+00:22:21,465 --> 00:22:26,797
+Teacher: In these folders you'll find gardens,
+sofas, people, and dogs in costumes.
+
+319
+00:22:26,987 --> 00:22:31,921
+Robot: One of them is wearing
+a crown. I respect that.
+
+320
+00:22:34,311 --> 00:22:38,741
+Robot: I have the photos. Can we train now?
+
+321
+00:22:38,931 --> 00:22:39,642
+Teacher: Not yet.
+
+322
+00:22:39,662 --> 00:22:44,150
+Teacher: Imagine I give you the exam questions
+today, and the exam is tomorrow.
+
+323
+00:22:44,170 --> 00:22:46,409
+Teacher: What does your score tell me?
+
+324
+00:22:46,599 --> 00:22:49,061
+Robot: That I have a good memory?
+
+325
+00:22:49,251 --> 00:22:53,270
+Teacher: And nothing else. So we cut
+the photos into three piles.
+
+326
+00:22:53,290 --> 00:22:56,567
+Teacher: The big one is for
+training. Seventy percent.
+
+327
+00:22:56,587 --> 00:22:59,105
+Teacher: The network learns from these.
+
+328
+00:22:59,295 --> 00:23:03,499
+Teacher: The second one is the practice
+exam. It's called validation.
+
+329
+00:23:03,519 --> 00:23:08,501
+Teacher: Fifteen percent. We look at it while
+we work, to see how it's going.
+
+330
+00:23:08,691 --> 00:23:13,477
+Teacher: And the third one is the real exam.
+The test pile. It stays in the safe.
+
+331
+00:23:13,497 --> 00:23:17,393
+Teacher: We only take it out to give
+a finished model its mark.
+
+332
+00:23:17,583 --> 00:23:20,939
+Robot: One thousand and forty three to learn from.
+
+333
+00:23:20,959 --> 00:23:24,171
+Robot: Two hundred and twenty three to practise.
+
+334
+00:23:24,191 --> 00:23:27,581
+Robot: And two hundred and thirty for the exam.
+
+335
+00:23:28,371 --> 00:23:31,011
+In Python, we shuffle the names first,
+
+336
+00:23:31,031 --> 00:23:34,937
+because photos that sit next
+to each other can look alike.
+
+337
+00:23:34,957 --> 00:23:39,496
+Then we cut the list at seventy
+percent, and at eighty five percent.
+
+338
+00:23:39,516 --> 00:23:42,785
+And every photo is copied into its own pile.
+
+339
+00:23:42,975 --> 00:23:46,326
+The number forty two only fixes the shuffle.
+
+340
+00:23:46,346 --> 00:23:50,789
+With the same number, you get
+the same piles every time.
+
+341
+00:23:50,979 --> 00:23:52,731
+Then Keras loads a pile.
+
+342
+00:23:52,751 --> 00:23:57,351
+It reads the folder names, makes
+every photo one hundred and sixty by
+
+343
+00:23:57,371 --> 00:24:01,844
+one hundred and sixty, and hands
+them over in groups of thirty two.
+
+344
+00:24:01,864 --> 00:24:04,625
+A group like that is called a batch.
+
+345
+00:24:04,815 --> 00:24:05,988
+Teacher: Why thirty two?
+
+346
+00:24:06,008 --> 00:24:09,818
+Teacher: Because the network nudges
+its weights after every batch.
+
+347
+00:24:09,838 --> 00:24:14,525
+Teacher: One photo is a noisy teacher. Thirty
+two together are a better one.
+
+348
+00:24:16,915 --> 00:24:21,825
+Teacher: Now we build a C N N from zero. And
+you already know all the pieces.
+
+349
+00:24:22,015 --> 00:24:23,564
+The photo comes in.
+
+350
+00:24:23,584 --> 00:24:28,749
+One hundred and sixty by one hundred
+and sixty pixels, in three colours.
+
+351
+00:24:28,769 --> 00:24:32,160
+First we divide by two
+hundred and fifty five,
+
+352
+00:24:32,180 --> 00:24:35,502
+so that every number is
+between zero and one.
+
+353
+00:24:35,522 --> 00:24:38,685
+Small numbers are easier to learn from.
+
+354
+00:24:38,875 --> 00:24:44,386
+Then sixteen windows slide over the
+photo, and pooling makes it half the size.
+
+355
+00:24:44,406 --> 00:24:47,960
+Then thirty two windows,
+and half the size again.
+
+356
+00:24:47,980 --> 00:24:51,177
+Then sixty four windows, and half again.
+
+357
+00:24:51,367 --> 00:24:56,229
+Robot: So the picture gets smaller, but
+there are more and more windows.
+
+358
+00:24:56,419 --> 00:25:00,812
+Teacher: Most networks like this do the same.
+Less and less about where it is.
+
+359
+00:25:00,832 --> 00:25:03,177
+Teacher: More and more about what it is.
+
+360
+00:25:03,367 --> 00:25:09,843
+At the end, there are eighteen by eighteen
+squares, with sixty four answers each.
+
+361
+00:25:09,863 --> 00:25:15,650
+We put them all in one long row. Then
+come sixty four neurons with ReLU.
+
+362
+00:25:15,670 --> 00:25:20,637
+And then the last layer. Ten
+neurons, one for every breed.
+
+363
+00:25:21,427 --> 00:25:25,904
+Teacher: The last layer is special. Each
+neuron gives a score to its own breed.
+
+364
+00:25:25,924 --> 00:25:30,522
+Teacher: And then something called softmax
+turns the ten scores into percentages.
+
+365
+00:25:30,542 --> 00:25:33,081
+Teacher: They always add up to one hundred.
+
+366
+00:25:33,271 --> 00:25:38,325
+Robot: Always? What if I show it
+something that isn't a dog?
+
+367
+00:25:38,515 --> 00:25:43,017
+Teacher: Then they still add up to one
+hundred. Remember that one, too.
+
+368
+00:25:43,807 --> 00:25:50,039
+Here it is in Keras. Read it from
+top to bottom, like a recipe.
+
+369
+00:25:50,059 --> 00:25:56,383
+Rescaling. Windows, pooling.
+Windows, pooling. Windows, pooling.
+
+370
+00:25:56,403 --> 00:26:01,981
+Flatten makes the long row.
+Then dense, with sixty four.
+
+371
+00:26:02,001 --> 00:26:07,269
+And the last dense has one
+neuron for every breed.
+
+372
+00:26:07,459 --> 00:26:12,361
+Then we compile. Adam is the
+one who does the nudging.
+
+373
+00:26:12,381 --> 00:26:17,199
+He's a good first choice.
+The loss measures the miss.
+
+374
+00:26:17,219 --> 00:26:23,049
+And accuracy is for us humans.
+It tells us how many are right.
+
+375
+00:26:23,239 --> 00:26:25,893
+Teacher: So, how many weights do you think there are?
+
+376
+00:26:26,083 --> 00:26:28,233
+Robot: Ten thousand?
+
+377
+00:26:28,423 --> 00:26:33,093
+Teacher: One million, three hundred and fifty
+one thousand, four hundred and two.
+
+378
+00:26:33,283 --> 00:26:39,561
+Robot: And right now, they're all random.
+I have a million random opinions.
+
+379
+00:26:41,951 --> 00:26:43,536
+One line starts it.
+
+380
+00:26:43,556 --> 00:26:48,419
+Fit, with the training pile, the
+practice exam, and twelve epochs.
+
+381
+00:26:48,439 --> 00:26:52,395
+An epoch is one trip through
+the whole training pile.
+
+382
+00:26:52,415 --> 00:26:57,109
+For us, that's thirty three
+batches, so thirty three nudges.
+
+383
+00:26:57,299 --> 00:26:59,685
+Teacher: First, what does the loss mean here?
+
+384
+00:26:59,705 --> 00:27:02,992
+Teacher: The network says how sure
+it is of the right breed.
+
+385
+00:27:03,012 --> 00:27:06,841
+Teacher: If it says ninety percent, the
+loss is tiny. Zero point one.
+
+386
+00:27:06,861 --> 00:27:10,208
+Teacher: If it says ten percent, the
+loss is two point three.
+
+387
+00:27:10,228 --> 00:27:13,585
+Teacher: And if it says one percent,
+it's four point six.
+
+388
+00:27:13,775 --> 00:27:19,669
+Robot: So being wrong is bad. But being
+wrong and proud is terrible.
+
+389
+00:27:19,859 --> 00:27:24,529
+Teacher: Ten percent is what you say when you have
+no idea, because there are ten breeds.
+
+390
+00:27:24,549 --> 00:27:27,961
+Teacher: So at the beginning, we
+expect about two point three.
+
+391
+00:27:28,151 --> 00:27:30,282
+And that's what we got.
+
+392
+00:27:30,302 --> 00:27:36,496
+In epoch one, the loss was two point
+three, and eleven percent were right.
+
+393
+00:27:36,516 --> 00:27:39,613
+It was only guessing. Now watch.
+
+394
+00:27:40,403 --> 00:27:48,601
+Robot: Twenty one percent. Thirty
+five. Forty four! Fifty six!
+
+395
+00:27:48,791 --> 00:27:56,533
+Robot: Seventy one! Eighty four!
+Ninety one! I'm unstoppable!
+
+396
+00:27:56,723 --> 00:27:57,904
+Epoch twelve.
+
+397
+00:27:57,924 --> 00:28:03,025
+Ninety nine point eight percent
+of the training photos are right.
+
+398
+00:28:03,215 --> 00:28:09,277
+Robot: Frame it! Put it on the
+wall! Call my motherboard!
+
+399
+00:28:10,067 --> 00:28:13,783
+Teacher: Wait. Before we call anybody,
+here's the practice exam.
+
+400
+00:28:13,803 --> 00:28:16,945
+Teacher: Those are the photos it didn't learn from.
+
+401
+00:28:17,135 --> 00:28:20,605
+Robot: Why is that line lying on the floor?
+
+402
+00:28:20,795 --> 00:28:25,175
+Teacher: It reached thirty percent early.
+And then it never got any better.
+
+403
+00:28:25,195 --> 00:28:27,625
+Teacher: At the end, it's at twenty six.
+
+404
+00:28:27,815 --> 00:28:30,937
+And on the real exam, twenty eight percent.
+
+405
+00:28:30,957 --> 00:28:36,133
+That's the same as the random forest,
+which knows nothing about edges.
+
+406
+00:28:36,323 --> 00:28:39,529
+Robot: But I had ninety nine point eight.
+
+407
+00:28:40,319 --> 00:28:41,364
+Teacher: You memorised.
+
+408
+00:28:41,384 --> 00:28:46,274
+Teacher: There are one thousand and forty three
+photos, and more than a million weights.
+
+409
+00:28:46,294 --> 00:28:49,410
+Teacher: That's enough room to
+remember every single sofa.
+
+410
+00:28:49,430 --> 00:28:51,493
+Teacher: This is called overfitting.
+
+411
+00:28:51,683 --> 00:28:55,164
+Look at the loss on the practice exam, too.
+
+412
+00:28:55,184 --> 00:28:58,219
+First it goes down to two point zero.
+
+413
+00:28:58,239 --> 00:29:01,645
+And then it climbs, up to five point four.
+
+414
+00:29:01,665 --> 00:29:05,965
+Remember, two point three
+is somebody who has no idea.
+
+415
+00:29:05,985 --> 00:29:08,870
+So this network is worse than that.
+
+416
+00:29:08,890 --> 00:29:12,025
+It's wrong, and very sure about it.
+
+417
+00:29:12,215 --> 00:29:14,605
+Robot: Wrong and proud.
+
+418
+00:29:14,795 --> 00:29:17,672
+Teacher: So is deep learning bad? No. It's hungry.
+
+419
+00:29:17,692 --> 00:29:21,471
+Teacher: To learn good eyes from zero,
+you need a lot of photos,
+
+420
+00:29:21,491 --> 00:29:24,947
+Teacher: and about one hundred for
+each breed isn't enough.
+
+421
+00:29:24,967 --> 00:29:28,166
+Teacher: So we have two choices.
+Find a million photos.
+
+422
+00:29:28,186 --> 00:29:31,441
+Teacher: Or find somebody who has already seen them.
+
+423
+00:29:33,831 --> 00:29:38,165
+Teacher: If you can play the guitar, how long
+does it take to learn the ukulele?
+
+424
+00:29:38,355 --> 00:29:43,121
+Robot: Not long. I already know what strings do.
+
+425
+00:29:43,311 --> 00:29:46,733
+Teacher: That's our plan. There's a
+network called MobileNet.
+
+426
+00:29:46,753 --> 00:29:51,772
+Teacher: It was trained on more than a million
+photos, of one thousand kinds of things.
+
+427
+00:29:51,792 --> 00:29:54,725
+Teacher: Cars, cups, birds, and a lot of animals.
+
+428
+00:29:54,915 --> 00:29:56,453
+Meet the veteran.
+
+429
+00:29:56,473 --> 00:30:01,127
+He has already learned edges,
+fur, eyes, wheels and leaves.
+
+430
+00:30:01,147 --> 00:30:04,687
+All those lessons are stored in his weights.
+
+431
+00:30:04,707 --> 00:30:07,385
+And anyone can download them.
+
+432
+00:30:07,575 --> 00:30:12,197
+Robot: Respected sir. May I borrow your eyes?
+
+433
+00:30:12,387 --> 00:30:17,446
+We take off his last layer, the
+one that names the thousand things.
+
+434
+00:30:17,466 --> 00:30:18,948
+We keep the eyes.
+
+435
+00:30:18,968 --> 00:30:23,489
+And on top, we put a new last
+layer, for our ten breeds.
+
+436
+00:30:24,279 --> 00:30:29,112
+Teacher: And then we freeze the eyes. That
+means nobody is allowed to nudge them.
+
+437
+00:30:29,132 --> 00:30:31,277
+Teacher: Only our new layer learns.
+
+438
+00:30:31,467 --> 00:30:34,834
+The whole network has more
+than two million weights.
+
+439
+00:30:34,854 --> 00:30:39,497
+But only twelve thousand, eight
+hundred and ten of them are learning.
+
+440
+00:30:39,687 --> 00:30:43,493
+Robot: So it's much harder to memorise the sofas!
+
+441
+00:30:43,683 --> 00:30:46,787
+Teacher: Right. And this is called transfer learning.
+
+442
+00:30:46,807 --> 00:30:49,769
+Teacher: A skill moves from one job to another.
+
+443
+00:30:50,559 --> 00:30:53,670
+Teacher: And there's one more
+trick against memorising.
+
+444
+00:30:53,690 --> 00:30:57,614
+Teacher: Every time the network sees a
+photo, we change it a little.
+
+445
+00:30:57,634 --> 00:31:01,746
+Teacher: We flip it, like in a mirror.
+We turn it a bit. Or we zoom in.
+
+446
+00:31:01,766 --> 00:31:04,061
+Teacher: A flipped pug is still a pug.
+
+447
+00:31:04,251 --> 00:31:08,201
+Robot: But to me, it's a photo
+I've never seen before.
+
+448
+00:31:08,391 --> 00:31:13,950
+That's called data augmentation.
+It only happens during training.
+
+449
+00:31:13,970 --> 00:31:17,837
+In the exam, the photos stay as they are.
+
+450
+00:31:18,627 --> 00:31:21,257
+In Keras, the eyes are one line.
+
+451
+00:31:21,277 --> 00:31:25,157
+Weights ImageNet means,
+send me the trained ones.
+
+452
+00:31:25,177 --> 00:31:28,984
+Include top false means,
+without the last layer.
+
+453
+00:31:29,004 --> 00:31:32,177
+And trainable false is the freezing.
+
+454
+00:31:32,367 --> 00:31:35,137
+Then we stack. Flip, rotate, zoom.
+
+455
+00:31:35,157 --> 00:31:41,155
+A rescaling, because this network wants
+its numbers between minus one and one.
+
+456
+00:31:41,175 --> 00:31:45,632
+Then the eyes. The average
+turns everything into one row,
+
+457
+00:31:45,652 --> 00:31:49,449
+of one thousand, two
+hundred and eighty numbers.
+
+458
+00:31:49,469 --> 00:31:53,046
+Dropout switches some
+of them off, at random,
+
+459
+00:31:53,066 --> 00:31:58,183
+so the network can't lean on only
+a few. And then, our ten breeds.
+
+460
+00:31:58,203 --> 00:32:01,589
+Compile and fit are the same as before.
+
+461
+00:32:01,779 --> 00:32:07,553
+Teacher: Ready? The same photos. The
+same three piles. Eight epochs.
+
+462
+00:32:08,343 --> 00:32:13,277
+After one epoch, the practice
+exam says eighty three percent.
+
+463
+00:32:13,467 --> 00:32:15,569
+Robot: After one?!
+
+464
+00:32:15,759 --> 00:32:22,373
+Then eighty seven. Eighty nine.
+And it stays close to that.
+
+465
+00:32:22,563 --> 00:32:27,923
+And now the real exam. Our own
+network got twenty eight percent.
+
+466
+00:32:27,943 --> 00:32:31,337
+With borrowed eyes, it's ninety one.
+
+467
+00:32:31,527 --> 00:32:37,469
+Robot: Ninety one! I'm standing on the
+shoulders of a very small giant!
+
+468
+00:32:37,659 --> 00:32:41,144
+Teacher: Two hundred and ten right,
+out of two hundred and thirty.
+
+469
+00:32:41,164 --> 00:32:45,185
+Teacher: It took us about a minute and a
+half, without a graphics card.
+
+470
+00:32:45,975 --> 00:32:49,874
+Teacher: But one honest note. The Stanford
+photos come from ImageNet.
+
+471
+00:32:49,894 --> 00:32:53,732
+Teacher: That's the same big collection
+that MobileNet learned from.
+
+472
+00:32:53,752 --> 00:32:58,998
+Teacher: So it has probably seen many of these dogs
+before, and our exam is a bit too easy.
+
+473
+00:32:59,018 --> 00:33:02,309
+Teacher: We'll fix that soon,
+with photos from outside.
+
+474
+00:33:04,699 --> 00:33:07,905
+Teacher: Ninety one percent. Are we finished?
+
+475
+00:33:08,095 --> 00:33:11,397
+Robot: Yes. Let's eat.
+
+476
+00:33:11,587 --> 00:33:15,316
+Teacher: One number can hide a lot. So
+let's look at the mistakes.
+
+477
+00:33:15,336 --> 00:33:19,987
+Teacher: This table has a row for every real
+breed, and a column for every guess.
+
+478
+00:33:20,007 --> 00:33:22,449
+Teacher: The diagonal means it was right.
+
+479
+00:33:22,639 --> 00:33:26,182
+German shepherds, nineteen out of nineteen.
+
+480
+00:33:26,202 --> 00:33:29,517
+Beagles, twenty five out of twenty five.
+
+481
+00:33:29,537 --> 00:33:33,405
+Rottweilers and Samoyeds, all of them right.
+
+482
+00:33:33,595 --> 00:33:38,097
+Robot: I'm brilliant. And what's that red square?
+
+483
+00:33:38,287 --> 00:33:42,287
+Teacher: Those are the huskies. Twenty
+seven huskies took the exam.
+
+484
+00:33:42,307 --> 00:33:47,205
+Teacher: Thirteen of them were called husky.
+And twelve were called malamute.
+
+485
+00:33:47,395 --> 00:33:51,393
+Robot: I told you! It's the same dog!
+
+486
+00:33:52,183 --> 00:33:53,260
+Teacher: Here they are.
+
+487
+00:33:53,280 --> 00:33:57,096
+Teacher: The malamute is bigger and
+heavier, and its eyes are brown.
+
+488
+00:33:57,116 --> 00:34:00,573
+Teacher: The husky is lighter, and
+it often has blue eyes.
+
+489
+00:34:00,763 --> 00:34:04,665
+Robot: From over here, it's the same wolf twice.
+
+490
+00:34:04,855 --> 00:34:07,207
+They both come from the snow.
+
+491
+00:34:07,227 --> 00:34:12,167
+They both have a mask on the face,
+pointy ears, and a bushy tail.
+
+492
+00:34:12,187 --> 00:34:16,407
+And from a photo, it's hard
+to tell how heavy a dog is.
+
+493
+00:34:16,427 --> 00:34:18,669
+Even people mix them up.
+
+494
+00:34:19,459 --> 00:34:23,191
+So twelve of our twenty
+mistakes are this one mistake.
+
+495
+00:34:23,211 --> 00:34:26,231
+The model isn't a little bad at everything.
+
+496
+00:34:26,251 --> 00:34:31,137
+It's very good at nine breeds, and
+it tosses a coin for the huskies.
+
+497
+00:34:31,327 --> 00:34:35,388
+Teacher: This table is called a confusion
+matrix. Always make one.
+
+498
+00:34:35,408 --> 00:34:37,845
+Teacher: It tells you what to work on.
+
+499
+00:34:38,635 --> 00:34:42,621
+Teacher: So what can we do? The borrowed
+eyes were trained on everything.
+
+500
+00:34:42,641 --> 00:34:44,094
+Teacher: Cups, cars, and dogs.
+
+501
+00:34:44,114 --> 00:34:49,233
+Teacher: We can wake up the last few layers, and
+let them look a bit closer at our dogs.
+
+502
+00:34:49,423 --> 00:34:54,005
+This is called fine-tuning. We
+unfreeze only the last part.
+
+503
+00:34:54,025 --> 00:34:59,263
+And we make the nudges very small,
+one hundredth of the normal size.
+
+504
+00:34:59,283 --> 00:35:03,237
+Big nudges would destroy
+what it already knows.
+
+505
+00:35:03,427 --> 00:35:05,022
+Eight more epochs.
+
+506
+00:35:05,042 --> 00:35:09,352
+The exam goes from ninety
+one, to ninety three percent.
+
+507
+00:35:09,372 --> 00:35:13,785
+And the huskies go from
+thirteen right, to seventeen.
+
+508
+00:35:13,975 --> 00:35:16,077
+Robot: I'm better!
+
+509
+00:35:16,267 --> 00:35:18,718
+Teacher: A little better. But let's be careful.
+
+510
+00:35:18,738 --> 00:35:23,305
+Teacher: That's only four more photos, and the
+practice exam didn't improve at all.
+
+511
+00:35:23,325 --> 00:35:25,304
+Teacher: So some of this could be luck.
+
+512
+00:35:25,324 --> 00:35:29,553
+Teacher: What would really help is more
+photos, of huskies and malamutes.
+
+513
+00:35:29,743 --> 00:35:34,053
+Robot: More data. It's always more data.
+
+514
+00:35:36,443 --> 00:35:38,529
+Teacher: Now the test that I trust the most.
+
+515
+00:35:38,549 --> 00:35:42,741
+Teacher: One hundred and fifty two photos that
+were not in the Stanford collection.
+
+516
+00:35:42,761 --> 00:35:46,393
+Teacher: People took them of their own
+dogs, and shared them online.
+
+517
+00:35:46,583 --> 00:35:50,797
+Robot: Bring them in. I got ninety three!
+
+518
+00:35:50,987 --> 00:35:53,737
+Seventy six percent.
+
+519
+00:35:53,927 --> 00:35:56,029
+Robot: What happened?
+
+520
+00:35:56,219 --> 00:35:59,663
+Teacher: Reality. Strange angles.
+Bad light. Half a dog.
+
+521
+00:35:59,683 --> 00:36:03,330
+Teacher: And only four of the
+seventeen huskies were right.
+
+522
+00:36:03,350 --> 00:36:07,993
+Teacher: These are not pictures that
+somebody picked for a collection.
+
+523
+00:36:08,183 --> 00:36:13,108
+So remember this. The score on
+your own test pile is a promise.
+
+524
+00:36:13,128 --> 00:36:16,428
+The score in the real world is the truth.
+
+525
+00:36:16,448 --> 00:36:21,253
+Always collect some photos of
+your own, and try those too.
+
+526
+00:36:22,043 --> 00:36:24,961
+Teacher: And now, finally. The flower.
+
+527
+00:36:25,151 --> 00:36:27,757
+Robot: I've been waiting for this.
+
+528
+00:36:27,947 --> 00:36:32,321
+Teacher: Softmax gives us ten percentages,
+and they must add up to one hundred.
+
+529
+00:36:32,341 --> 00:36:36,359
+Teacher: But there's no box for, this is
+not a dog. So even for a flower,
+
+530
+00:36:36,379 --> 00:36:40,396
+Teacher: the network has to share one
+hundred percent between ten breeds.
+
+531
+00:36:40,416 --> 00:36:42,961
+Teacher: And the Chihuahua got seventy four.
+
+532
+00:36:43,151 --> 00:36:47,750
+Robot: It's like an exam where every
+question is, which dog is this?
+
+533
+00:36:47,770 --> 00:36:50,557
+Robot: And somebody put a flower in it.
+
+534
+00:36:50,747 --> 00:36:51,481
+Teacher: Exactly.
+
+535
+00:36:51,501 --> 00:36:56,377
+Teacher: And a photo of a temple was a Chihuahua
+too, with fifty three percent.
+
+536
+00:36:56,567 --> 00:36:59,509
+Robot: When in doubt, Chihuahua.
+
+537
+00:37:00,299 --> 00:37:02,457
+Here's a simple repair.
+
+538
+00:37:02,477 --> 00:37:08,588
+If the highest percentage is below
+eighty, the model says, I'm not sure.
+
+539
+00:37:08,608 --> 00:37:12,145
+The flower is out. The temple is out.
+
+540
+00:37:12,335 --> 00:37:17,807
+In the real world photos, it now answers
+only one hundred and thirteen of them.
+
+541
+00:37:17,827 --> 00:37:21,512
+And eighty seven percent
+of those answers are right.
+
+542
+00:37:21,532 --> 00:37:24,805
+For the others, it asks for another photo.
+
+543
+00:37:24,995 --> 00:37:31,201
+Robot: So I answer less often, and I'm
+wrong less often. I feel wise.
+
+544
+00:37:31,391 --> 00:37:35,011
+Teacher: A better repair is an eleventh
+folder, called not a dog.
+
+545
+00:37:35,031 --> 00:37:37,679
+Teacher: Put in flowers, temples, cats and sofas.
+
+546
+00:37:37,699 --> 00:37:41,136
+Teacher: Because a high percentage
+doesn't mean that it knows.
+
+547
+00:37:41,156 --> 00:37:43,933
+Teacher: It only knows the world you showed it.
+
+548
+00:37:44,723 --> 00:37:48,166
+And here's the function for your own photos.
+
+549
+00:37:48,186 --> 00:37:53,070
+It loads one photo, makes it the
+right size, and asks the model.
+
+550
+00:37:53,090 --> 00:37:58,729
+Then it prints the best three breeds.
+And if it isn't sure, it says so.
+
+551
+00:37:58,919 --> 00:38:06,445
+We gave it a beagle from the exam.
+Ninety eight percent beagle. Correct.
+
+552
+00:38:08,835 --> 00:38:13,497
+Teacher: When you try this yourself, something
+will go wrong. It always does.
+
+553
+00:38:13,517 --> 00:38:16,217
+Teacher: So here are four classic mistakes.
+
+554
+00:38:16,407 --> 00:38:20,813
+Robot: I've made all of them. Some of them today.
+
+555
+00:38:21,003 --> 00:38:24,451
+Teacher: Number one. There's no
+error, but the score is bad.
+
+556
+00:38:24,471 --> 00:38:26,973
+Teacher: First, check the numbers that go in.
+
+557
+00:38:26,993 --> 00:38:30,188
+Teacher: MobileNet wants them
+between minus one and one.
+
+558
+00:38:30,208 --> 00:38:34,409
+Teacher: So we removed our rescaling
+line, just to see what happens.
+
+559
+00:38:34,599 --> 00:38:39,705
+No red text. No warning.
+The program ran to the end.
+
+560
+00:38:39,725 --> 00:38:45,629
+And the exam went from ninety
+one percent, down to thirty.
+
+561
+00:38:45,819 --> 00:38:50,441
+Robot: One missing line! And nobody told me!
+
+562
+00:38:50,631 --> 00:38:52,334
+Teacher: That's the dangerous kind.
+
+563
+00:38:52,354 --> 00:38:55,206
+Teacher: So when a score looks
+too low, take one photo,
+
+564
+00:38:55,226 --> 00:38:58,077
+Teacher: and print its smallest
+and its biggest number.
+
+565
+00:38:58,097 --> 00:39:00,509
+Teacher: Are they what the network expects?
+
+566
+00:39:01,299 --> 00:39:03,772
+Teacher: Number two. Nudges that are too big.
+
+567
+00:39:03,792 --> 00:39:06,451
+Teacher: Remember the tiny ones, in fine-tuning?
+
+568
+00:39:06,471 --> 00:39:11,249
+Teacher: We tried it again, with normal
+nudges, and with all the layers awake.
+
+569
+00:39:11,439 --> 00:39:14,781
+From ninety one percent, down to fifty one.
+
+570
+00:39:14,801 --> 00:39:18,821
+Three epochs were enough
+to ruin those good eyes.
+
+571
+00:39:19,011 --> 00:39:21,881
+Robot: You gave the veteran a headache.
+
+572
+00:39:22,671 --> 00:39:24,733
+Teacher: Number three. Out of memory.
+
+573
+00:39:24,753 --> 00:39:29,157
+Teacher: Your computer stops in the middle,
+because the photos don't fit.
+
+574
+00:39:29,177 --> 00:39:32,995
+Teacher: Make the batch smaller.
+Sixteen, instead of thirty two.
+
+575
+00:39:33,015 --> 00:39:35,261
+Teacher: Or make the photos smaller.
+
+576
+00:39:35,451 --> 00:39:39,309
+Teacher: And number four is the strange
+one. The score is too good.
+
+577
+00:39:39,329 --> 00:39:42,185
+Teacher: Ninety nine percent, on the first day.
+
+578
+00:39:42,375 --> 00:39:44,573
+Robot: And that's bad?
+
+579
+00:39:44,763 --> 00:39:49,654
+Teacher: It's suspicious. Maybe some training
+photos have slipped into the exam.
+
+580
+00:39:49,674 --> 00:39:53,779
+Teacher: The same photo twice, or two
+photos taken one second apart.
+
+581
+00:39:53,799 --> 00:39:57,041
+Teacher: So check your piles, before you celebrate.
+
+582
+00:39:59,431 --> 00:40:04,917
+Robot: My friends don't have Python.
+How do I show them my brain?
+
+583
+00:40:05,107 --> 00:40:07,044
+Teacher: We give it a small web page.
+
+584
+00:40:07,064 --> 00:40:11,817
+Teacher: There's a free library called Gradio,
+and it does that in a few lines.
+
+585
+00:40:12,007 --> 00:40:16,077
+First, after training, we
+save the model to a file.
+
+586
+00:40:16,097 --> 00:40:20,761
+From now on, nobody has to
+train it again. We just load it.
+
+587
+00:40:20,781 --> 00:40:25,917
+And we write down the names, in
+the same order as the folders.
+
+588
+00:40:26,107 --> 00:40:31,158
+Then, one function. It takes a
+photo, makes it one hundred and sixty
+
+589
+00:40:31,178 --> 00:40:34,608
+by one hundred and sixty,
+and asks the model.
+
+590
+00:40:34,628 --> 00:40:39,749
+If the best percentage is below
+eighty, the answer is, I am not sure.
+
+591
+00:40:39,769 --> 00:40:43,449
+Otherwise, it gives back
+all the percentages.
+
+592
+00:40:43,639 --> 00:40:45,550
+And then the page itself.
+
+593
+00:40:45,570 --> 00:40:50,741
+The function, a box for the photo, and
+a label for the three best answers.
+
+594
+00:40:50,761 --> 00:40:55,317
+Launch gives you an address,
+and you open it in your browser.
+
+595
+00:40:55,507 --> 00:40:57,609
+Teacher: Now drop in a beagle.
+
+596
+00:40:57,799 --> 00:41:03,237
+Robot: Ninety seven percent beagle!
+With buttons and everything!
+
+597
+00:41:03,427 --> 00:41:05,529
+Teacher: And the flower?
+
+598
+00:41:05,719 --> 00:41:07,965
+Robot: I am not sure.
+
+599
+00:41:08,155 --> 00:41:10,257
+Teacher: I'm so proud of you.
+
+600
+00:41:12,647 --> 00:41:17,245
+Robot: Ten breeds is cute. Give me all of them.
+
+601
+00:41:17,435 --> 00:41:21,387
+Teacher: All right. You only change one
+thing. The list of folders.
+
+602
+00:41:21,407 --> 00:41:26,761
+Teacher: The code stays the same, because the
+last layer counts the breeds by itself.
+
+603
+00:41:26,951 --> 00:41:28,037
+We tried it.
+
+604
+00:41:28,057 --> 00:41:33,218
+One hundred and twenty breeds, and
+more than seventeen thousand photos.
+
+605
+00:41:33,238 --> 00:41:38,745
+We kept the eyes frozen, and skipped
+the flipping and turning, to save time.
+
+606
+00:41:38,765 --> 00:41:44,245
+Seventy nine percent right. With a
+blind guess, you'd get less than one.
+
+607
+00:41:44,435 --> 00:41:46,440
+And if it may name five breeds,
+
+608
+00:41:46,460 --> 00:41:50,449
+the right one is among them
+ninety seven percent of the time.
+
+609
+00:41:50,639 --> 00:41:54,997
+Robot: Some of those terriers are
+only different by one eyebrow!
+
+610
+00:41:55,187 --> 00:41:59,065
+Teacher: And now you know what to do
+next. Look at the mistakes.
+
+611
+00:42:01,455 --> 00:42:03,726
+Let's put it all together.
+
+612
+00:42:03,746 --> 00:42:08,231
+A neuron multiplies, adds,
+and stays silent below zero.
+
+613
+00:42:08,251 --> 00:42:10,292
+That silence is a bend.
+
+614
+00:42:10,312 --> 00:42:15,581
+Layers stack the bends, until
+tangled things can be separated.
+
+615
+00:42:15,771 --> 00:42:19,899
+For photos, small windows
+slide over the picture.
+
+616
+00:42:19,919 --> 00:42:23,185
+They find edges, then ears, then dogs.
+
+617
+00:42:23,205 --> 00:42:28,427
+From zero, our network memorised,
+and got twenty eight percent.
+
+618
+00:42:28,447 --> 00:42:33,748
+With borrowed eyes, ninety one.
+After fine-tuning, ninety three.
+
+619
+00:42:33,768 --> 00:42:37,049
+And in the real world, seventy six.
+
+620
+00:42:37,239 --> 00:42:41,222
+Teacher: And the habits matter more than
+the code. Make three piles.
+
+621
+00:42:41,242 --> 00:42:45,029
+Teacher: Look at the mistakes. And
+test it in the real world.
+
+622
+00:42:45,819 --> 00:42:49,804
+Teacher: Now it's your turn. Choose three
+things that you can photograph.
+
+623
+00:42:49,824 --> 00:42:52,572
+Teacher: Three shoes, three fruits, or three leaves.
+
+624
+00:42:52,592 --> 00:42:57,166
+Teacher: Take fifty photos of each, put them
+in three folders, and change the list.
+
+625
+00:42:57,186 --> 00:43:02,009
+Teacher: Then tell us in the comments what you
+chose, and how many percent you got.
+
+626
+00:43:02,199 --> 00:43:07,829
+Robot: And tell us which animal we should
+do next. Anything but huskies.
+
+627
+00:43:08,019 --> 00:43:10,392
+If you want to see something again,
+
+628
+00:43:10,412 --> 00:43:13,951
+the timeline under the video
+takes you straight to it.
+
+629
+00:43:13,971 --> 00:43:15,857
+Thank you for watching.
+
+630
+00:43:16,647 --> 00:43:19,037
+Robot: Am I conscious yet?
+
+631
+00:43:19,227 --> 00:43:21,881
+Teacher: Robot. What's this?
+
+632
+00:43:22,071 --> 00:43:26,357
+Robot: I am not sure. But it's very calm.

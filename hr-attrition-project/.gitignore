@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+stills/
+bed.wav
+final_audio.wav
+out/audio/
+out/work/
+out/*.pkl
+out/*.log
+out/*.wav
+*.mp4
+venv/

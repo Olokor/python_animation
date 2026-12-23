@@ -1,0 +1,7 @@
+pycairo
+numpy
+pillow
+edge-tts
+opencv-python-headless
+scikit-learn
+pandas

@@ -1,0 +1,1459 @@
+1
+00:00:00,400 --> 00:00:08,656
+Robot: Welcome to my bike shop! Today, I'm ready for three thousand, seven hundred and sixty three rides!
+
+2
+00:00:09,076 --> 00:00:11,355
+Then the day happened.
+
+3
+00:00:12,376 --> 00:00:18,328
+Robot: Twenty two. Twenty two rides. In the whole city!
+
+4
+00:00:18,748 --> 00:00:21,676
+Teacher: Robot. Did you look out of the window?
+
+5
+00:00:22,096 --> 00:00:23,968
+Robot: There's a window?
+
+6
+00:00:24,987 --> 00:00:33,724
+Teacher: That was a real day, in a real city. And by the end of this video, you'll build the machine that made that guess. You'll also know why it was so wrong.
+
+7
+00:00:34,143 --> 00:00:44,152
+This is one complete machine learning project, from a raw file to a finished model. You'll repair real data, train real models, and test them honestly.
+
+8
+00:00:44,571 --> 00:00:53,619
+Teacher: If you watched our regression for beginners video, you'll see all those ideas at work. If you didn't, don't worry. I explain every one of them again.
+
+9
+00:00:54,039 --> 00:00:56,247
+Robot: Can people code along?
+
+10
+00:00:56,667 --> 00:01:07,179
+Yes. The data is free. The link is in the description, next to the full code. So press pause whenever you like.
+
+11
+00:01:09,799 --> 00:01:16,759
+Teacher: Here's the job. A city has bikes on the street. You take one, you ride it, and you leave it somewhere else.
+
+12
+00:01:17,179 --> 00:01:19,291
+Robot: And I'm the manager!
+
+13
+00:01:19,711 --> 00:01:27,679
+Teacher: You are. And every morning, you decide how many people to call to work. They repair the bikes, and move them to the right places.
+
+14
+00:01:28,099 --> 00:01:33,283
+Robot: Easy. I'll call everybody. Every day!
+
+15
+00:01:33,703 --> 00:01:37,423
+Teacher: Then on a quiet day, you pay a lot of people to stand around.
+
+16
+00:01:37,843 --> 00:01:41,611
+Robot: Fine. Then I'll call nobody.
+
+17
+00:01:42,031 --> 00:01:48,295
+Teacher: Then on a busy day, the bikes are broken, or in the wrong place. And your customers walk home angry.
+
+18
+00:01:48,715 --> 00:01:54,979
+So the manager needs one number, every morning. How many rides will there be today?
+
+19
+00:01:55,999 --> 00:02:04,855
+Teacher: When the answer is a number, we call it a regression problem. Regression only means this. Use examples you have, to guess a number you don't have.
+
+20
+00:02:05,275 --> 00:02:07,891
+Robot: And what are my examples?
+
+21
+00:02:08,311 --> 00:02:15,055
+Teacher: Old days. For every old day, we know two things. What the day was like, and how many rides there were.
+
+22
+00:02:15,475 --> 00:02:21,499
+Teacher: What the day was like, those are the clues. Was it warm? Was it raining? Was it a holiday?
+
+23
+00:02:21,919 --> 00:02:24,247
+Teacher: And the number of rides is the answer.
+
+24
+00:02:24,667 --> 00:02:29,995
+Robot: So the machine looks at the old days, and learns how the clues lead to the answer.
+
+25
+00:02:30,415 --> 00:02:35,359
+Teacher: Exactly. Then you give it the clues of a new day, and it gives you the answer.
+
+26
+00:02:35,779 --> 00:02:48,547
+Clues in, number out. In books, the clues are called features, and the answer is called the target. Keep that picture in your head. The whole project is just this.
+
+27
+00:02:51,167 --> 00:02:56,447
+Teacher: If you only want to watch, sit back. If you want to code along, you need three things.
+
+28
+00:02:56,867 --> 00:03:14,243
+One. Python, the language. Two. The data file, called day dot c s v. Download it from the link, unzip it, and put it in a new folder. Three. Two free tools, called pandas and scikit-learn.
+
+29
+00:03:14,663 --> 00:03:18,143
+Robot: Pandas? Like the bears?
+
+30
+00:03:18,563 --> 00:03:26,027
+Teacher: Pandas is for tables. Think of it as a spreadsheet without a mouse. And scikit-learn is a box full of models.
+
+31
+00:03:26,447 --> 00:03:34,343
+You install both with one command. Then make a new Python file in the same folder as the data, and you're ready.
+
+32
+00:03:36,963 --> 00:03:48,891
+The data comes from a bike system in Washington. It covers two full years, twenty eleven and twenty twelve. Two researchers prepared it, and shared it with everybody.
+
+33
+00:03:49,311 --> 00:03:59,487
+We read the file, and we call the table days. Then we ask for its shape. Seven hundred and thirty one rows, and sixteen columns.
+
+34
+00:03:59,907 --> 00:04:01,827
+Robot: What's a row?
+
+35
+00:04:02,247 --> 00:04:06,927
+Teacher: One row is one day. And one column is one fact about that day.
+
+36
+00:04:07,347 --> 00:04:13,587
+Robot: But two years is seven hundred and thirty days. You have one too many!
+
+37
+00:04:14,007 --> 00:04:20,583
+Teacher: Good check! Twenty twelve was a leap year. It had one extra day. So the number is right.
+
+38
+00:04:21,003 --> 00:04:32,523
+Teacher: Now the columns. The date. The temperature. Hum is the humidity, which means how much water is in the air. And c n t is short for count. That's the number of rides.
+
+39
+00:04:32,943 --> 00:04:39,183
+Teacher: So the first row says, first of January, twenty eleven. Nine hundred and eighty five rides.
+
+40
+00:04:39,603 --> 00:04:45,699
+Robot: And the temperature is zero point three four. Zero point three four what?
+
+41
+00:04:46,119 --> 00:04:51,903
+Teacher: That's the most important question in this job. Before you use a number, ask what it means.
+
+42
+00:04:52,923 --> 00:05:05,187
+The people who made this file squeezed the temperature. Minus eight degrees became zero. Thirty nine degrees became one. Everything else sits in between.
+
+43
+00:05:05,607 --> 00:05:16,311
+Teacher: So to get real degrees back, we stretch it again. From minus eight up to thirty nine is forty seven steps. So multiply by forty seven, and then take away eight.
+
+44
+00:05:16,731 --> 00:05:26,643
+Robot: Zero point three four, times forty seven. That's about sixteen. Take away eight. Eight degrees!
+
+45
+00:05:27,063 --> 00:05:31,911
+Teacher: Eight degrees Celsius, on the first of January. Does that sound possible?
+
+46
+00:05:32,331 --> 00:05:36,171
+Robot: Yes. Cold, but possible.
+
+47
+00:05:36,591 --> 00:05:41,487
+Teacher: Always ask that. If you get eighty degrees, you know that something went wrong.
+
+48
+00:05:41,907 --> 00:05:57,507
+In Python, one line repairs the whole column. And we do the same for the other squeezed columns. The feels like temperature, the humidity, and the wind. Now the first three days say eight, nine, and one degree.
+
+49
+00:05:57,927 --> 00:06:01,863
+Robot: Numbers for humans. I like it.
+
+50
+00:06:04,483 --> 00:06:13,315
+Teacher: Real data is never perfect. A sensor breaks, or somebody types the wrong number. So before we teach the machine, we play detective.
+
+51
+00:06:13,735 --> 00:06:15,919
+Robot: I was built for this!
+
+52
+00:06:16,339 --> 00:06:24,043
+Teacher: Here's the easiest trick. For every column, look at the smallest number, and the biggest number. The strange ones hide there.
+
+53
+00:06:24,463 --> 00:06:32,815
+Let's do that. The smallest humidity is zero. And the smallest number of rides is twenty two.
+
+54
+00:06:33,235 --> 00:06:37,867
+Teacher: Start with the humidity. Zero percent. What would that mean?
+
+55
+00:06:38,287 --> 00:06:42,199
+Robot: No water in the air. None at all.
+
+56
+00:06:43,219 --> 00:06:49,075
+Robot: I'm in the middle of a desert. And even here, there's some water in the air!
+
+57
+00:06:49,495 --> 00:06:55,447
+But our file says zero. And the same row also says that it was raining.
+
+58
+00:06:55,867 --> 00:07:00,187
+Robot: So the air was completely dry, while it rained on my head?
+
+59
+00:07:00,608 --> 00:07:03,968
+Teacher: That can't be true. The sensor was broken.
+
+60
+00:07:04,987 --> 00:07:15,620
+Teacher: The second broken number hides better. We have the temperature, and we have the feels like temperature. Those two should be close together. So look for the day with the biggest gap.
+
+61
+00:07:16,040 --> 00:07:25,927
+In Python, we take one column away from the other. That gives us the gap. Then we ask, on which day is the gap the biggest?
+
+62
+00:07:26,348 --> 00:07:35,156
+Seventeenth of August, twenty twelve. The temperature is twenty six degrees. And it feels like zero.
+
+63
+00:07:35,576 --> 00:07:40,520
+Robot: In August? Did somebody leave a giant fridge open?
+
+64
+00:07:40,939 --> 00:07:45,043
+Teacher: It's another mistake. So, what do we do with these two days?
+
+65
+00:07:45,463 --> 00:07:47,336
+Robot: Delete them!
+
+66
+00:07:47,755 --> 00:08:01,435
+Teacher: We could. But only one number is broken. The rest of the day is fine. So let's repair it. Look at the neighbours. The day before, the humidity was seventy eight. The day after, it was sixty five.
+
+67
+00:08:01,855 --> 00:08:06,824
+Robot: So I go halfway between them. About seventy one!
+
+68
+00:08:07,243 --> 00:08:13,747
+Teacher: Perfect. And in August, the day before felt like twenty seven, and the day after felt like twenty five.
+
+69
+00:08:14,167 --> 00:08:21,895
+Robot: Halfway is twenty six. And the real temperature was twenty six too. It fits!
+
+70
+00:08:22,315 --> 00:08:30,739
+In Python, we mark the broken numbers as missing. Then interpolate fills every hole, halfway between its neighbours.
+
+71
+00:08:31,759 --> 00:08:38,648
+Teacher: Now the last strange number. Twenty two rides. A normal day has about four thousand five hundred.
+
+72
+00:08:39,067 --> 00:08:42,355
+Robot: Broken! Delete it!
+
+73
+00:08:42,775 --> 00:08:50,767
+Teacher: Careful. First, look at the date. Twenty ninth of October, twenty twelve. On that day, a hurricane hit the city.
+
+74
+00:08:51,187 --> 00:08:54,019
+Robot: So twenty two is... true?
+
+75
+00:08:54,439 --> 00:09:01,903
+It's true. The file even says who rode. Twenty members, and two visitors.
+
+76
+00:09:02,323 --> 00:09:07,723
+Robot: Two people visited the city, saw a hurricane, and said, let's rent a bike!
+
+77
+00:09:08,144 --> 00:09:19,279
+Teacher: That's the difference. A broken number is a mistake, so you repair it. A strange number can be the truth, so you keep it. Never delete a number only because you don't like it.
+
+78
+00:09:21,899 --> 00:09:30,251
+Teacher: Before any machine learning, we look at the data with our own eyes. Here's every day, from left to right. Higher up means more rides.
+
+79
+00:09:30,672 --> 00:09:33,168
+Robot: It looks like two hills!
+
+80
+00:09:33,588 --> 00:09:35,796
+Teacher: Why do you think it goes up and down?
+
+81
+00:09:36,216 --> 00:09:41,880
+Robot: Summer and winter! Nobody wants to ride with a frozen nose.
+
+82
+00:09:42,300 --> 00:09:45,228
+Teacher: Right. Now compare the two hills.
+
+83
+00:09:45,648 --> 00:09:48,096
+Robot: The second one is higher.
+
+84
+00:09:48,516 --> 00:10:00,564
+In the second year, more people knew about the bikes. So the same kind of day brought many more rides. Remember that. It becomes a very strong clue.
+
+85
+00:10:01,584 --> 00:10:10,080
+Teacher: Next picture. Every dot is one day. Further right means warmer. Higher up means more rides. What do you see?
+
+86
+00:10:10,500 --> 00:10:17,724
+Robot: It's a cloud. But the cloud climbs. Warmer days, more rides!
+
+87
+00:10:18,144 --> 00:10:23,256
+Teacher: So temperature is a useful clue. Now look at the hottest days, on the far right.
+
+88
+00:10:23,676 --> 00:10:28,428
+Robot: It stops climbing. It even comes down a little.
+
+89
+00:10:28,848 --> 00:10:32,016
+Teacher: Put that in your pocket. We'll need it later.
+
+90
+00:10:33,036 --> 00:10:45,708
+And here's the weather. A clear day brings about four thousand nine hundred rides. A misty day, four thousand. And a rainy day, only one thousand eight hundred.
+
+91
+00:10:46,128 --> 00:10:48,792
+Robot: Nobody likes a wet seat.
+
+92
+00:10:49,212 --> 00:11:00,972
+Teacher: So we already have ideas, before we train any model. The temperature matters. The year matters. The rain matters. If the machine tells us something different later, we ask why.
+
+93
+00:11:03,592 --> 00:11:11,560
+Teacher: Now the most important rule of the whole project. Imagine that you have an exam tomorrow. And tonight, I give you all the answers.
+
+94
+00:11:11,980 --> 00:11:14,692
+Robot: I'd get one hundred percent!
+
+95
+00:11:15,112 --> 00:11:17,536
+Teacher: And would I know if you understood anything?
+
+96
+00:11:17,956 --> 00:11:21,556
+Robot: No. And please don't ask.
+
+97
+00:11:21,976 --> 00:11:29,392
+Teacher: So we hide some days from the machine. We take one hundred and forty seven days, put them in an envelope, and close it.
+
+98
+00:11:29,812 --> 00:11:37,060
+Teacher: The machine learns from the other five hundred and eighty four days. And we open the envelope only once, at the very end.
+
+99
+00:11:37,480 --> 00:11:39,784
+Robot: Can I look just a little?
+
+100
+00:11:40,204 --> 00:11:47,668
+Teacher: No. If you look, you start to choose the model that fits exactly those days. And then the exam tells you nothing.
+
+101
+00:11:48,088 --> 00:12:07,600
+Luck picks the days, like cards from a shuffled pack. In Python, it's called train test split. Test size, zero point two, means that twenty percent goes into the envelope. And random state is the number of the shuffle. Use forty two like us, and you get the same cards.
+
+102
+00:12:08,620 --> 00:12:12,340
+Robot: But I need to know if I'm getting better before the end!
+
+103
+00:12:12,760 --> 00:12:20,704
+Teacher: Of course. So you need practice exams. Take your five hundred and eighty four days, and cut them into five piles.
+
+104
+00:12:21,124 --> 00:12:29,476
+Teacher: Learn from four piles, and test yourself on the fifth. Then swap, until every pile was the test once. Then take the average.
+
+105
+00:12:29,896 --> 00:12:38,896
+This is called cross validation. Every day gets a turn as an exam question. And the envelope stays closed.
+
+106
+00:12:39,916 --> 00:12:48,532
+Teacher: And how do we give marks? We count the miss. You guess five thousand rides, and the real number is four thousand. How far off are you?
+
+107
+00:12:48,952 --> 00:12:51,472
+Robot: One thousand rides!
+
+108
+00:12:51,892 --> 00:12:53,932
+Teacher: And if you guess three thousand?
+
+109
+00:12:54,352 --> 00:13:00,232
+Robot: Also one thousand. Too high or too low, a miss is a miss.
+
+110
+00:13:00,652 --> 00:13:08,020
+Teacher: Right. Then we take the average of all the misses. That's the score. And like in golf, smaller is better.
+
+111
+00:13:08,440 --> 00:13:14,608
+In books, this is the mean absolute error. But it's just the average miss.
+
+112
+00:13:15,628 --> 00:13:24,892
+Teacher: Now we need somebody to beat. Meet the lazy guesser. He never looks at the day. He always says the average, about four thousand six hundred.
+
+113
+00:13:25,312 --> 00:13:35,224
+Robot: Sunshine? Four thousand six hundred. Hurricane? Four thousand six hundred. Relax!
+
+114
+00:13:35,644 --> 00:13:53,644
+Here's our practice exam in Python. We write it once, and we use it for every model. K fold makes the five piles. Cross val score runs the five tests. And the lazy guesser misses by one thousand, five hundred and fifty three rides.
+
+115
+00:13:54,064 --> 00:14:02,440
+Teacher: So that's the number to beat. And this is the Miss. She's as big as our mistake. When the model gets better, she shrinks.
+
+116
+00:14:02,860 --> 00:14:06,940
+Robot: She's huge! And she's looking at me!
+
+117
+00:14:07,360 --> 00:14:09,280
+Teacher: Then let's make her small.
+
+118
+00:14:11,900 --> 00:14:18,068
+Teacher: We start simple. One clue, the temperature. And we want one straight line through this cloud.
+
+119
+00:14:18,488 --> 00:14:26,840
+Teacher: A line only needs two numbers. The start is your guess at zero degrees. The step is how many rides you add for every degree.
+
+120
+00:14:27,260 --> 00:14:31,676
+Robot: So my guess is the start, plus one step for every degree.
+
+121
+00:14:32,096 --> 00:14:45,728
+Teacher: Let's practise on three real days. I rounded them for you. At ten degrees, three thousand eight hundred rides. At twenty degrees, four thousand four hundred. At thirty degrees, five thousand nine hundred.
+
+122
+00:14:46,148 --> 00:14:51,212
+Teacher: First try. Start at one thousand, and add one hundred for every degree.
+
+123
+00:14:51,632 --> 00:15:02,408
+Robot: Ten degrees. One thousand, plus ten times one hundred. I guess two thousand. I miss by one thousand eight hundred.
+
+124
+00:15:02,828 --> 00:15:10,340
+Robot: Twenty degrees. I guess three thousand. I miss by one thousand four hundred.
+
+125
+00:15:10,760 --> 00:15:19,760
+Robot: Thirty degrees. I guess four thousand. I miss by one thousand nine hundred. Ouch.
+
+126
+00:15:20,180 --> 00:15:26,444
+Teacher: That's five thousand one hundred in total. All your guesses were too low. So what would you change?
+
+127
+00:15:26,864 --> 00:15:31,544
+Robot: Bigger steps! Two hundred for every degree!
+
+128
+00:15:31,964 --> 00:15:37,700
+Teacher: Good idea. Now your guesses are three thousand, five thousand, and seven thousand.
+
+129
+00:15:38,120 --> 00:15:48,392
+Robot: I miss by eight hundred, six hundred, and one thousand one hundred. That's two thousand five hundred in total. Less than half!
+
+130
+00:15:48,812 --> 00:16:02,732
+That's all learning is. Guess. Measure the miss. Change the numbers. The machine does the same job with all five hundred and eighty four days, and finds the best two numbers.
+
+131
+00:16:03,752 --> 00:16:10,928
+Teacher: Here's what it found. Start at about two thousand four hundred. And add one hundred and forty for every degree.
+
+132
+00:16:11,348 --> 00:16:23,684
+Robot: So at twenty degrees... two thousand four hundred, plus twenty steps of one hundred and forty. That's two thousand eight hundred more. Five thousand two hundred rides!
+
+133
+00:16:24,104 --> 00:16:29,840
+Teacher: And that's how you read a model. One degree warmer, about one hundred and forty more rides.
+
+134
+00:16:30,860 --> 00:16:51,788
+In Python, we make a model. Then we tell it to fit. Fit means, go and learn. And it prints the step, one hundred and forty, and the start, two thousand three hundred and ninety one. Then we run the practice exam. We miss by one thousand, two hundred and forty one.
+
+135
+00:16:52,208 --> 00:17:03,344
+Teacher: Look inside that exam. The five piles gave five different marks. The best was about one thousand one hundred and fifty. The worst was about one thousand three hundred.
+
+136
+00:17:03,764 --> 00:17:09,428
+Robot: So if I only tested one pile, I could be lucky. Or unlucky!
+
+137
+00:17:09,848 --> 00:17:12,584
+Teacher: That's why we take the average of all five.
+
+138
+00:17:13,604 --> 00:17:19,268
+From one thousand five hundred and fifty three, down to one thousand two hundred and forty one.
+
+139
+00:17:19,688 --> 00:17:23,936
+Robot: She's smaller! The Miss is shrinking!
+
+140
+00:17:24,356 --> 00:17:32,756
+Teacher: One clue, one line. That's simple linear regression. It's a good start. But many dots are still far from the line.
+
+141
+00:17:35,376 --> 00:17:48,240
+Robot: I found a mystery! Two September days, both at twenty degrees. One had four thousand four hundred rides. The other had seven thousand nine hundred!
+
+142
+00:17:48,660 --> 00:17:50,532
+Teacher: Look at the years.
+
+143
+00:17:50,952 --> 00:17:57,072
+Robot: Twenty eleven. And twenty twelve. It's the second hill!
+
+144
+00:17:57,492 --> 00:18:04,164
+Teacher: So we give the machine a second clue, the year. We write zero for twenty eleven, and one for twenty twelve.
+
+145
+00:18:04,584 --> 00:18:10,968
+Teacher: And every clue gets its own price tag. The tag says how many rides that clue adds, or takes away.
+
+146
+00:18:11,388 --> 00:18:25,596
+The machine found these tags. We rounded them. Every day starts at one thousand four hundred. Every degree adds one hundred and forty. And the second year adds two thousand.
+
+147
+00:18:26,616 --> 00:18:31,464
+Teacher: Now write the bill for the first day. Twenty degrees, and the year is zero.
+
+148
+00:18:31,884 --> 00:18:41,868
+Robot: One thousand four hundred to start. Twenty degrees make two thousand eight hundred. And two thousand times zero is nothing.
+
+149
+00:18:42,288 --> 00:18:50,616
+Robot: Together, four thousand two hundred. The real number was four thousand four hundred. So close!
+
+150
+00:18:51,036 --> 00:18:55,380
+Teacher: And the second day? Everything stays the same, but the year is one.
+
+151
+00:18:55,800 --> 00:19:01,440
+Robot: Now I add two thousand. Six thousand two hundred rides!
+
+152
+00:19:01,860 --> 00:19:06,588
+Teacher: The real number was seven thousand nine hundred. So we're still too low.
+
+153
+00:19:07,008 --> 00:19:14,016
+Robot: But with only the temperature, I said five thousand two hundred. So this is much closer!
+
+154
+00:19:15,036 --> 00:19:25,716
+This is multiple linear regression. Multiple only means more than one clue. And every clue has its own price tag, like a bill in a restaurant.
+
+155
+00:19:26,136 --> 00:19:31,920
+Teacher: Let's add two more clues. The humidity, and the wind. What do you expect from the wind?
+
+156
+00:19:32,340 --> 00:19:38,556
+Robot: More wind, fewer rides. Nobody likes to cycle into a wall of air.
+
+157
+00:19:38,976 --> 00:19:48,864
+Teacher: And the machine agrees. Every extra kilometre per hour of wind takes away about sixty rides. A minus on a tag only means, more of this, fewer rides.
+
+158
+00:19:49,884 --> 00:20:00,972
+In Python, we only make the list of clues longer. With two clues, we miss by eight hundred and sixty eight. With four clues, eight hundred and twenty.
+
+159
+00:20:01,392 --> 00:20:05,328
+Robot: Four clues, and she's almost half her size!
+
+160
+00:20:05,748 --> 00:20:17,028
+Teacher: One warning. A price tag is not a proof. It only says that two things move together in our data, when the other clues stay the same. The year never rented a bike. People did.
+
+161
+00:20:19,648 --> 00:20:28,264
+Teacher: Next clue, the weather. In the file, it's a code. One means clear. Two means misty. And three means rain or snow.
+
+162
+00:20:28,684 --> 00:20:33,484
+Robot: Great, it's already a number! Just put it in!
+
+163
+00:20:33,904 --> 00:20:37,216
+Teacher: Careful. What's three, compared with one?
+
+164
+00:20:37,636 --> 00:20:43,252
+Robot: Three times as much. So rain is... three times sunshine?
+
+165
+00:20:43,672 --> 00:20:51,448
+Teacher: That's what the machine would believe! It would also believe that the jump from clear to mist is exactly as big as the jump from mist to rain.
+
+166
+00:20:51,868 --> 00:21:05,116
+But look at the real days. From clear to mist, we lose about eight hundred rides. From mist to rain, we lose more than two thousand two hundred. Those jumps aren't the same at all.
+
+167
+00:21:06,136 --> 00:21:14,632
+Teacher: So we use switches, like the light in your room. One switch for mist, and one switch for rain. On is one. Off is zero.
+
+168
+00:21:15,052 --> 00:21:21,148
+Robot: So a misty day is... mist on, rain off. One, zero.
+
+169
+00:21:21,568 --> 00:21:23,800
+Teacher: Good. And a rainy day?
+
+170
+00:21:24,220 --> 00:21:31,852
+Robot: Mist off, rain on. Zero, one. But where's the switch for a clear day?
+
+171
+00:21:32,272 --> 00:21:41,584
+Teacher: We don't need one. If both switches are off, it must be clear. So clear is our normal day. And each switch tells you how different it is from normal.
+
+172
+00:21:42,004 --> 00:21:54,436
+The same trick works for the seasons. Winter is the normal one. Spring, summer and autumn each get a switch. In books, this is called one hot encoding.
+
+173
+00:21:55,456 --> 00:22:10,384
+In Python, we ask a question, and multiply the answer by one. True becomes one, and false becomes zero. Then we cut the data again. Same shuffle number, so the same days stay in the envelope.
+
+174
+00:22:10,804 --> 00:22:18,004
+Now we have eleven clues. And the miss falls from eight hundred and twenty, to six hundred and nine.
+
+175
+00:22:19,024 --> 00:22:25,408
+Teacher: And here are the price tags of the switches. Rain takes away about one thousand seven hundred rides.
+
+176
+00:22:25,828 --> 00:22:31,948
+Robot: And a holiday takes away about five hundred and fifty. People stay in bed!
+
+177
+00:22:32,368 --> 00:22:37,024
+Teacher: Maybe. The tag tells you how much. It doesn't tell you why.
+
+178
+00:22:37,444 --> 00:22:41,932
+Robot: Six hundred and nine! I can't be stopped!
+
+179
+00:22:44,552 --> 00:22:53,432
+Robot: Teacher! I found two more clues in the file, and now my model is perfect! It misses by zero!
+
+180
+00:22:53,852 --> 00:22:55,724
+Teacher: Zero?
+
+181
+00:22:56,144 --> 00:23:01,976
+Robot: Zero! I'm a genius. Call the newspapers.
+
+182
+00:23:02,395 --> 00:23:08,180
+Teacher: When a model is perfect, don't celebrate. Get suspicious. Which two clues?
+
+183
+00:23:08,599 --> 00:23:11,671
+Robot: They're called casual, and registered.
+
+184
+00:23:12,091 --> 00:23:19,555
+Teacher: Let's see what they mean. Casual is the number of rides by visitors. Registered is the number of rides by members.
+
+185
+00:23:19,975 --> 00:23:28,207
+Robot: Yes! On the first day, three hundred and thirty one by visitors, and six hundred and fifty four by members.
+
+186
+00:23:28,627 --> 00:23:30,500
+Teacher: Now add them up.
+
+187
+00:23:30,919 --> 00:23:37,039
+Robot: Nine hundred and eighty... five. Oh. That's the answer.
+
+188
+00:23:37,459 --> 00:23:44,275
+Teacher: It's the answer, cut into two pieces. Your model didn't learn anything about bikes. It learned to add.
+
+189
+00:23:44,695 --> 00:23:46,711
+Robot: But it works!
+
+190
+00:23:47,131 --> 00:23:56,035
+Teacher: Does it? It's six in the morning. You want to know how many rides there will be today. So tell me. How many visitors came today?
+
+191
+00:23:56,455 --> 00:24:00,583
+Robot: I don't know. Today hasn't happened yet!
+
+192
+00:24:01,603 --> 00:24:13,507
+This is called data leakage. The answer leaked into the clues. It happens in real companies too. And it's dangerous, because it looks like success.
+
+193
+00:24:13,927 --> 00:24:19,471
+Teacher: So for every clue, ask one question. Will I know this, at the moment when I have to guess?
+
+194
+00:24:19,891 --> 00:24:25,963
+Robot: The season, yes. A holiday, yes. The weather?
+
+195
+00:24:26,383 --> 00:24:32,887
+Teacher: You have a forecast. It can be a little wrong, and then your guess gets a little worse. But you have it.
+
+196
+00:24:33,307 --> 00:24:38,755
+Robot: And the number of visitors, no. Goodbye, perfect model.
+
+197
+00:24:39,775 --> 00:24:52,711
+In Python, you can check it yourself. The exam says zero. And casual plus registered is the count, on every single day. So we leave both of them out.
+
+198
+00:24:55,331 --> 00:25:01,379
+Teacher: Take something out of your pocket. Remember the cloud of dots? It climbed, and then it stopped.
+
+199
+00:25:01,799 --> 00:25:05,807
+Robot: On the hottest days, people rode a little less.
+
+200
+00:25:06,227 --> 00:25:15,851
+Teacher: But a straight line can't know that. A line that climbs, climbs forever. Thirty five degrees, more rides. Forty five degrees, even more.
+
+201
+00:25:16,271 --> 00:25:21,599
+Robot: And at sixty degrees, the whole city is cycling, while the tyres melt!
+
+202
+00:25:22,019 --> 00:25:27,731
+Teacher: So we need a bend. One force that lifts you up, and one force that pulls you down later.
+
+203
+00:25:28,152 --> 00:25:43,271
+Teacher: The lift is easy. Every degree adds rides. For the pull, we take the degrees, and multiply them by themselves. Ten times ten is one hundred. Twenty times twenty is four hundred. Thirty times thirty is nine hundred.
+
+204
+00:25:43,692 --> 00:25:47,364
+Robot: It starts small, and then it gets huge!
+
+205
+00:25:47,784 --> 00:25:59,184
+Teacher: And that's what we want from a pull. Here are the machine's tags, rounded. The lift is two hundred and ninety for every degree. And the pull takes away six, times degrees times degrees.
+
+206
+00:26:00,204 --> 00:26:10,596
+Robot: Ten degrees. The lift is two thousand nine hundred. The pull is six hundred. That leaves two thousand three hundred.
+
+207
+00:26:11,016 --> 00:26:24,408
+Robot: Twenty degrees. The lift is five thousand eight hundred. The pull is two thousand four hundred. That leaves three thousand four hundred. Still climbing!
+
+208
+00:26:24,827 --> 00:26:38,268
+Robot: Thirty degrees. The lift is eight thousand seven hundred. The pull is five thousand four hundred. That leaves three thousand three hundred. It went down!
+
+209
+00:26:39,288 --> 00:26:54,048
+So the hill has a top. The machine puts it between twenty three and twenty four degrees. That's T-shirt weather, but you don't melt. Nobody told the machine. It found that in the data.
+
+210
+00:26:54,468 --> 00:27:02,076
+Teacher: This is polynomial regression. It's a big name for a small trick. A clue times itself becomes an extra clue.
+
+211
+00:27:03,096 --> 00:27:12,624
+In Python, it's one line. Temp times temp. And now, with twelve clues, we miss by five hundred and seventy one.
+
+212
+00:27:13,044 --> 00:27:18,516
+Robot: From one thousand five hundred and fifty three, to five hundred and seventy one!
+
+213
+00:27:21,135 --> 00:27:28,240
+Robot: I've been thinking. More clues always made me better. So let's use all of them!
+
+214
+00:27:28,659 --> 00:27:30,531
+Teacher: All of what?
+
+215
+00:27:30,951 --> 00:27:43,743
+Robot: Everything! Every clue times itself! Every clue times every other clue! Temperature times summer! Humidity times wind times holiday!
+
+216
+00:27:44,163 --> 00:27:55,947
+Teacher: You know, that's not a silly idea. Look at this. In winter, one extra degree brings about two hundred and sixteen more rides. In summer, one extra degree brings about two.
+
+217
+00:27:56,367 --> 00:27:58,239
+Robot: Two hundred?
+
+218
+00:27:58,659 --> 00:28:08,547
+Teacher: No. Two. In winter, everybody waits for one warm day. In summer, every day is warm. So the temperature and the season work together.
+
+219
+00:28:08,967 --> 00:28:18,015
+When one clue changes what another clue means, we call it an interaction. And to show it to the machine, we multiply the two clues.
+
+220
+00:28:19,035 --> 00:28:31,419
+So let's do what the robot wants. We take twelve clues, and we multiply them in every possible way, up to three at a time. That makes four hundred and fifty four clues.
+
+221
+00:28:31,839 --> 00:28:40,599
+Robot: Look! On my learning days, I only miss by three hundred and fifteen! That's my best score ever!
+
+222
+00:28:41,019 --> 00:28:42,939
+Teacher: And on the practice exam?
+
+223
+00:28:43,359 --> 00:28:49,359
+Robot: Seven hundred and eighty. Wait. That's worse than before!
+
+224
+00:28:49,779 --> 00:28:56,787
+Teacher: Three hundred and fifteen on the days you studied. Seven hundred and eighty on new days. What does that gap tell you?
+
+225
+00:28:57,207 --> 00:29:01,023
+Robot: I didn't learn. I memorised.
+
+226
+00:29:02,043 --> 00:29:22,851
+This is called overfitting. Four hundred and fifty four clues, and fewer than five hundred days to learn from. So the machine finds a private excuse for almost every day. It was windy, on a misty holiday, in spring, so add three hundred. That's not a pattern. That's gossip.
+
+227
+00:29:23,271 --> 00:29:27,135
+Teacher: Let's open the model, and look at the two biggest price tags.
+
+228
+00:29:27,556 --> 00:29:38,211
+Robot: Minus five hundred and seven thousand! And plus five hundred and one thousand! In a city with four thousand five hundred rides!
+
+229
+00:29:38,632 --> 00:29:47,632
+Teacher: One giant pulls down, and the other giant pulls up. They almost cancel each other. But if you push one of them a little, the whole thing falls over.
+
+230
+00:29:48,652 --> 00:30:05,692
+In Python, polynomial features makes all the combinations. The three means, up to three clues at a time. And here's our problem in two numbers. Practice, three hundred and fifteen. Exam, seven hundred and eighty.
+
+231
+00:30:06,112 --> 00:30:08,632
+Robot: The Miss is growing again!
+
+232
+00:30:09,052 --> 00:30:14,548
+Teacher: Don't panic. We don't have to throw the idea away. We have to control it.
+
+233
+00:30:17,168 --> 00:30:23,072
+Robot: I'm going on holiday! And I packed four hundred and fifty four things!
+
+234
+00:30:23,492 --> 00:30:28,892
+Teacher: You can bring them all. But read the sign. The fee is the weight, times itself.
+
+235
+00:30:29,312 --> 00:30:40,112
+Robot: So a bag of two kilos costs two times two. Four dollars. That's nothing! And my big bag has one hundred kilos.
+
+236
+00:30:40,532 --> 00:30:44,420
+Teacher: One hundred times one hundred. Ten thousand dollars.
+
+237
+00:30:44,840 --> 00:30:49,352
+Robot: Ten thousand?! I don't need that many socks!
+
+238
+00:30:50,372 --> 00:30:56,612
+Teacher: That's Ridge regression. Every price tag in the model is a bag, and the size of the number is its weight. Before, the machine only wanted small misses. Now it wants small misses, and a small fee.
+
+239
+00:30:57,032 --> 00:31:00,632
+Robot: So a giant tag of five hundred thousand...
+
+240
+00:31:01,052 --> 00:31:07,172
+Teacher: Is suddenly terribly expensive. The machine only keeps a big number if it's really worth it.
+
+241
+00:31:07,592 --> 00:31:21,488
+So the giants shrink. The small tags stay almost free. And the model stops memorising. With Ridge, nobody gets thrown out. Everybody just gets lighter.
+
+242
+00:31:22,508 --> 00:31:33,380
+Teacher: But the fee must be fair. It only looks at the size of a number. And a tag gets bigger or smaller when you change the unit. So first, we put all the clues on the same scale.
+
+243
+00:31:33,799 --> 00:31:44,647
+Teacher: Take the temperature. A normal day has fifteen and a half degrees. And a typical day is about eight and a half away from that. So we call eight and a half, one step.
+
+244
+00:31:45,067 --> 00:31:56,155
+Robot: Twenty four degrees is one step above normal. So I write plus one! And seven degrees is one step below. Minus one!
+
+245
+00:31:56,576 --> 00:32:03,776
+Do that for every clue, and they all speak the same language. That's the job of the standard scaler.
+
+246
+00:32:04,796 --> 00:32:11,324
+Teacher: Now, how strong should the fee be? It's a knob. And we never guess a knob. We test it.
+
+247
+00:32:11,744 --> 00:32:34,736
+No fee at all, seven hundred and eighty. A tiny fee of one, six hundred and eleven. A fee of ten, five hundred and fifty three. One hundred, five hundred and fifteen. And one thousand? Six hundred and thirty four. Now the fee is too strong, and even the good clues get squashed.
+
+248
+00:32:35,156 --> 00:32:40,220
+Robot: Not too loose, and not too tight. One hundred!
+
+249
+00:32:41,240 --> 00:32:49,352
+In Python, the fee is called alpha. We try five fees in a loop, and every one takes the same practice exam.
+
+250
+00:32:49,772 --> 00:32:58,148
+Robot: Five hundred and fifteen! The same four hundred and fifty four clues, and now it's my best exam so far!
+
+251
+00:33:00,768 --> 00:33:07,415
+Teacher: But do we really need four hundred and fifty four clues? Look at this one. The year, times the wind.
+
+252
+00:33:07,836 --> 00:33:10,163
+Robot: What does that even mean?
+
+253
+00:33:10,584 --> 00:33:17,496
+Teacher: Probably nothing. So we want a model that's brave enough to say, this clue doesn't help. Throw it out.
+
+254
+00:33:18,516 --> 00:33:23,412
+Robot: Yee ha! Come here, year times wind!
+
+255
+00:33:23,832 --> 00:33:33,072
+This is the Lasso. It pulls the useless clues down to zero. Not small. Exactly zero. And a clue with a zero on its tag is out of the model.
+
+256
+00:33:33,492 --> 00:33:36,492
+Robot: Goodbye, wind times autumn!
+
+257
+00:33:37,512 --> 00:33:42,912
+Robot: But Ridge has a fee too. Why can't Ridge throw things out?
+
+258
+00:33:43,332 --> 00:33:52,596
+Teacher: Because of how it counts. Say that a junk clue gets a tiny tag. Zero point one. And by pure luck, it saves two cents of misses.
+
+259
+00:33:53,016 --> 00:33:55,680
+Teacher: Ridge charges the number times itself.
+
+260
+00:33:56,100 --> 00:34:00,540
+Robot: Zero point one, times zero point one. That's only one cent. I save two, and I pay one. The junk stays!
+
+261
+00:34:00,960 --> 00:34:05,903
+Teacher: Lasso charges just the number. Zero point one costs ten cents.
+
+262
+00:34:06,324 --> 00:34:10,764
+Robot: Save two, and pay ten? Get out!
+
+263
+00:34:11,184 --> 00:34:21,192
+That's the whole difference. For Ridge, a tiny number is almost free. For Lasso, even a tiny number has to earn its place.
+
+264
+00:34:22,211 --> 00:34:32,340
+In Python, we change one word, and we test the knob again. The best fee here is twenty. And the miss is four hundred and ninety six.
+
+265
+00:34:32,759 --> 00:34:35,447
+Robot: And how many clues are left?
+
+266
+00:34:35,867 --> 00:34:37,739
+Teacher: Eighty four.
+
+267
+00:34:38,159 --> 00:34:44,591
+Robot: Out of four hundred and fifty four? It threw out three hundred and seventy clues!
+
+268
+00:34:45,011 --> 00:34:53,243
+And it's better than with all of them. So more clues are not always better. Useful clues are better.
+
+269
+00:34:53,663 --> 00:34:58,847
+Robot: Four hundred and ninety six! We're under five hundred!
+
+270
+00:35:01,467 --> 00:35:08,739
+Teacher: There's one thing you must know about Lasso. We have twins in this data. The temperature, and the feels like temperature.
+
+271
+00:35:09,159 --> 00:35:12,016
+Robot: They say almost the same thing.
+
+272
+00:35:12,435 --> 00:35:23,907
+Teacher: So let's try an experiment. We pick one hundred and twenty days by luck, train a model, and look at the twins' price tags. Then we pick another one hundred and twenty days, and do it again.
+
+273
+00:35:24,927 --> 00:35:35,295
+First, plain regression. In the first group, the temperature gets minus two thousand. And feels like gets plus two thousand eight hundred.
+
+274
+00:35:35,715 --> 00:35:38,523
+Robot: Warm days are bad for bikes?!
+
+275
+00:35:38,943 --> 00:35:48,592
+Now the second group. The temperature gets plus one thousand eight hundred. And feels like gets minus one thousand one hundred.
+
+276
+00:35:49,012 --> 00:35:57,076
+Teacher: Same city, same weather, and the opposite story. The machine can't tell the twins apart. So it plays one against the other.
+
+277
+00:35:58,096 --> 00:36:03,831
+Teacher: Now Lasso. In the first group, the temperature gets zero, and feels like gets everything.
+
+278
+00:36:04,251 --> 00:36:07,779
+Robot: Poor temperature. Fired!
+
+279
+00:36:08,199 --> 00:36:12,927
+Teacher: And in the second group, feels like gets zero, and the temperature gets everything.
+
+280
+00:36:13,347 --> 00:36:17,523
+Robot: It fired the other one! That's not fair!
+
+281
+00:36:17,943 --> 00:36:29,175
+And that's the danger. Read only the first model, and you'd say, temperature doesn't matter. But it does. It was only unlucky.
+
+282
+00:36:30,195 --> 00:36:37,228
+Teacher: So we charge both fees at once. The Lasso fee throws out the junk. And the Ridge fee makes twins share.
+
+283
+00:36:37,648 --> 00:36:39,711
+Robot: Why do they share?
+
+284
+00:36:40,132 --> 00:36:48,748
+Teacher: Because two small numbers are cheaper than a big one. Say the job is worth two. One twin takes it all. What does Ridge charge?
+
+285
+00:36:49,168 --> 00:37:01,048
+Robot: Two times two. Four. And if they share, one times one, plus one times one. Only two! Sharing is cheaper!
+
+286
+00:37:02,068 --> 00:37:19,108
+This mix is called Elastic Net. In the first group, the twins get four hundred, and five hundred and seventy five. In the second group, four hundred and eighty six, and three hundred and fifty seven. Both twins keep their job, both times.
+
+287
+00:37:20,128 --> 00:37:28,336
+Here's that experiment in Python. Three models, two groups of days, and always the tags of the same two clues.
+
+288
+00:37:28,756 --> 00:37:43,252
+And with all four hundred and fifty four clues, Elastic Net misses by five hundred and sixteen on our practice exam. The mix is called l one ratio. Zero point nine means, a lot of Lasso, and a little Ridge.
+
+289
+00:37:43,672 --> 00:37:45,808
+Robot: So it isn't the winner?
+
+290
+00:37:46,228 --> 00:37:51,556
+Teacher: Not this time. No model wins every game. That's why we test them all.
+
+291
+00:37:54,176 --> 00:37:59,384
+Teacher: Here's everybody on one board. The same five piles, and the same exam.
+
+292
+00:37:59,804 --> 00:38:17,516
+The lazy guesser, one thousand five hundred and fifty three. One clue, one thousand two hundred and forty one. Four clues, eight hundred and twenty. Eleven clues, six hundred and nine. And the bend, five hundred and seventy one.
+
+293
+00:38:17,936 --> 00:38:32,096
+All the combinations without a fee, seven hundred and eighty. Elastic Net, five hundred and sixteen. Ridge, five hundred and fifteen. And Lasso, four hundred and ninety six.
+
+294
+00:38:32,516 --> 00:38:36,308
+Robot: Lasso wins! Yee ha!
+
+295
+00:38:37,328 --> 00:38:48,056
+Teacher: Now a question that people really argue about. The bend model has twelve clues. You can explain it to your boss in one minute. But it misses by seventy five rides more.
+
+296
+00:38:48,476 --> 00:38:56,420
+Teacher: Lasso is better. But it has eighty four strange clues, and nobody can explain them in one minute. So which one do you choose?
+
+297
+00:38:56,840 --> 00:39:01,664
+Robot: The best one! Or... the one that I understand?
+
+298
+00:39:02,084 --> 00:39:12,212
+There's no wrong answer. It depends on what a mistake costs, and who has to trust the model. Tell us in the comments which one you'd use.
+
+299
+00:39:12,632 --> 00:39:15,128
+Teacher: Today, we send Lasso to the final.
+
+300
+00:39:17,748 --> 00:39:22,812
+Robot: Is it time? Can I open it? Please?
+
+301
+00:39:23,232 --> 00:39:26,304
+Teacher: First tell me. Why did we keep it closed?
+
+302
+00:39:26,724 --> 00:39:34,764
+Robot: Because I used the practice exam to pick my model, and to turn my knobs. So that score might be a little lucky.
+
+303
+00:39:35,184 --> 00:39:43,176
+Teacher: Perfect answer. In this envelope, there are one hundred and forty seven days that no model has ever seen. Open it.
+
+304
+00:39:44,196 --> 00:39:51,492
+We guess every hidden day, and we compare. And the average miss is... four hundred and fifty five.
+
+305
+00:39:51,912 --> 00:39:57,720
+Robot: Four hundred and fifty five! That's even better than in practice!
+
+306
+00:39:58,140 --> 00:40:07,692
+Teacher: A little better, yes. That part is luck. The important thing is that the two scores are close. So our model didn't memorise. It learned.
+
+307
+00:40:08,712 --> 00:40:19,056
+Teacher: Here are all the hidden days. Further right means more real rides. Higher up means a bigger guess. And if a guess is perfect, the dot sits exactly on the line.
+
+308
+00:40:19,476 --> 00:40:22,812
+Robot: Most of them are really close to the line!
+
+309
+00:40:23,232 --> 00:40:32,472
+The lazy guesser misses these same days by one thousand seven hundred and twelve. So our model removed almost three quarters of the mistake.
+
+310
+00:40:32,892 --> 00:40:42,084
+Teacher: There's also a score called R squared. One is perfect. Zero means no better than the lazy guesser. And we got zero point eight nine.
+
+311
+00:40:43,104 --> 00:40:49,080
+Robot: Look at the Miss. She's so small. She's almost cute.
+
+312
+00:40:49,500 --> 00:40:59,412
+Teacher: Now say it in normal words, for the manager. A normal day has about four thousand five hundred rides. And on average, we're wrong by about one ride in ten.
+
+313
+00:41:02,032 --> 00:41:08,464
+Teacher: Most people stop here. Don't. Look at your worst mistakes. That's where you learn the most.
+
+314
+00:41:08,884 --> 00:41:23,212
+Here are the three worst days from the envelope. And number one is the twenty ninth of October, twenty twelve. We guessed three thousand, seven hundred and sixty three. The truth was twenty two.
+
+315
+00:41:23,632 --> 00:41:28,552
+Robot: The hurricane! That was me, at the start of the video!
+
+316
+00:41:28,972 --> 00:41:34,300
+Teacher: That was you. And now you can explain it. What did the machine know about that day?
+
+317
+00:41:34,720 --> 00:41:47,968
+Robot: Thirteen degrees. Windy. Raining. A normal work day. So it said, not a great day. But it didn't say, stay at home!
+
+318
+00:41:48,388 --> 00:41:56,572
+Teacher: Because there's no clue called hurricane. And it had never seen a day like that. A model only knows the kind of days that it learned from.
+
+319
+00:41:56,992 --> 00:42:06,856
+So don't bend the whole model to please one strange day. Make a rule for people. If there's a storm warning, don't ask the machine.
+
+320
+00:42:07,876 --> 00:42:17,500
+Teacher: Now the third one. That was a public holiday. And there are only twenty one holidays in the whole file. So the machine had very few examples.
+
+321
+00:42:17,920 --> 00:42:21,040
+Robot: Few examples, weak guesses.
+
+322
+00:42:21,460 --> 00:42:28,060
+Teacher: Exactly. A good project doesn't hide that. It says, here you can trust me, and here you can't.
+
+323
+00:42:30,680 --> 00:42:35,120
+Robot: So we're finished! We can use it tomorrow!
+
+324
+00:42:35,540 --> 00:42:44,900
+Teacher: One more honest test. Luck picked our hidden days. So a hidden Tuesday often sat between a Monday and a Wednesday that the machine had already seen.
+
+325
+00:42:45,320 --> 00:42:51,824
+Robot: That's easy. It's like guessing a missing word, when I can read the rest of the sentence.
+
+326
+00:42:52,244 --> 00:43:02,588
+Teacher: Right. But tomorrow is different. Nobody has seen the day after tomorrow. So let's copy real life. Learn from the past, and guess the last three months.
+
+327
+00:43:03,608 --> 00:43:19,856
+In Python, we cut the table by date, and not by luck. The model learns from everything before October, twenty twelve. Then it guesses October, November and December. And now it misses by seven hundred and sixty seven.
+
+328
+00:43:20,276 --> 00:43:23,300
+Robot: Not four hundred and fifty five?
+
+329
+00:43:23,720 --> 00:43:30,200
+Teacher: No. The future is harder than the middle. And this is the number that you should promise to your boss.
+
+330
+00:43:30,620 --> 00:43:43,220
+It's still much better than the lazy guesser. He misses those same three months by one thousand seven hundred and fifty five. But now we know the honest number, before our customers find out.
+
+331
+00:43:43,640 --> 00:43:48,896
+Teacher: So remember this. If your job is to guess the future, then test on the future.
+
+332
+00:43:51,516 --> 00:44:01,548
+Teacher: Now we can use it. The exams are over, so no day has to hide any more. For the final model, we let it learn from all seven hundred and thirty one days.
+
+333
+00:44:01,968 --> 00:44:20,928
+Then we save it to a file. Tomorrow, you load that file, and you don't have to train again. And now we describe a day. Twenty two degrees, an autumn work day, dry, with a little wind. And the machine says, expect seven thousand, five hundred and eighty one rides.
+
+334
+00:44:21,348 --> 00:44:23,508
+Robot: Call the whole team!
+
+335
+00:44:23,928 --> 00:44:28,848
+Teacher: Now change the forecast. The same day, but with rain, and very wet air.
+
+336
+00:44:29,268 --> 00:44:36,156
+Robot: Four thousand, three hundred and ninety three. Half of the team can stay in bed!
+
+337
+00:44:36,576 --> 00:44:44,040
+And that's the real product. Not a score. A better decision, every morning.
+
+338
+00:44:45,060 --> 00:44:49,404
+Robot: Let me try something. Sixty degrees!
+
+339
+00:44:49,824 --> 00:44:51,696
+Teacher: Robot, no.
+
+340
+00:44:52,116 --> 00:44:59,748
+Robot: It says... minus fifteen thousand rides! People are bringing back bikes that they never took!
+
+341
+00:45:00,168 --> 00:45:11,928
+Teacher: The hottest day in our data had about thirty two degrees. After that, the machine has no idea. It just follows its curve off a cliff. So only ask about days like the ones it has seen.
+
+342
+00:45:12,348 --> 00:45:24,996
+The same is true for time. This data ends in twenty twelve. And a model gets old, like milk. So a real team keeps giving it new days, and trains it again.
+
+343
+00:45:27,616 --> 00:45:35,416
+Teacher: Let's see what you remember. Try to answer before the robot does. You find a temperature of eight hundred degrees in your file.
+
+344
+00:45:35,836 --> 00:45:39,532
+Robot: A broken number! Repair it!
+
+345
+00:45:39,952 --> 00:45:44,032
+Teacher: You find a day with almost no customers, and it was a big storm.
+
+346
+00:45:44,452 --> 00:45:48,388
+Robot: Strange, but true. Keep it!
+
+347
+00:45:48,808 --> 00:45:50,920
+Teacher: Your model misses by zero.
+
+348
+00:45:51,340 --> 00:45:56,212
+Robot: Suspicious! The answer is hiding in the clues!
+
+349
+00:45:56,632 --> 00:46:00,088
+Teacher: It's great on the learning days, and terrible on the exam.
+
+350
+00:46:00,508 --> 00:46:04,348
+Robot: Overfitting! Charge a fee!
+
+351
+00:46:04,768 --> 00:46:08,128
+Teacher: You have hundreds of clues, and most of them look like junk.
+
+352
+00:46:08,548 --> 00:46:11,812
+Robot: Lasso. Yee ha!
+
+353
+00:46:12,232 --> 00:46:16,000
+Teacher: Two clues say almost the same thing, and you want to keep both.
+
+354
+00:46:16,420 --> 00:46:20,788
+Robot: Elastic Net! Nobody gets fired!
+
+355
+00:46:21,808 --> 00:46:45,760
+Here's the whole project on one board. Ask a question that has a number as the answer. Repair what's broken. Hide an envelope. Beat the lazy guesser. Add clues, one idea at a time. Control them with a fee. Open the envelope once. And study your worst mistakes.
+
+356
+00:46:46,180 --> 00:46:54,556
+Teacher: And it doesn't have to be bikes. These steps work for house prices, for electricity, for ice cream. For anything that you can count.
+
+357
+00:46:55,576 --> 00:47:10,264
+Now your homework. The file also knows the month, and the day of the week. Take the bend model with its twelve clues, and turn the months and the weekdays into switches. Can you beat five hundred and seventy one?
+
+358
+00:47:10,684 --> 00:47:14,068
+Robot: I tried it. You can!
+
+359
+00:47:14,488 --> 00:47:22,744
+Write your best number in the comments. But only the practice exam. No looking in the envelope!
+
+360
+00:47:23,764 --> 00:47:29,524
+Robot: My bike shop is open again! And today, I looked out of the window.
+
+361
+00:47:29,944 --> 00:47:31,816
+Teacher: And?
+
+362
+00:47:32,236 --> 00:47:37,516
+Robot: Sunny! Twenty two degrees! I'm ready for seven thousand, five hundred and eighty one rides!
+
+363
+00:47:37,936 --> 00:47:39,808
+Teacher: I'm proud of you.
+
+364
+00:47:40,228 --> 00:47:43,804
+Robot: Teacher? Am I conscious yet?
+
+365
+00:47:44,224 --> 00:47:49,024
+Teacher: Today, you checked your own mistakes. That's closer than most people get.

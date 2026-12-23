@@ -1,0 +1,7 @@
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\intro.mp4'
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\business.mp4'
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\technology.mp4'
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\psychology.mp4'
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\economics.mp4'
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\future.mp4'
+file 'C:\Users\Dev_0\Desktop\python_animation\gta6_documentary\renders\final\chapters\conclusion.mp4'
