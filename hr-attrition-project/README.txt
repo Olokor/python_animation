@@ -9,8 +9,8 @@ Stopped? Run the same command again: finished parts are kept.
 Do not edit, add or replace .py files while a render is unfinished.
 
 BEFORE YOU PUBLISH
-- code_along/ holds the empty notebook and the finished notebook. Upload both.
-- Replace PUT-YOUR-LINK-HERE (twice) in the description with your notebook links.
+- code_along/ holds the empty notebook and the finished notebook. Both are on GitHub.
+- The description already has the Colab links. Open both once to test them.
 
 WHAT IS WHERE
 script.py    every spoken line        voice/       your recordings, one clip per line

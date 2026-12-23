@@ -8,8 +8,8 @@ SH.description = '''Build a full beginner machine learning project with me, from
 
 No machine learning needed. If you can add and multiply, you're ready.
 
-EMPTY NOTEBOOK (type along): PUT-YOUR-LINK-HERE
-FINISHED NOTEBOOK: PUT-YOUR-LINK-HERE
+EMPTY NOTEBOOK (type along): https://colab.research.google.com/github/Olokor/python_animation/blob/main/hr-attrition-project/code_along/hr_project_empty.ipynb
+FINISHED NOTEBOOK: https://colab.research.google.com/github/Olokor/python_animation/blob/main/hr-attrition-project/code_along/hr_project_finished.ipynb
 
 LOADING CODE (paste this in your notebook first, and run it)
 ''' + cells.SNIPPET + '''
